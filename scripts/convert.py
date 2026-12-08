@@ -110,6 +110,7 @@ class Site:
                 self.images[self.key(row["old"])] = "/" + row["new"]
                 self.images.setdefault("exact:" + nfc(row["old"]).lower(), "/" + row["new"])
         self.reports = defaultdict(set)
+        self.external = json.loads((Path(__file__).parent / "external-images.json").read_text())
 
     def list_page(self, playlist):
         """Address of the page that shows a playlist in full, if there is one."""
@@ -138,7 +139,9 @@ class Site:
                     return new
                 self.reports["missing-images"].add((where, link))
             return UPLOADS + old
-        if re.match(r"https?://(?:[\w-]+\.)?humane\.club/wp-content/", link):
+        if link in self.external:  # copied into media/ from another site
+            return self.external[link]
+        if link not in GONE_IMAGES and re.match(r"https?://(?:[\w-]+\.)?humane\.club/wp-content/", link):
             self.reports["external-images"].add((where, link))
         path = re.sub(r"^https?://(www\.)?narishakti\.in(?=/|$)", "", link) or "/"
         return self.forward(path) if path.startswith("/") else path
@@ -594,9 +597,21 @@ def target(item, url):
     return Path(FOLDERS[kind]) / f"{slug}.md"
 
 
+# Images that no longer exist anywhere: the link around each one is kept, with these words.
+GONE = "https://humane.club/wp-content/uploads/sites/6/"
+GONE_IMAGES = {
+    GONE + "2021/01/Listen-On-iTunes@3x-1024x290-1.png": "Listen on Apple Podcasts",
+    GONE + "2021/01/Listen-On-Spotify@3x-1024x290-1.png": "Listen on Spotify",
+    GONE + "2021/01/Listen-On-Google-Podcasts@3x-1024x290-1.png": "Listen on Google Podcasts",
+    GONE + "2020/11/5HxwYmrF_400x400.jpg": "Global Shapers Gurugram",
+}
+
+
 def convert_item(site, item, live):
     doc = Document(site, item)
     body = doc.markdown(text(item, "c:encoded"))
+    for image, words in GONE_IMAGES.items():
+        body = re.sub(r"!\[[^\]]*\]\(" + re.escape(image) + r"\)", words, body)
     fm = front_matter(site, item, doc, live)
     fm.update(doc.extra)
     if fm["url"] == "/":  # the home template renders this page itself

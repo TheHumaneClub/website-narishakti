@@ -32,7 +32,7 @@ people:
 
 Our outreach partners for this campaign was One Future Collective
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/12/OFC-logo--220x220.png)
+![](/media/2020/12/OFC-logo-.webp)
 
 ### What is Domestic Violence?
 
@@ -122,17 +122,17 @@ Knowing an act exists for protection against Sexual Harassment at work is not su
 
 {{% gallery %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/12/WhatsApp-Image-2020-12-05-at-11.08.22-1.jpeg)
+![](/media/2020/12/WhatsApp-Image-2020-12-05-at-11.08.22-1.webp)
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/12/WhatsApp-Image-2020-12-05-at-11.08.22-2.jpeg)
+![](/media/2020/12/WhatsApp-Image-2020-12-05-at-11.08.22-2.webp)
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/12/WhatsApp-Image-2020-12-05-at-11.08.24.jpeg)
+![](/media/2020/12/WhatsApp-Image-2020-12-05-at-11.08.24.webp)
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/12/5.png)
+![](/media/2020/12/5.webp)
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/12/WhatsApp-Image-2020-12-05-at-11.08.23.jpeg)
+![](/media/2020/12/WhatsApp-Image-2020-12-05-at-11.08.23.webp)
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/12/WhatsApp-Image-2020-12-05-at-11.08.23-1.jpeg)
+![](/media/2020/12/WhatsApp-Image-2020-12-05-at-11.08.23-1.webp)
 
 {{% /gallery %}}
 
@@ -196,7 +196,7 @@ Victims of domestic violence are generally very anxious. Women may hesitate to 
 
 Global Shapers Gurugram also participated in Tweet Chat with Restless India along with other organizations like Breakthrough, Jhpiego, Mash Projects, Pravah, Nishtha, and The YP Foundation.
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/12/Tweet-Chat_Twitter_Facebook.png)
+![](/media/2020/12/Tweet-Chat_Twitter_Facebook.webp)
 
 Here are some glimpses from the Tweet chat.
 

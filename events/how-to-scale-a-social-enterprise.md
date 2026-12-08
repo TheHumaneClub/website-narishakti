@@ -46,19 +46,19 @@ See full recording of the webinar below
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/11/56523230_1151972835009285_4940494317878771712_o-removebg-preview.png)
+![](/media/2020/11/56523230_1151972835009285_4940494317878771712_o-removebg-preview-e1622517487189.webp)
 
 {{% /column %}}
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/11/VEF_NB_Logo.png)
+![](/media/2020/11/VEF_NB_Logo-e1622517393399.webp)
 
 {{% /column %}}
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/11/Misfits-Logo.png)
+![](/media/2020/11/Misfits-Logo.webp)
 
 {{% /column %}}
 

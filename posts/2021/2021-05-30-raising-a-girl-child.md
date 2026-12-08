@@ -53,7 +53,7 @@ We still think of cooking as some kind of marriageability test for women. Women 
 
 Inrestingly, the world starts inviting the idea of gender roles very early on. Take children's shop for an example where you will find dull shades of pink in girl's section and vibrant shades of blue in boy's section and a gender-neutral section with shades of bloodless greys. 'Gender-neutral' is silly because it is premised on the idea of male being blue and female being pink and gender-neutral being its own category. Why not just have them organized by age and displayed in all colors? The bodies of male and female infants are similar, after all. Toys for boys are mostly active and involve some sort of doing - trains and cars and toys for girls are passive and are overwhelmingly dolls. Why can't they be just arrange by type rather than gender?
 
-![](https://humane.club/wp-content/uploads/sites/6/2021/01/Screen-Shot-2021-01-05-at-15.34.32.png)
+![](/media/2021/01/Screen-Shot-2021-01-05-at-15.34.32.webp)
 
 > “Do not ever tell her that she should or should not do something because she is a girl. ‘Because you are a girl’ is never a reason for anything. Ever.”
 >

@@ -55,7 +55,7 @@ author: "dhara-shah"
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/12/OFC-logo--460x460.png)
+![](/media/2020/12/OFC-logo-.webp)
 
 {{% /column %}}
 
@@ -115,19 +115,19 @@ author: "dhara-shah"
 
 {{% column %}}
 
-{{< figure src="https://humane.club/wp-content/uploads/sites/6/2020/11/56523230_1151972835009285_4940494317878771712_o-removebg-preview-e1622517487189.png" caption="Outreach Partner" >}}
+{{< figure src="/media/2020/11/56523230_1151972835009285_4940494317878771712_o-removebg-preview-e1622517487189.webp" caption="Outreach Partner" >}}
 
 {{% /column %}}
 
 {{% column %}}
 
-{{< figure src="https://humane.club/wp-content/uploads/sites/6/2020/11/VEF_NB_Logo-460x460.png" caption="Outreach Partner" >}}
+{{< figure src="/media/2020/11/VEF_NB_Logo-e1622517393399.webp" caption="Outreach Partner" >}}
 
 {{% /column %}}
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/11/Misfits-Logo.png)
+![](/media/2020/11/Misfits-Logo.webp)
 
 {{% /column %}}
 
@@ -149,31 +149,31 @@ author: "dhara-shah"
 
 {{% column %}}
 
-[![](https://humane.club/wp-content/uploads/sites/6/2020/11/5HxwYmrF_400x400.jpg)](https://humane.club/shapersgurugram/)
+[Global Shapers Gurugram](https://humane.club/shapersgurugram/)
 
 {{% /column %}}
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2021/03/new-delhi-1.png)
+![](/media/2021/03/new-delhi-1.webp)
 
 {{% /column %}}
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2021/03/mumbai.png)
+![](/media/2021/03/mumbai.webp)
 
 {{% /column %}}
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2021/03/jaipur.png)
+![](/media/2021/03/jaipur.webp)
 
 {{% /column %}}
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2021/03/nagpur.png)
+![](/media/2021/03/nagpur.webp)
 
 {{% /column %}}
 
@@ -183,25 +183,25 @@ author: "dhara-shah"
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2021/03/coimbatore-e1615894273542.png)
+![](/media/2021/03/coimbatore-e1615894273542.webp)
 
 {{% /column %}}
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2021/03/hyderabad.png)
+![](/media/2021/03/hyderabad.webp)
 
 {{% /column %}}
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2021/03/karachi.png)
+![](/media/2021/03/karachi.webp)
 
 {{% /column %}}
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/sites/6/2021/03/ludhiana.png)
+![](/media/2021/03/ludhiana.webp)
 
 {{% /column %}}
 

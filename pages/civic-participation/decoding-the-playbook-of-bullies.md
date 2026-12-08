@@ -15,7 +15,7 @@ image: "/media/2021/03/Frame-1-e1616227600962.webp"
 people:
   - - name: "Dhara Shah"
       bio: "Dhara Shah runs pykih. When not coding and designing, she volunteers with Global Shapers Gurgaon. She leads the project NariShakti."
-      photo: "https://humane.club/wp-content/uploads/2020/11/dhara.jpg"
+      photo: "/media/humane/2020/11/dhara.webp"
       twitter: "dharashah410"
       linkedin: "https://www.linkedin.com/in/dharashah410/"
     - name: "Deepshikha Chhetri"

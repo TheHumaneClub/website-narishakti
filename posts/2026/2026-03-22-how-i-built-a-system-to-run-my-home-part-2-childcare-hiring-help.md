@@ -109,7 +109,7 @@ Today, I felt invisible. But maybe by writing this down, I make myself seen agai
 
 {{% column %}}
 
-![](https://humane.club/wp-content/uploads/2024/01/dhara-shah.png)
+![](/media/humane/2024/01/dhara-shah.webp)
 
 {{% /column %}}
 

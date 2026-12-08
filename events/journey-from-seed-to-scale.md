@@ -36,7 +36,7 @@ Here is another influencer talking about the same thing.
 
 ### Insights from the panel discussion on entrepreneurship
 
-![](https://humane.club/wp-content/uploads/sites/6/2020/11/1F88MOTSIfmttRUOevclFPw.jpeg)
+![](/media/2020/11/1F88MOTSIfmttRUOevclFPw.webp)
 
 - **Funding**: Before going for funding, it is important to ask *if* you need to go for funding. While investors can provide extra capital, you need to be clear about the path that you’re taking. Don’t raise funds until you absolutely need it. Once you get investors, you become answerable to them.
 - **Investors**: While approaching investors, it’s important to talk about the “why” of your business. When you talk about your motives behind starting the business and where you’re planning to take it, it creates excitement in the investor to know more. The first meeting should be about showing the investor a teaser of what’s about to come.
