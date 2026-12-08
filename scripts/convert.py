@@ -30,7 +30,7 @@ UPLOADS = "/wp-content/uploads/sites/9/"
 FOLDERS = {"post": "posts", "page": "pages", "wp_block": "posts", "event": "events", "product": "products"}
 # Login, commerce and search pages are not carried over.
 REMOVED = {"/login/", "/checkout/", "/confirmation/", "/orders/", "/payment-history/",
-           "/billing-and-plans/", "/pricing/", "/wish-list/", "/search/"}
+           "/billing-and-plans/", "/pricing/", "/wish-list/", "/search/", "/contact-us/"}
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 BLOCK = re.compile(r"<!--\s*(/)?wp:([a-z][\w/-]*)\s*(\{(?:(?!-->).)*?\})?\s*(/)?-->", re.S)
 
@@ -84,6 +84,23 @@ def php(value):
         return read(0)[0]
     except (ValueError, IndexError):
         return None
+
+
+# The theme's named colours, read from the live site.
+PALETTE = {"primary-main": "#5b197b", "primary-dark": "#5b197b", "primary-faded": "#f0eef6", "secondary-main": "#ddcaed",
+           "brightness-7": "#121212", "brightness-46": "#767676", "brightness-86": "#dbdbdb", "brightness-93": "#ededed",
+           "brightness-97": "#f6f6f6", "brightness-100": "#ffffff"}
+
+
+def colour(attrs, kind="background"):
+    """A block's background or text colour as #rrggbb, or "" if it has none."""
+    named = attrs.get("backgroundColor" if kind == "background" else "textColor", "")
+    value = PALETTE.get(named) or ((attrs.get("style") or {}).get("color") or {}).get(kind, "")
+    return value if re.fullmatch(r"#[0-9a-fA-F]{6}", value) else ""
+
+
+def is_dark(value):
+    return bool(value) and sum(int(value[i:i + 2], 16) * w for i, w in ((1, .299), (3, .587), (5, .114))) < 110
 
 
 # ---------------------------------------------------------------- source data
@@ -199,7 +216,7 @@ class Document:
     def __init__(self, site, item):
         self.site, self.item = site, item
         self.where = site.url(text(item, "link")) if text(item, "link").startswith(SITE) else text(item, "link")
-        self.keep, self.extra = [], {}
+        self.keep, self.extra, self.align = [], {}, ""
 
     def hold(self, value):
         self.keep.append(value)
@@ -265,9 +282,8 @@ class Document:
         if name == "humane-blocks/tenthousand":
             self.note("needs-data", f"Ten thousand collection {attrs.get('tenthousand_id')}: {attrs.get('tenthousand_name')}")
             return self.line(short("collection", id=attrs.get("tenthousand_id"), name=attrs.get("tenthousand_name")))
-        if name == "humane-blocks/contact":
-            self.note("needs-data", "contact form fields")
-            return self.line(short("contact", title=attrs.get("contact_name")))
+        if name == "humane-blocks/contact":  # forms are not carried over
+            return ""
         if name == "humane-blocks/people":
             people = [{"name": p.get("name", ""), "bio": EMAIL.sub("", p.get("bio", "")),
                        "photo": self.site.url(p.get("photo", ""), self.where) if p.get("photo") else "",
@@ -284,7 +300,8 @@ class Document:
             tax = q.get("taxQuery") or {}
             categories = [self.site.terms.get(str(t), str(t)) for t in tax.get("category", [])]
             tags = [self.site.tags.get(str(t), str(t)) for t in tax.get("post_tag", [])]
-            return self.line(short("postlist", categories=",".join(categories), tags=",".join(tags),
+            rows = any(n == "columns" for n, _, _ in walk(nodes))  # title beside picture, not a grid
+            return self.line(short("postlist", layout="list" if rows else "", categories=",".join(categories), tags=",".join(tags),
                                    count=str(q.get("perPage", 10)), offset=str(q.get("offset") or "")))
         if name.startswith(("post-", "query-")):
             return ""
@@ -293,11 +310,9 @@ class Document:
         if name == "ub/content-toggle-panel-block":
             return self.wrap("details", inner(), summary=attrs.get("panelTitle"))
         if name == "columns":
-            cols = [n for n in nodes if not isinstance(n, str) and n[0] == "column"]
-            rendered = [self.children(c[2], depth) for c in cols]
-            if len(rendered) > 1 and any("<img" in r for r in rendered):
-                return self.wrap("columns", "".join(self.wrap("column", r) for r in rendered))
-            return "".join(rendered)
+            return self.columns(attrs, nodes, depth)
+        if name == "group" and colour(attrs):
+            return self.wrap("columns", self.column(attrs, nodes, inner()))
         if name == "media-text":
             return self.wrap("media-text", inner(), position=attrs.get("mediaPosition"))
         if name == "cover":
@@ -306,8 +321,16 @@ class Document:
             return self.wrap("cover", body, image=image)
         if name == "gallery":
             return self.wrap("gallery", inner())
+        if name == "buttons":
+            self.align = (attrs.get("layout") or {}).get("justifyContent", "")
+            out = inner()
+            self.align = ""
+            return out
         if name == "button":
-            return self.buttons(inner())
+            background, words = colour(attrs), colour(attrs, "text")
+            custom = background not in ("", PALETTE["primary-dark"])
+            return self.buttons(inner(), bg=background if custom else "", color=words if custom else "",
+                                align=self.align if self.align in ("center", "right") else "")
         if name == "code":
             return self.code(inner())
         if name == "table":
@@ -385,13 +408,44 @@ class Document:
         }
         return self.line(short("recipe", index=str(self.add("recipes", recipe))))
 
-    def buttons(self, body):
+    def column(self, attrs, nodes, rendered, width=""):
+        """One column or coloured box, with the parts of its WordPress styling that show."""
+        classes = attrs.get("className", "")
+        background = colour(attrs)
+        first = next((n for n in nodes if not isinstance(n, str) and n[0] != "spacer"), None)
+        headings = [n[1] for n in nodes if not isinstance(n, str) and n[0] == "heading"]
+        return self.wrap(
+            "column", rendered, width=width, bg=background, dark="true" if is_dark(background) else "",
+            border="true" if "hc-border-primary-main" in classes else "",
+            accent=next((c for c in (colour(h, "text") for h in headings)
+                         if c and c not in PALETTE.values()), ""),
+            align="center" if headings and all(h.get("textAlign") == "center" for h in headings) else "",
+            valign="middle" if attrs.get("verticalAlignment") == "center" else "",
+            eyebrow="true" if first and first[0] == "paragraph" and
+            ((first[1].get("style") or {}).get("typography") or {}).get("textTransform") == "uppercase" else "")
+
+    def columns(self, attrs, nodes, depth):
+        found = [n for n in nodes if not isinstance(n, str) and n[0] == "column"]
+        rendered = [self.children(c[2], depth) for c in found]
+        filled = [bool(re.sub(r"<(?!img|iframe|video|hr)[^>]*>|&nbsp;|\s", "", r)) for r in rendered]
+        styled = any(colour(c[1]) or "hc-border-primary-main" in c[1].get("className", "") for c in found)
+        if sum(filled) < 2 and not styled:  # nothing to put side by side
+            return "".join(rendered)
+        widths = [float(str(c[1].get("width") or "0").rstrip("%") or 0) for c in found]
+        if any(widths):  # columns without a width share what is left
+            share = max(100 - sum(widths), 0) / (widths.count(0) or 1)
+            widths = [w or share for w in widths]
+        inner = "".join(self.column(c[1], c[2], r, width=f"{w:g}" if w else "")
+                        for c, r, w in zip(found, rendered, widths))
+        return self.wrap("columns", inner, stack="never" if attrs.get("isStackedOnMobile") is False else "")
+
+    def buttons(self, body, **style):
         out = []
         for tag, label in re.findall(r"<a\b([^>]*)>(.*?)</a>", body, re.S):
             href = re.search(r'href="([^"]*)"', tag)
             label = re.sub(r"<[^>]+>", "", label).strip()
             if label:
-                out.append(self.line(short("button", url=self.site.url(href[1], self.where) if href else "", text=label)))
+                out.append(self.line(short("button", url=self.site.url(href[1], self.where) if href else "", text=label, **style)))
         return "".join(out)
 
     def code(self, body):
@@ -460,6 +514,9 @@ class Document:
         body = re.sub(r"<mark\b[^>]*>(.*?)</mark>", lambda m: self.hold("<mark>") + m[1] + self.hold("</mark>"), body, flags=re.S)
         body = re.sub(r"<(/?)h1\b", r"<\1h2", body)
         body = re.sub(r"</?span\b[^>]*>", "", body)  # spans carry only styling
+        # A Markdown heading is one line, so its line breaks are kept as <br>.
+        body = re.sub(r"(<h[2-6]\b[^>]*>)(.*?)(</h[2-6]>)",
+                      lambda m: m[1] + re.sub(r"<br\s*/?>\s*", lambda _: self.hold("<br>"), m[2].strip()) + m[3], body, flags=re.S)
         # Spaces just inside bold or italics would leave the ** markers showing; move them outside.
         space = r"(?:&nbsp;|\xa0|[ \t\n]|<br\s*/?>)+"
         for _ in range(2):
@@ -739,6 +796,18 @@ def aggregations(site):
     return sorted(out, key=lambda e: e["date"], reverse=True)
 
 
+def redirect_pages(root):
+    """GitHub Pages has no server redirects, so each removed address gets a page that forwards home."""
+    page = ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><title>NariShakti</title>'
+            f'<link rel="canonical" href="{SITE.rstrip("/")}/"><meta name="robots" content="noindex">'
+            '<meta http-equiv="refresh" content="0; url=/"></head>'
+            '<body><a href="/">Continue to NariShakti</a></body></html>\n')
+    for url in sorted(REMOVED):
+        target = root / "static" / url.strip("/") / "index.html"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(page)
+
+
 def main(xml, root="."):
     root = Path(root)
     site = Site(xml, root)
@@ -764,6 +833,7 @@ def main(xml, root="."):
     data.mkdir(exist_ok=True)
     (data / "listings.yml").write_text(yaml(listings(site, written)) + "\n")
     (data / "aggregations.yml").write_text(yaml(aggregations(site)) + "\n")
+    redirect_pages(root)
     (data / "redirects.yml").write_text(yaml({u: "/" for u in sorted(REMOVED)}) + "\n")
     (root / "metadata.yml").write_text(yaml(metadata(site, {u for u, _ in results})) + "\n")
 

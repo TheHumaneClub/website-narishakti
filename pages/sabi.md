@@ -20,8 +20,20 @@ Welcome to Sabi's blog. Sabi is a 8-year-old builder, warrior, and seller. She r
 
 ### Featured
 
+{{% columns %}}
+
+{{% column width="50" %}}
+
 {{< postlist categories="sell" count="1" >}}
 
+{{% /column %}}
+
+{{% column width="50" %}}
+
 {{< postlist categories="sell" count="1" offset="1" >}}
+
+{{% /column %}}
+
+{{% /columns %}}
 
 {{< listing id="404" title="Sabi's Blog" >}}

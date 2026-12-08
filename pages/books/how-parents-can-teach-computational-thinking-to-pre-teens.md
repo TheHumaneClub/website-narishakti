@@ -11,7 +11,7 @@ author: "dhara-shah"
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="50" %}}
 
 ## <mark>A Parent's Guide: Computational Thinking for </mark>*<mark>Pre-Teens</mark>*
 
@@ -21,11 +21,11 @@ author: "dhara-shah"
 
 By **Dhara Shah**
 
-{{< button url="#explore-toc" text="Explore the Book ↓" >}}
+{{< button url="#explore-toc" text="Explore the Book ↓" bg="#e8b84b" color="#121212" >}}
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="35" %}}
 
 ![](/media/2026/04/ct-parents-dhara.webp)
 
@@ -35,11 +35,19 @@ By **Dhara Shah**
 
 ### ABOUT THIS BOOK
 
+{{% columns %}}
+
+{{% column width="50" %}}
+
 Most books on computational thinking are written by educators for classrooms. This one is written by a parent who did it with her 9yo daughter in 15 days and an AI chatbot.
 
 It is part memoir: the real story of what happened across twelve sessions. And it is part guide: the practical method any parent can follow, with conversation prompts, offline activities, and AI prompts drawn directly from the sessions.
 
 No computer science degree required. No expensive equipment. Just a curious child and a parent willing to think alongside them.
+
+{{% /column %}}
+
+{{% column width="50" %}}
 
 **YEAR WHEN WRITTEN**
 
@@ -56,6 +64,10 @@ Memoir and guide
 **COMPANION**
 
 [**Children's Story Book**](/books/computational-thinking-for-pre-teens/ "Children's Story Book ")
+
+{{% /column %}}
+
+{{% /columns %}}
 
 ---
 

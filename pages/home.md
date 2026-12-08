@@ -14,9 +14,7 @@ build:
   list: "never"
 ---
 
-Life,\
-*<mark>by design.</mark>*
----
+## Life,<br>*<mark>by design.</mark>*
 
 Field notes on raising children, running a home, and building a life with **rigour, cultural rootedness, and intellectual honesty**. Systems thinking and the Indic lens, applied to family life.
 
@@ -26,39 +24,83 @@ Field notes on raising children, running a home, and building a life with **rig
 
 ### Fresh OFF THE Notebook
 
-{{< postlist categories="parenting,health,home-os,pregnancy,wealth" count="4" >}}
+{{< postlist layout="list" categories="parenting,health,home-os,pregnancy,wealth" count="4" >}}
 
 ---
 
 ### SIX AREAS
 
+{{% columns %}}
+
+{{% column bg="#ffffff" border="true" %}}
+
 #### 👫 Parenting
 
 Documented responses to real challenges we faced while raising our children. Start with the skill or the age that's most relevant to you.
+
+{{% /column %}}
+
+{{% column bg="#ffffff" border="true" %}}
 
 #### 🍜 Health
 
 How our family eats, moves, and recovers. For children and adults equally.
 
+{{% /column %}}
+
+{{% /columns %}}
+
+{{% columns %}}
+
+{{% column bg="#ffffff" border="true" %}}
+
 #### 🏠 Home OS
 
 The operational infrastructure of family life. If it lives only in your head, it will cost you every single day.
+
+{{% /column %}}
+
+{{% column bg="#ffffff" border="true" %}}
 
 #### 💰 Wealth
 
 The financial architecture of a family and long-horizon decisions for people who build wealth rather than just accumulate it.
 
+{{% /column %}}
+
+{{% /columns %}}
+
+{{% columns %}}
+
+{{% column bg="#ffffff" border="true" %}}
+
 #### 👩🏻‍💻 Work
 
 Building Humane Club alongside raising two daughters. The specific texture of founder life as a woman in India.
+
+{{% /column %}}
+
+{{% column bg="#ffffff" border="true" %}}
 
 #### 🤰🏻Pregnancy
 
 From conception through the first year: prenatal care, postpartum recovery, breastfeeding, weaning, and how we navigated all of it.
 
+{{% /column %}}
+
+{{% /columns %}}
+
+{{% columns %}}
+
+{{% column bg="#121212" dark="true" %}}
+
 ### *The Indic tradition is not a category here.*
 
 ### *It is a* <mark>lens that runs through everything</mark>.
+
+{{% /column %}}
+
+{{% /columns %}}
 
 ---
 
@@ -70,30 +112,69 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 
 ### SABI'S CORNER
 
+{{% columns %}}
+
+{{% column bg="#5b197b" dark="true" eyebrow="true" %}}
+
 Our older daughter
 
-### *Sabi's world,*\
-*in her own words.*
+{{% columns %}}
 
-{{< button url="/sabi" text="Visit Sabi's Blog →" >}}
+{{% column width="33.33" %}}
+
+### *Sabi's world,*<br>*in her own words.*
+
+{{% /column %}}
+
+{{% column width="66.66" %}}
+
+{{< button url="/sabi" text="Visit Sabi's Blog →" bg="#e8b84b" color="#121212" align="right" >}}
+
+{{% /column %}}
+
+{{% /columns %}}
 
 ---
+
+{{% columns %}}
+
+{{% column accent="#e8b84b" %}}
 
 ### *10*
 
 Years old
 
+{{% /column %}}
+
+{{% column accent="#e8b84b" %}}
+
 ### *1,292*
 
 Pages of Maratha history read in one year
+
+{{% /column %}}
+
+{{% column accent="#e8b84b" %}}
 
 ### *5+*
 
 Years running Snug Monsters
 
+{{% /column %}}
+
+{{% column accent="#e8b84b" %}}
+
 ### *3*
 
 Books published
+
+{{% /column %}}
+
+{{% /columns %}}
+
+{{% /column %}}
+
+{{% /columns %}}
 
 Sabi writes her own blog, runs her own business, and has published her first book. That arc wasn't curated for the internet. It was documented, including the hard parts.
 
@@ -103,7 +184,7 @@ Sabi writes her own blog, runs her own business, and has published her first boo
 
 {{% columns %}}
 
-{{% column %}}
+{{% column border="true" %}}
 
 ![](/media/2026/11/scientific-thinking-cover-edited.webp)
 
@@ -119,7 +200,7 @@ Read more →
 
 {{% /column %}}
 
-{{% column %}}
+{{% column border="true" %}}
 
 ![](/media/2026/11/ct-for-preeten-book-cover-edited.webp)
 
@@ -135,7 +216,7 @@ Read more →
 
 {{% /column %}}
 
-{{% column %}}
+{{% column border="true" %}}
 
 ![](/media/2026/11/sabirmala-book-cover-edited.webp)
 
@@ -153,4 +234,4 @@ A Sabarimala Travelogue by an 8-Year-Old Gujarati Girl.
 
 {{% /columns %}}
 
-{{< button url="/books" text="Browse all books →" >}}
+{{< button url="/books" text="Browse all books →" align="center" >}}

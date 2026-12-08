@@ -54,7 +54,7 @@ Sabi completed the 100-piece Jungle Puzzle.
 
 ![](/media/2023/09/100-piece-puzzle.webp)
 
-{{% columns %}}
+{{% columns stack="never" %}}
 
 {{% column %}}
 
@@ -124,7 +124,7 @@ However, by the end of the third try, she finished the entire puzzle on her own 
 
 After [finishing a puzzle](/evergreen-notes/250-piece-puzzle/ "her last puzzle"), Sabi took a break. Months later, we got her a 500-piece Underwater Puzzle because she liked sea creatures. Sabi embraced the challenge, facing her first 500-piece puzzle.
 
-{{% columns %}}
+{{% columns stack="never" %}}
 
 {{% column %}}
 
@@ -142,7 +142,7 @@ After [finishing a puzzle](/evergreen-notes/250-piece-puzzle/ "her last puzzle")
 
 After finishing a [500-piece puzzle](/evergreen-notes/500-piece-puzzle/ "500-piece puzzle"), one might think of jumping to a 1000-piece one. However, taking it slow, we picked another 500-piece puzzle: an Evening Street Puzzle. Its shading made it a bit trickier.
 
-{{% columns %}}
+{{% columns stack="never" %}}
 
 {{% column %}}
 
@@ -236,7 +236,7 @@ Over time, we found a cool puzzle that showcased Indian culture and cities, unli
 
 Sabi began working on the 2000-piece Wild Animals Puzzle in mid-November, and it took her an impressive month and a half to complete.
 
-{{% columns %}}
+{{% columns stack="never" %}}
 
 {{% column %}}
 
@@ -258,7 +258,7 @@ Sabi began working on the 2000-piece Wild Animals Puzzle in mid-November, and it
 
 {{% /columns %}}
 
-{{% columns %}}
+{{% columns stack="never" %}}
 
 {{% column %}}
 

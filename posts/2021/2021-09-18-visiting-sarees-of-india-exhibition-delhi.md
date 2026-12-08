@@ -16,13 +16,13 @@ Living in Delhi offers rich cultural experiences, like the annual Saree and Hand
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="66.66" %}}
 
 ![](/media/2023/09/20210918_125532.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="33.33" %}}
 
 ![](/media/2023/09/20210918_125351.webp)
 

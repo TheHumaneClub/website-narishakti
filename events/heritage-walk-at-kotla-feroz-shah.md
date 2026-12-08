@@ -20,7 +20,7 @@ event_timezone: "Asia/Kolkata"
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="65" %}}
 
 ### About the walk
 
@@ -38,13 +38,13 @@ Now in ruins, the historic monument still stands as a memoir of Delhi’s histor
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="30" valign="middle" %}}
 
 ![](/media/2023/02/unnamed-3.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="70" %}}
 
 **Adv. Dr. Harsh Pathak**
 
@@ -68,7 +68,7 @@ He is associated with the International Council for Monuments and Sites (ICOMOS)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="35" bg="#f6f6f6" %}}
 
 ### Details
 

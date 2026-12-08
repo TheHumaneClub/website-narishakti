@@ -15,7 +15,7 @@ evergreen_note: true
 
 After finishing a [500-piece puzzle](/evergreen-notes/500-piece-puzzle/ "500-piece puzzle"), one might think of jumping to a 1000-piece one. However, taking it slow, we picked another 500-piece puzzle: an Evening Street Puzzle. Its shading made it a bit trickier.
 
-{{% columns %}}
+{{% columns stack="never" %}}
 
 {{% column %}}
 

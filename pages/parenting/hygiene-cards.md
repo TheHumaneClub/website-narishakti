@@ -24,7 +24,7 @@ image: "/media/2020/11/hygiene-cards-1-png.webp"
 
 {{< license type="by/4.0" >}}
 
-{{< button url="https://mc.cognitive.ly/hygiene-cards" text="Download PDF" >}}
+{{< button url="https://mc.cognitive.ly/hygiene-cards" text="Download PDF" bg="#0e5ea5" color="#ffffff" >}}
 
 {{% /column %}}
 
@@ -56,7 +56,7 @@ This could help move your child to follow your cues and effect a change in their
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="50" %}}
 
 ![](/media/2020/11/dhara.webp)
 
@@ -64,7 +64,7 @@ Dhara is a visual communicator and runs The Humane Club.
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="50" %}}
 
 ![](/media/2022/10/sanya-1-png-637×618-.webp)
 
@@ -80,13 +80,33 @@ Our illustrations have been drawn by Yatish. He is an IIT Delhi graduate who is 
 
 {{% /columns %}}
 
+{{% columns %}}
+
+{{% column %}}
+
 ## Join us on a mission to help our children change hygiene behaviour quickly.
+
+{{% /column %}}
+
+{{% column %}}
 
 Our cards are based on research and will help your child imagine abstractions and visualise ideas and answer the question “Momma, what is a Virus?”. These cards aim to emphasise repetition and lower the cognitive load for a child to learn.
 
 Carry these compact-sized cards in your handbag. Use them to introduce and discuss agreeable behaviors. Use them to educate, bond, and play with your child. Re-visit the relevant card and remind them each time the child forgets or makes a mistake.
 
+{{% /column %}}
+
+{{% /columns %}}
+
+{{% columns %}}
+
+{{% column %}}
+
 ## What's inside
+
+{{% /column %}}
+
+{{% column %}}
 
 This deck covers:
 
@@ -102,7 +122,11 @@ This deck covers:
 
 Be the social distancing superhero your child needs. Download the illustrations by subscribing.
 
-{{< button url="https://mc.cognitive.ly/hygiene-cards" text="Download PDF" >}}
+{{< button url="https://mc.cognitive.ly/hygiene-cards" text="Download PDF" bg="#0e5ea5" color="#ffffff" >}}
+
+{{% /column %}}
+
+{{% /columns %}}
 
 ## 
 

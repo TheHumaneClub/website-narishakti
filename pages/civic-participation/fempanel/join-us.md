@@ -9,6 +9,10 @@ type: "pages"
 author: "dhara-shah"
 ---
 
+{{% columns %}}
+
+{{% column %}}
+
 ## Women Experts, get featured
 
 We’re Fempanel. A platform to discover women experts across industries. We’re on a mission to bring gender diversity to the events next to you.
@@ -21,6 +25,10 @@ Get connected with event organizers interested in engaging women and gender non-
 
 Reach out to us on email below and we will get back to you with details. Here’s to saying goodbye to all-male panels!
 
+{{% /column %}}
+
+{{% column %}}
+
 ## Know a great speaker? Nominate them
 
 Know a great speaker? 
@@ -32,5 +40,9 @@ Let us know so we can invite them to be part of our directory and amplify their 
 Fempanel partners with and supports organizations who are also passionate about diversity on stage.
 
 We want to team up with colleges, organizations, communities and groups to offer our members an opportunity to speak on stage in front of an audience. We love exploring ways we can best support organizations who are doing great work.
+
+{{% /column %}}
+
+{{% /columns %}}
 
 **Reach out to us at <dharashah410@humane.club> and <harshita@mashglobal.org>**

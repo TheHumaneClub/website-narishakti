@@ -16,13 +16,13 @@ During the Covid-19 lockdown, we had more free time. We taught Sabi doodling to 
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="66" %}}
 
 ![](/media/2023/09/20210606_103604-1.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="32" %}}
 
 ![](/media/2023/09/20210608_131142.webp)
 

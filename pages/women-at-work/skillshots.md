@@ -64,8 +64,20 @@ The past speakers have been from the civil society, entrepreneurship ecosystem 
 
 ---
 
+{{% columns %}}
+
+{{% column width="30" %}}
+
 ## Contributors
 
 Dhara is the host of the podcast and Vaibhav helps with audio/ video production
 
+{{% /column %}}
+
+{{% column width="70" %}}
+
 {{< people index="0" >}}
+
+{{% /column %}}
+
+{{% /columns %}}

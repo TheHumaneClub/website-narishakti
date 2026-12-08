@@ -66,6 +66,10 @@ After all, our movement only gets stronger as more of you join to be a part of t
 
 Looking to get more involved with Fempanel? Check out the options below:
 
+{{% columns %}}
+
+{{% column bg="#f0eef6" %}}
+
 ### Get Featured
 
 Women experts across industries:
@@ -73,6 +77,10 @@ Women experts across industries:
 We're excited to have you onboard & enable more speaking gigs your way
 
 {{< button url="/civic-participation/fempanel/join-us/" text="apply here" >}}
+
+{{% /column %}}
+
+{{% column bg="#f0eef6" %}}
 
 ### Nominate
 
@@ -82,6 +90,10 @@ Nominate one/all your female heroes using the form below
 
 {{< button url="/civic-participation/fempanel/join-us/" text="apply here" >}}
 
+{{% /column %}}
+
+{{% column bg="#f0eef6" %}}
+
 ### Partner/ Collaborate
 
 Event organizers and partners:
@@ -89,6 +101,10 @@ Event organizers and partners:
 Let us promote your efforts with our campaign. We'd be honoured
 
 {{< button url="/civic-participation/fempanel/join-us/" text="apply here" >}}
+
+{{% /column %}}
+
+{{% /columns %}}
 
 ## Contributors
 

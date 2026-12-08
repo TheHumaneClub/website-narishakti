@@ -118,9 +118,21 @@ One year ago, Sabi began working out with Hanuman Gada and Mudgar, starting with
 
 Swinging the 7-year-old as a Hanuman Gada.
 
+{{% columns %}}
+
+{{% column %}}
+
 {{< youtube id="qRsRnXh-36Y" >}}
 
+{{% /column %}}
+
+{{% column %}}
+
 {{< youtube id="X7JrTi9XbtI" >}}
+
+{{% /column %}}
+
+{{% /columns %}}
 
 ---
 
@@ -164,12 +176,24 @@ Due to Sabi's training with Hanuman Gada, she now feels she is an active member 
 
 {{% /columns %}}
 
+{{% columns %}}
+
+{{% column %}}
+
 {{< youtube id="QwUAtfBjwGs" >}}
 
 Why not walk like other bipeds?
 
+{{% /column %}}
+
+{{% column %}}
+
 {{< youtube id="S46S0YDpgJw" >}}
 
 As Sabi's arm strength grows, she is attempting to evolve from cartwheel to hand stands.
+
+{{% /column %}}
+
+{{% /columns %}}
 
 {{< youtube id="ln4ZLCmmSUM" >}}

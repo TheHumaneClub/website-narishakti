@@ -18,11 +18,11 @@ image: "/media/2022/02/OUTdoors-Cover-scaled.webp"
 
 Enabling awareness and action to achieve sustainable development through the lens of heritage & culture.
 
-{{< button url="/parenting/outdoor-activities/" text="About" >}}
+{{< button url="/parenting/outdoor-activities/" text="About" align="center" >}}
 
-{{< button url="#work" text="Our work" >}}
+{{< button url="#work" text="Our work" align="center" >}}
 
-{{< button url="#partners" text="Our partners" >}}
+{{< button url="#partners" text="Our partners" align="center" >}}
 
 {{% cover image="/media/2022/02/OUTdoors-Cover-scaled.webp" %}}
 

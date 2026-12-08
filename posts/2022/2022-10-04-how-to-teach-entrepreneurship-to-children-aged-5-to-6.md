@@ -182,13 +182,13 @@ By the fourth Sunday, Sabi felt more confident. She was consistently earning ₹
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="66.66" %}}
 
 {{< figure src="/media/2022/10/1_mhT6mchNonTN8X0krLsckw.webp" caption="This is a photo from her birthday and not the day she paid her Karate fees. But it broadly looked like this." >}}
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="33.33" %}}
 
 Till date, Sabi amassed ₹3000, with a consistent monthly revenue of ₹2000.
 

@@ -127,7 +127,7 @@ I'd been braced for the excitement — she'd been waiting eleven sessions. The c
 
 ![](/media/2026/03/TheDetectiveCase-ezgif.com-video-to-gif-converter-1.webp)
 
-{{< button url="https://the-detective-case.vercel.app/" text="Play Game 👾" >}}
+{{< button url="https://the-detective-case.vercel.app/" text="Play Game 👾" bg="#f6bb42" color="#121212" align="center" >}}
 
 ## What this is actually building
 

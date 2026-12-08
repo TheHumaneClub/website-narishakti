@@ -18,17 +18,17 @@ excerpt: "On top of documenting family life on NariShakti, we write books about 
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="20" %}}
 
 ![](/media/2026/11/scientific-thinking-cover.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="66.66" %}}
 
-{{< button text="Sabi Parikh" >}}
+{{< button text="Sabi Parikh" bg="#fef7e6" color="#8b6a00" >}}
 
-{{< button text="2026" >}}
+{{< button text="2026" bg="#fef7e6" color="#8b6a00" >}}
 
 ### Scientific Thinking for Pre-Teens
 
@@ -44,17 +44,17 @@ excerpt: "On top of documenting family life on NariShakti, we write books about 
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="20" %}}
 
 ![](/media/2026/11/ct-for-preeten-book-cover-edited.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="66.66" %}}
 
-{{< button text="Sabi Parikh" >}}
+{{< button text="Sabi Parikh" bg="#fef7e6" color="#8b6a00" >}}
 
-{{< button text="2026" >}}
+{{< button text="2026" bg="#fef7e6" color="#8b6a00" >}}
 
 ### Computational Thinking for Pre-Teens
 
@@ -72,17 +72,17 @@ excerpt: "On top of documenting family life on NariShakti, we write books about 
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="20" %}}
 
 ![](/media/2026/11/sabirmala-book-cover-edited.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="66.66" %}}
 
-{{< button text="SABI PARIKH" >}}
+{{< button text="SABI PARIKH" bg="#fef7e6" color="#8b6a00" >}}
 
-{{< button text="2025" >}}
+{{< button text="2025" bg="#fef7e6" color="#8b6a00" >}}
 
 ### How I Met Ayyappa (and Other Adventures)
 

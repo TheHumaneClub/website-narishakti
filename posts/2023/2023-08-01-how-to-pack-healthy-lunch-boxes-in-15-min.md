@@ -222,18 +222,6 @@ Sautéed [noodles](/evergreen-notes/zucchini-noodles/), [grilled paneer](/everg
 
 {{% /columns %}}
 
-{{% columns %}}
-
-{{% column %}}
-
 ![](/media/2023/09/Cb_mrZfvMyb.webp)
 
 [Hummus](/evergreen-notes/hummus/) with 🥒, Beet Root, 🫒, 🍒 🍅, and 🌿.
-
-{{% /column %}}
-
-{{% column %}}
-
-{{% /column %}}
-
-{{% /columns %}}

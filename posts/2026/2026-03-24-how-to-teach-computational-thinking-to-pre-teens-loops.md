@@ -97,7 +97,7 @@ When you know the thing you're building from the inside, when you've been a play
 
 ![](/media/2026/03/TheDuckChampion-ezgif.com-optimize.webp)
 
-{{< button url="https://the-duck-champion.vercel.app/" text="Play Game 👾" >}}
+{{< button url="https://the-duck-champion.vercel.app/" text="Play Game 👾" bg="#f6bb42" color="#121212" align="center" >}}
 
 ## What this is actually building
 

@@ -16,13 +16,13 @@ When Sabi moved from Class 1 to Class 2, she realized her beloved class teacher 
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="33.33" %}}
 
 ![](/media/2023/09/20230317_072004.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="66.66" %}}
 
 ![](/media/2023/09/20230317_072022.webp)
 

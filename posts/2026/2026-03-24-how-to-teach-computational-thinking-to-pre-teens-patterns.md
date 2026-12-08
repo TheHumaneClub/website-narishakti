@@ -186,7 +186,7 @@ This is what she told me afterwards: when you ask a computer to do something, yo
 
 ![](/media/2026/04/NumberPatterns-ezgif.com-video-to-gif-converter.webp)
 
-{{< button url="https://number-patterns-pi.vercel.app/" text="Play Game 👾" >}}
+{{< button url="https://number-patterns-pi.vercel.app/" text="Play Game 👾" bg="#f6bb42" color="#121212" align="center" >}}
 
 ## What this is actually building
 

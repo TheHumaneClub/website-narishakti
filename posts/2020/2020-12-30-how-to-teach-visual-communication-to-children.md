@@ -58,7 +58,7 @@ When Sabi had trouble remembering the Kata steps, she used her doodling skills t
 
 Quarantine disrupted our daily routines, so we created a new family schedule. Sabi drew her own version.
 
-{{< button url="https://www.instagram.com/p/CBYf2E_Hrjk/" text="Watch the video →" >}}
+{{< button url="https://www.instagram.com/p/CBYf2E_Hrjk/" text="Watch the video →" align="center" >}}
 
 {{< figure src="/media/2023/09/534978578-scheduled-doodled-edited.webp" alt="Using visual communication to plan schedule." caption="Using visual communication to plan schedule." >}}
 
@@ -100,7 +100,7 @@ Sabi wanted to write story book but realized she doesn't know how to write in wo
 
 This helped her to develop her imagination and communication skills.
 
-{{< button url="https://www.instagram.com/p/CAqOu0vHfuR/?img_index=5" text="Watch the video →" >}}
+{{< button url="https://www.instagram.com/p/CAqOu0vHfuR/?img_index=5" text="Watch the video →" align="center" >}}
 
 {{< figure src="/media/2023/09/534978720-cat-story-doodled.webp" alt="Using visual communication to storytell" caption="Using visual communication to storytell" >}}
 

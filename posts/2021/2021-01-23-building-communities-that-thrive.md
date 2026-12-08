@@ -33,19 +33,19 @@ hide_cover: true
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="29" %}}
 
 [Listen on Apple Podcasts](https://podcasts.apple.com/in/podcast/skillshots/id1548915009)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="29" %}}
 
 [Listen on Spotify](https://open.spotify.com/show/3TrQznp3n01fxjQCoM7qmt)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="29" %}}
 
 [Listen on Google Podcasts](https://podcasts.google.com/feed/aHR0cHM6Ly9tZWRpYS5yc3MuY29tL3NraWxsc2hvdHMvZmVlZC54bWw/episode/YjZiYTZhNjMtN2M1NS03ODAxLTM0NjYtMjJiMzFiNWU1Y2M3?sa=X&ved=0CAQQ8qgGahcKEwj43d-LvLLuAhUAAAAAHQAAAAAQAg)
 

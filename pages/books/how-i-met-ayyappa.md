@@ -11,7 +11,7 @@ author: "sabi-parrikh"
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="50" %}}
 
 ## <mark>How I Met</mark> *<mark>Ayyappa</mark>* <mark>(And Other Adventures)</mark>
 
@@ -21,13 +21,13 @@ author: "sabi-parrikh"
 
 By **Sabi Parikh**, age 8
 
-{{< button url="https://www.amazon.in/How-Met-Ayyappa-Other-Adventures-ebook/dp/B0FLQQF1C5" text="Buy the Book →" >}}
+{{< button url="https://www.amazon.in/How-Met-Ayyappa-Other-Adventures-ebook/dp/B0FLQQF1C5" text="Buy the Book →" bg="#e8b84b" color="#121212" >}}
 
 {{< button url="#explore-toc" text="Explore the Book ↓" >}}
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="35" %}}
 
 ![](/media/2026/04/sabirmala-book-cover.webp)
 
@@ -37,9 +37,17 @@ By **Sabi Parikh**, age 8
 
 ### ABOUT THIS BOOK
 
+{{% columns %}}
+
+{{% column width="50" %}}
+
 Sabi takes you on a heartfelt, funny, and vivid journey to India's most unique pilgrimage, told entirely through the eyes of a young girl.
 
 From train forts and coconut mishaps to temple rituals, river swims, and midnight fun, Sabi brings alive the wonder of a once-in-a-lifetime trip.
+
+{{% /column %}}
+
+{{% column width="50" %}}
 
 **YEAR WHEN WRITTEN**
 
@@ -56,6 +64,10 @@ Travelogue
 **AVAILABLE ON**
 
 Amazon India
+
+{{% /column %}}
+
+{{% /columns %}}
 
 ---
 

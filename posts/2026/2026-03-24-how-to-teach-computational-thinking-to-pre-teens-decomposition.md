@@ -146,7 +146,7 @@ Four specific pieces of feedback. One correction prompt. Clean output.
 
 ![](/media/2026/04/CracktheNutshell-ezgif.com-video-to-gif-converter.webp)
 
-{{< button url="https://break-and-make.vercel.app/" text="Play Game 👾" >}}
+{{< button url="https://break-and-make.vercel.app/" text="Play Game 👾" bg="#f6bb42" color="#121212" align="center" >}}
 
 ## What this is actually building
 

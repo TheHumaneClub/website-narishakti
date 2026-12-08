@@ -16,6 +16,6 @@ Sabi wanted to write story book but realized she doesn't know how to write in wo
 
 This helped her to develop her imagination and communication skills.
 
-{{< button url="https://www.instagram.com/p/CAqOu0vHfuR/?img_index=5" text="Watch the video →" >}}
+{{< button url="https://www.instagram.com/p/CAqOu0vHfuR/?img_index=5" text="Watch the video →" align="center" >}}
 
 {{< figure src="/media/2023/09/534978720-cat-story-doodled.webp" alt="Using visual communication to storytell" caption="Using visual communication to storytell" >}}

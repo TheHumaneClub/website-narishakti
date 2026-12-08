@@ -13,31 +13,31 @@ author: "dhara-shah"
 
 {{% columns %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2023/04/Canada-Consulate-General-Logo.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2021/06/humane-club-logo.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2023/02/logo-png.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2023/04/barefoot.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2021/07/f669d20db4364463e688db13f69abb2b.webp)
 
@@ -81,19 +81,19 @@ author: "dhara-shah"
 
 {{% columns %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2023/04/WCC-Primary-Logo.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2023/02/large-edited.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2023/02/SHALEEN-WADHWANA-Education-Logo.webp)
 
@@ -113,7 +113,7 @@ author: "dhara-shah"
 
 {{% columns %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 {{< figure src="/media/2020/11/56523230_1151972835009285_4940494317878771712_o-removebg-preview-e1622517487189.webp" caption="Outreach Partner" >}}
 
@@ -125,19 +125,19 @@ author: "dhara-shah"
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2020/11/Misfits-Logo.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2021/07/tiix.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2021/07/Lef40ahBQciFFHBxCgkp_29z6PulIkmKCkz3g.webp)
 
@@ -147,25 +147,25 @@ author: "dhara-shah"
 
 {{% columns %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 [Global Shapers Gurugram](https://humane.club/shapersgurugram/)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2021/03/new-delhi-1.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2021/03/mumbai.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2021/03/jaipur.webp)
 
@@ -199,13 +199,13 @@ author: "dhara-shah"
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 ![](/media/2021/03/ludhiana.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column valign="middle" %}}
 
 {{% /column %}}
 

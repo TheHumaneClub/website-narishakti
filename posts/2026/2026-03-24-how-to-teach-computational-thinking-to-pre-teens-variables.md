@@ -107,7 +107,7 @@ She'd caught a gap in my suggestion before I had and proposed the better solutio
 
 ![](/media/2026/04/PenguinFun-ezgif.com-video-to-gif-converter.webp)
 
-{{< button url="https://penguin-fun-seven.vercel.app/" text="Play Game 👾" >}}
+{{< button url="https://penguin-fun-seven.vercel.app/" text="Play Game 👾" bg="#f6bb42" color="#121212" align="center" >}}
 
 ## What this is actually building
 

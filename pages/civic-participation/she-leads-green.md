@@ -63,25 +63,73 @@ A series of capacity-building workshops to address employment issues faced by wo
 
 ---
 
+{{% columns %}}
+
+{{% column %}}
+
 ## Women are disproportionately impacted by climate change
 
+{{% /column %}}
+
+{{% column %}}
+
 Climate change impacts people differently - in terms of socio-economic status, age and gender. When solutions to climate change address these different realities, they are more effective and their impact ripples through society. Climate change can compound economic disadvantages: nearly 70% of those who live on less than US\$1 per day are women. Women face unequal access to funds to cover weather-related losses, lack of access to land, financial services, social capital, and technology making them vulnerable to food insecurity.
+
+{{% /column %}}
+
+{{% /columns %}}
+
+{{% columns %}}
+
+{{% column %}}
 
 ## Women have a huge role to play in climate change
 
+{{% /column %}}
+
+{{% column %}}
+
 Climate change impacts people differently - in terms of socio-economic status, age and gender. When solutions to climate change address these different realities, they are more effective and their impact ripples through society. Climate change can compound economic disadvantages: nearly 70% of those who live on less than US\$1 per day are women. Women face unequal access to funds to cover weather-related losses, lack of access to land, financial services, social capital, and technology making them vulnerable to food insecurity.
+
+{{% /column %}}
+
+{{% /columns %}}
+
+{{% columns %}}
+
+{{% column %}}
 
 ## Women are under-represented as climate decision maker
 
+{{% /column %}}
+
+{{% column %}}
+
 Climate change affects us all but women are not equally represented in climate policy decision-making. Globally, only 8% of cabinet members are women. Women’s unequal participation in decision-making and labor markets compound inequalities and often prevent them from fully contributing to climate-related planning, policymaking, and implementation.
+
+{{% /column %}}
+
+{{% /columns %}}
 
 ---
 
+{{% columns %}}
+
+{{% column width="30" %}}
+
 ## Media Coverage
+
+{{% /column %}}
+
+{{% column width="60" %}}
 
 Our work got covered in one of the notable independent digital magazine that publishes ideas and reportage on issues of development for India’s youth authored by our shaper Piyush Narang.
 
 Our work was also mentioned on the World Economic Forum's Agenda blog authored by our shaper [Anurit Kanti.](https://www.linkedin.com/in/anuritkanti)
+
+{{% /column %}}
+
+{{% /columns %}}
 
 {{< cards ids="10533,9409,9405,8881,8807,7941" >}}
 

@@ -137,7 +137,7 @@ Around the same time, Vasu became anxious that mumma might leave. She would clin
 
 Staying consistent and calm helped her understand that even though mim mim was ending, my presence wasn’t.
 
-### What I Finally Understood (This Time It All Worked Together)\
+### What I Finally Understood (This Time It All Worked Together)<br>
 
 Before even thinking about night weaning *this time*, I understood something clearly. If she wasn’t eating and playing well during the day, she **needed** mim mim at night.
 

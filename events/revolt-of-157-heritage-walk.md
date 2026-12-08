@@ -20,7 +20,7 @@ event_timezone: "Asia/Kolkata"
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="65" %}}
 
 ### About the walk
 
@@ -36,13 +36,13 @@ This heritage walk takes us through the landmarks in the old city of Delhi that 
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="30" valign="middle" %}}
 
 ![](/media/2022/12/jaya-edited.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="70" %}}
 
 Ms Jaya Nagar
 
@@ -63,7 +63,7 @@ A translator and presenter by profession, she started her organisation to take h
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="35" bg="#f6f6f6" %}}
 
 ### Details
 

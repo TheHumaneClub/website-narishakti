@@ -171,7 +171,7 @@ I watched her close the laptop and I didn't say anything for a moment. I wanted 
 
 ![](/media/2026/03/BuildAHouse1-ezgif.com-video-to-gif-converter.webp)
 
-{{< button url="https://construction-sequence.vercel.app/" text="Play Game 👾" >}}
+{{< button url="https://construction-sequence.vercel.app/" text="Play Game 👾" bg="#f6bb42" color="#121212" align="center" >}}
 
 ## What this is actually building
 

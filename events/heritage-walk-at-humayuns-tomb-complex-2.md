@@ -21,7 +21,7 @@ event_timezone: "Asia/Kolkata"
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="65" %}}
 
 ### About the walk
 
@@ -37,13 +37,13 @@ To commemorate the International Day of Persons with Disabilities, Soulful Safar
 
 {{% columns %}}
 
-{{% column %}}
+{{% column width="30" valign="middle" %}}
 
 ![](/media/2022/12/jaya-edited.webp)
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="70" %}}
 
 **Jaya Nagar, Founder T.H.E.**
 
@@ -59,7 +59,7 @@ Jaya Nagar is the founder of Tradition, Heritage, Ecology (T.H.E.), a Delhi-bas
 
 {{% /column %}}
 
-{{% column %}}
+{{% column width="35" bg="#f6f6f6" %}}
 
 ### Details
 

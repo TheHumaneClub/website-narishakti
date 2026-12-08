@@ -1,1 +1,8 @@
-<p><a class="button" href="{{ .Get "url" }}">{{ .Get "text" }}</a></p>
+{{- $style := "" }}
+{{- with .Get "bg" }}{{ $style = printf "background:%s;" . }}{{ end }}
+{{- with .Get "color" }}{{ $style = printf "%scolor:%s;" $style . }}{{ end -}}
+{{- if .Get "url" -}}
+<p{{ with .Get "align" }} class="{{ if eq . "center" }}center-line{{ else }}{{ . }}{{ end }}"{{ end }}><a class="button" href="{{ .Get "url" }}"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>{{ .Get "text" }}</a></p>
+{{- else -}}
+<p class="tag-line"><span class="tag"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>{{ .Get "text" }}</span></p>
+{{- end -}}
