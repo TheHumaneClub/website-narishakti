@@ -1,0 +1,16 @@
+# WordPress exports and backups: contain email addresses and personal details
+*.xml
+!layouts/**/*.xml
+*.zip
+*.sql
+
+# Local review output and test conversions
+/reports/
+/sample/
+
+# Build output and system files
+/public/
+/resources/
+.hugo_build.lock
+__pycache__/
+.DS_Store
