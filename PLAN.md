@@ -60,7 +60,6 @@ narishakti/
 ├── pages/
 │   ├── slug.md
 │   └── parent/slug.md           # needed: 4 slugs repeat under different parents
-├── notes/slug.md                # evergreen notes, including recipes
 ├── events/slug.md
 ├── products/slug.md             # information pages only, no price or buy button
 ├── data/
@@ -142,7 +141,7 @@ All 53 block types found in published content are covered below. The converter r
 | group (198), column/columns (916), `humane-blocks/container` (112), `super-normal/humane-container` (40) | Unwrap. Keep columns as a `columns` shortcode only where they hold images or cards side by side |
 | Inline styles (207 items), stray `meta`, `link`, `style`, decorative `svg` | Strip |
 | Hidden editor labels such as "Block Pattern: Regular" | Strip |
-| Reusable block references, `block` (123) | Copy the content into the page. Notes also keep their own page |
+| Reusable block references, `block` (123) | Copy the content into the page. Each note is also a post of its own, marked `evergreen_note: true` |
 | Classic editor content (7 items) | Straight HTML to Markdown |
 
 ### Needs a shortcode or template

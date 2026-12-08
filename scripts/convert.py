@@ -3,7 +3,7 @@
 Usage:  python3 scripts/convert.py EXPORT.xml [OUTPUT_ROOT]
 
 Needs pandoc, and reports/image-map.csv from scripts/media.py.
-The output folders (posts, pages, notes, events, products) are rebuilt on every run.
+The output folders (posts, pages, events, products) are rebuilt on every run.
 """
 import csv
 import html
@@ -27,7 +27,7 @@ NS = {
 }
 SITE = "https://narishakti.in"
 UPLOADS = "/wp-content/uploads/sites/9/"
-FOLDERS = {"post": "posts", "page": "pages", "wp_block": "notes", "event": "events", "product": "products"}
+FOLDERS = {"post": "posts", "page": "pages", "wp_block": "posts", "event": "events", "product": "products"}
 # Login, commerce and search pages are not carried over.
 REMOVED = {"/login/", "/checkout/", "/confirmation/", "/orders/", "/payment-history/",
            "/billing-and-plans/", "/pricing/", "/wish-list/", "/search/"}
@@ -569,6 +569,8 @@ def front_matter(site, item, doc, live):
     if trail:
         crumbs = [site.path_of(i) if k == "post" else (f"/{site.terms[i]}/" if i in site.terms else "") for k, i in trail]
         fm["breadcrumbs"] = [c for c in crumbs if c]
+    if kind == "wp_block":
+        fm["evergreen_note"] = True  # kept out of "latest posts" blocks
     if kind == "event":
         for name in ("address", "maps_link", "start_time", "end_time", "timezone", "video"):
             fm[f"event_{name}"] = m.get(f"humane_events_{name}", "")
@@ -589,7 +591,7 @@ def target(item, url):
     kind = text(item, "wp:post_type")
     slug = urllib.parse.unquote(text(item, "wp:post_name")) or text(item, "wp:post_id")
     slug = slug.replace("/", "-")
-    if kind == "post":
+    if kind in ("post", "wp_block"):
         date = text(item, "wp:post_date")[:10]
         return Path("posts") / date[:4] / f"{date}-{slug}.md"
     if kind == "page":

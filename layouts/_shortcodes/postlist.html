@@ -1,5 +1,5 @@
-{{- /* Newest posts, filtered by category and/or tag. */ -}}
-{{- $found := (where site.RegularPages "Type" "posts").ByDate.Reverse }}
+{{- /* Newest posts, filtered by category and/or tag. Evergreen notes are left out, as on the old site. */ -}}
+{{- $found := (where (where site.RegularPages "Type" "posts") "Params.evergreen_note" "!=" true).ByDate.Reverse }}
 {{- with .Get "categories" }}{{ $found = where $found "Params.categories" "intersect" (split . ",") }}{{ end }}
 {{- with .Get "tags" }}{{ $found = where $found "Params.tags" "intersect" (split . ",") }}{{ end }}
 {{- with .Get "offset" }}{{ $found = after (int .) $found }}{{ end -}}

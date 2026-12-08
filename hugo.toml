@@ -18,9 +18,6 @@ target = "content/posts"
 source = "pages"
 target = "content/pages"
 [[module.mounts]]
-source = "notes"
-target = "content/notes"
-[[module.mounts]]
 source = "events"
 target = "content/events"
 [[module.mounts]]
