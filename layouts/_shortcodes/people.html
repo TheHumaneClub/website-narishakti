@@ -1,0 +1,1 @@
+<div class="people">{{ range index .Page.Params.people (int (.Get "index")) }}<div>{{ with .photo }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}<b>{{ .name }}</b>{{ with .designation }}<small>{{ . }}</small>{{ end }}{{ with .bio }}<p>{{ . }}</p>{{ end }}</div>{{ end }}</div>

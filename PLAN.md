@@ -47,9 +47,9 @@ What this means:
 
 **Public repository rules** (apply from the first commit, because private history becomes public too)
 - Add `*.xml`, drafts, `reports/` and any exports to `.gitignore` before the first commit.
-- No email addresses, IP addresses, order or subscriber data anywhere in the repository.
+- No IP addresses, order or subscriber data, or commenter emails anywhere in the repository. Email addresses already shown on published pages stay (decided).
 - Review Sabi's pages **before** their first commit, because deleting later leaves them in Git history.
-- `scripts/verify.py` fails the build if it finds an email address outside an approved list.
+- `scripts/verify.py` fails the build if a new email address appears beyond those already approved.
 
 ## 4. Repository layout
 
@@ -65,7 +65,7 @@ narishakti/
 ├── products/slug.md             # information pages only, no price or buy button
 ├── data/
 │   ├── aggregations.yml         # 24 external links
-│   └── listings.yml             # which items appear on which listing, from playlists
+│   └── listings.yml             # what each playlist shows, in order (from the live site)
 ├── media/yyyy/mm/name.webp
 ├── layouts/  assets/  static/   # theme, CSS, favicon, CNAME, robots.txt
 ├── scripts/                     # convert, media, verify
@@ -176,7 +176,7 @@ All 53 block types found in published content are covered below. The converter r
 ### Dynamic blocks (rebuilt as Hugo templates)
 | Block | Handling | Data in export? |
 |---|---|---|
-| `humane-blocks/automated` (56), `subcategories` (23) | `listing` shortcode reading `data/listings.yml` | Membership: yes for 47 of 51 playlists. Order and filters: no |
+| `humane-blocks/automated` (56), `subcategories` (23) | `listing` shortcode reading `data/listings.yml` | The export tags many more items than the site shows, so membership and order come from `scripts/live-lists.json`, captured from the live site on 8 Dec 2026. Recapture it before launch if lists change |
 | `humane-blocks/carousel` (42), `topten` (1) | Card row from the listed post IDs | Yes |
 | `query`, `post-template`, `post-title`, `post-date`, `post-featured-image`, `post-excerpt`, `post-author`, four `query-pagination` blocks | Hugo list template using the query's categories and count | Yes |
 | `humane-blocks/preview` (20) | Likely an editor placeholder; compare with the live page, then drop | Nothing stored |
@@ -190,7 +190,7 @@ Seven are real: `humane_login`, `humane_payment_history`, `humane_orders`, `huma
 
 Each needs a decision or a manual check.
 
-1. **Playlists 447, 468, 387, 388** have no members in the export: 10-12 Preteens, Thinking, Parenting Events, Parenting Evergreen Notes. Check what the live pages show.
+1. **Playlists 447, 468, 387, 388** (10-12 Preteens, Thinking, Parenting Events, Civic Participation Evergreen Notes) are empty on the live site too, so they show nothing.
 2. **"Ten thousand" collections** (Hygiene Cards and others, 5 uses) live in a plugin database. Ask the theme's maintainers for an export, or copy by hand.
 3. **Listing order, pinning and filters** are not in the export. Default to newest first.
 4. **31 published pages are nearly empty** in the export. Review each against the live page.

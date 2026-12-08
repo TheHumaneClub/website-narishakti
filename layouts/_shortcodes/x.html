@@ -1,0 +1,1 @@
+<blockquote class="twitter-tweet"><a href="https://twitter.com/{{ .Get "user" }}/status/{{ .Get "id" }}">Post by @{{ .Get "user" }} on X</a></blockquote>{{ if not (.Page.Store.Get "x") }}{{ .Page.Store.Set "x" true }}<script async src="https://platform.twitter.com/widgets.js"></script>{{ end }}

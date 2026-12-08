@@ -1,0 +1,6 @@
+{{- /* Newest posts, filtered by category and/or tag. */ -}}
+{{- $found := (where site.RegularPages "Type" "posts").ByDate.Reverse }}
+{{- with .Get "categories" }}{{ $found = where $found "Params.categories" "intersect" (split . ",") }}{{ end }}
+{{- with .Get "tags" }}{{ $found = where $found "Params.tags" "intersect" (split . ",") }}{{ end }}
+{{- with .Get "offset" }}{{ $found = after (int .) $found }}{{ end -}}
+<div class="cards">{{ range first (int (.Get "count")) $found }}{{ partial "card.html" . }}{{ end }}</div>

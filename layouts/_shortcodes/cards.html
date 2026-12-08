@@ -1,0 +1,1 @@
+<div class="cards">{{ range split (.Get "ids") "," }}{{ partial "by-id.html" . }}{{ end }}</div>

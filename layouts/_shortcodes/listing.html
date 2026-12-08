@@ -1,0 +1,15 @@
+{{- /* Pages with "lists:" front matter, then the items in data/listings.yml. "subcategories" blocks show nothing of their own. */ -}}
+{{- if ne (.Get "kind") "subcategories" }}{{ $id := .Get "id" }}{{ with index hugo.Data.listings $id }}
+{{- $have := slice }}{{ range .items }}{{ $have = $have | append (string .) }}{{ end }}
+{{- $new := slice }}
+{{- range index (partialCached "listed.html" "x" "x") $id }}
+  {{- if not (and .Params.wp_id (in $have (string .Params.wp_id))) }}{{ $new = $new | append (partial "card.html" .) }}{{ end }}
+{{- end }}
+{{- $old := slice }}{{ range .items }}{{ $old = $old | append (partial "by-id.html" .) }}{{ end }}
+{{- $items := $new | append $old }}
+{{- if eq .add "end" }}{{ $items = $old | append (collections.Reverse $new) }}{{ end }}
+{{- if $items }}{{ $left := 0 }}{{ with $.Get "limit" }}{{ if gt (len $items) (int .) }}{{ $left = sub (len $items) (int .) }}{{ $items = first (int .) $items }}{{ end }}{{ end -}}
+<div class="cards">{{ range first 24 $items }}{{ . | safeHTML }}{{ end }}</div>
+{{- if gt (len $items) 24 }}<details class="more"><summary>Show all {{ len $items }}</summary><div class="cards">{{ range after 24 $items }}{{ . | safeHTML }}{{ end }}</div></details>{{ end }}
+{{- if $left }}{{ with $.Get "more" }}<p><a href="{{ . }}">+{{ $left }} more →</a></p>{{ end }}{{ end }}
+{{- end }}{{ end }}{{ end -}}

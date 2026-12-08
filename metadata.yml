@@ -1,0 +1,540 @@
+title: "NariShakti"
+tagline: "A community for working women professionals that gives tools and network to grow personally and professionally"
+base_url: "https://narishakti.in"
+language: "en"
+analytics:
+  ga4: "G-PHX25TTVFE"
+  gtm: "GTM-TBWVBJRM"
+authors:
+  ritvvij-parrikh: "Ritvvij Parrikh"
+  dhara-shah: "Dhara Shah"
+  gaurav-bhagchandani: "Gaurav Bhagchandani"
+  shapers-gurugram: "Shapers Gurugram"
+  deepshikha-chhetri: "Deepshikha Chhetri"
+  vaibhav-mahajan: "Vaibhav Mahajan"
+  aditi-rai: "Aditi Rai"
+  anurit-kanti: "Anurit Kanti"
+  piyush: "piyush"
+  ankush-kumar: "Ankush Kumar"
+  varsha-varghese: "Varsha Varghese"
+  sabi-parrikh: "Sabi Parrikh"
+  bhavana-bhandari: "Bhavana Bhandari"
+categories:
+  - slug: "civic-participation"
+    name: "Civic Participation"
+    url: "/civic-participation/"
+  - slug: "computational-thinking-for-pre-teens"
+    name: "Computational Thinking for Pre-Teens"
+  - slug: "parenting"
+    name: "Experiential Parenting"
+    url: "/parenting/"
+  - slug: "health"
+    name: "Health"
+    url: "/health/"
+  - slug: "eat"
+    name: "Health / Eat 🍜 🍵"
+    parent: "health"
+  - slug: "mind"
+    name: "Health / Mind"
+    parent: "health"
+  - slug: "move"
+    name: "Health / Move 🏃🏋️"
+    parent: "health"
+  - slug: "home-os"
+    name: "Home OS"
+    url: "/home-os/"
+  - slug: "how-i-met-ayyappa"
+    name: "How I Met Ayyappa"
+  - slug: "indic"
+    name: "Indic 🇮🇳 ॐ"
+  - slug: "labor"
+    name: "Labor"
+  - slug: "communicate"
+    name: "Labor / Communicate 📰 ✍️"
+    parent: "labor"
+  - slug: "sell"
+    name: "Labor / Sell"
+    parent: "labor"
+  - slug: "how-parents-can-teach-computational-thinking-to-pre-teens"
+    name: "Parents Guide: Computational Thinking for Pre-Teens"
+  - slug: "pet-parenting"
+    name: "Pet Parenting"
+    url: "/pet-parenting/"
+  - slug: "pregnancy"
+    name: "Pregnancy"
+    url: "/pregnancy/"
+  - slug: "problem-solving"
+    name: "Problem Solving"
+    parent: "parenting"
+    url: "/problem-solving/"
+  - slug: "reading"
+    name: "Reading"
+    parent: "parenting"
+    url: "/reading/"
+  - slug: "sabi"
+    name: "Sabi's Blog"
+    url: "/sabi/"
+  - slug: "stem-parenting"
+    name: "STEM"
+    parent: "parenting"
+  - slug: "thinking"
+    name: "Thinking"
+    parent: "parenting"
+    url: "/thinking/"
+  - slug: "uncategorized"
+    name: "Uncategorized"
+  - slug: "wealth"
+    name: "Wealth"
+  - slug: "women-at-work"
+    name: "Women at Work"
+    url: "/women-at-work/"
+  - slug: "work"
+    name: "Work"
+  - slug: "infants"
+    name: "0: Infants"
+    parent: "parenting"
+  - slug: "toddlers"
+    name: "1-2: Toddlers"
+    parent: "parenting"
+  - slug: "preteens"
+    name: "10-12: Preteens"
+    parent: "parenting"
+  - slug: "early-teens"
+    name: "13-14: Early Teens"
+    parent: "parenting"
+  - slug: "middle-teens"
+    name: "15-17: Middle Teens"
+    parent: "parenting"
+  - slug: "late-teens"
+    name: "18-19: Late Teens"
+    parent: "parenting"
+  - slug: "preschoolers"
+    name: "3-4: Preschoolers"
+    parent: "parenting"
+  - slug: "early-childhood"
+    name: "5-6: Early Childhood"
+    parent: "parenting"
+  - slug: "middle-childhood"
+    name: "7-9: Middle Childhood"
+    parent: "parenting"
+  - slug: "communication"
+    name: "Communication"
+    parent: "parenting"
+    url: "/communication/"
+  - slug: "entrepreneurship"
+    name: "Entrepreneurship"
+    parent: "parenting"
+    url: "/entrepreneurship/"
+tags:
+  - slug: "snug-monsters"
+    name: "[Business] Snug Monsters 👾"
+  - slug: "broth"
+    name: "[Eat] Broth"
+  - slug: "carbs"
+    name: "[Eat] Carbs"
+  - slug: "clear-soups"
+    name: "[Eat] Clear Soups"
+  - slug: "desserts"
+    name: "[Eat] Desserts"
+  - slug: "east-asian-food"
+    name: "[Eat] East Asian"
+  - slug: "green-leafy"
+    name: "[Eat] Green Leafy"
+  - slug: "indian-food"
+    name: "[Eat] Indian"
+  - slug: "packaging"
+    name: "[Eat] Packaging"
+  - slug: "presentation"
+    name: "[Eat] Presentation"
+  - slug: "proteins"
+    name: "[Eat] Proteins"
+  - slug: "raw-food"
+    name: "[Eat] Raw"
+  - slug: "sabis-recipes"
+    name: "[Eat] Sabi's Recipes"
+  - slug: "sauces-and-dips"
+    name: "[Eat] Sauces and Dips"
+  - slug: "vegetables"
+    name: "[Eat] Vegetables"
+  - slug: "fun-foods"
+    name: "[Eat] Weekend Fun"
+  - slug: "western-food"
+    name: "[Eat] Western"
+  - slug: "buddhism"
+    name: "[Indic] Buddhism"
+  - slug: "jainism"
+    name: "[Indic] Jainism"
+  - slug: "pitru-upasana"
+    name: "[Indic] Pitru Upasana"
+  - slug: "prakriti-upasana"
+    name: "[Indic] Prakriti Upasana"
+  - slug: "shaivism"
+    name: "[Indic] Shaivism"
+  - slug: "shakta-tradition"
+    name: "[Indic] Shakta"
+  - slug: "vaishnavism"
+    name: "[Indic] Vaishnavism"
+  - slug: "move-climbing"
+    name: "[Move] Climbing"
+  - slug: "hanuman-yog"
+    name: "[Move] Hanuman Yog"
+  - slug: "hikes-during-trips"
+    name: "[Move] Hikes during Trips"
+  - slug: "seido-karate"
+    name: "[Move] Seido Karate 🥋"
+  - slug: "outdoors"
+    name: "[Move] Shinrin-yoku"
+  - slug: "ai"
+    name: "AI"
+  - slug: "azadi-ka-amrit-mahotsav"
+    name: "Azadi Ka Amrit Mahotsav"
+  - slug: "climate-change"
+    name: "Climate Change"
+  - slug: "confidence"
+    name: "Confidence"
+  - slug: "delayed-gratification"
+    name: "Delayed Gratification"
+  - slug: "discontinued"
+    name: "Discontinued"
+  - slug: "doodling"
+    name: "Doodling"
+  - slug: "establishing-interlinkages-between-heritage-and-sdgs"
+    name: "Establishing Interlinkages Between Heritage and SDGs"
+  - slug: "evidence"
+    name: "Evidence"
+  - slug: "explore-interlinkages-between-gender-and-sustainability"
+    name: "Explore: Interlinkages between Gender and Sustainability"
+  - slug: "featured"
+    name: "Featured"
+  - slug: "fempanel"
+    name: "FemPanel"
+  - slug: "gender-bias"
+    name: "Gender Bias"
+  - slug: "hadhihai"
+    name: "HadHiHai"
+  - slug: "hanuman-yog-during-temple-trip"
+    name: "Hanuman Yog During Temple Trip"
+  - slug: "hard-work"
+    name: "Hard Work"
+  - slug: "how-i-met-ayyappa"
+    name: "How I Met Ayyappa"
+  - slug: "in-stock"
+    name: "In Stock"
+  - slug: "indic"
+    name: "Indic"
+  - slug: "isro-edition"
+    name: "ISRO Edition"
+  - slug: "limited-editions"
+    name: "Limited Editions"
+  - slug: "maths"
+    name: "Maths"
+  - slug: "naming"
+    name: "Naming"
+  - slug: "other"
+    name: "Other"
+  - slug: "patience"
+    name: "Patience"
+  - slug: "resilience"
+    name: "Resilience"
+  - slug: "science"
+    name: "Science"
+  - slug: "selling"
+    name: "Selling"
+  - slug: "she-leads-green"
+    name: "She Leads Green"
+  - slug: "skillshots"
+    name: "SkillShots"
+  - slug: "sold-out"
+    name: "Sold Out"
+menus:
+  narishakti:
+    - id: 13802
+      name: "Latest"
+      url: "/"
+    - id: 13804
+      name: "Staff Picks"
+      url: "/staff-picks/"
+    - id: 13803
+      name: "Events"
+      url: "/events/"
+  "womens-civic-participation-in-india-🦸♀️":
+    - id: 13793
+      name: "Latest"
+      url: "/civic-participation/"
+    - id: 13794
+      name: "Staff Picks"
+      url: "/civic-participation/staff-picks/"
+    - id: 13795
+      name: "Evergreen Notes"
+      url: "/civic-participation/evergreen-notes/"
+    - id: 13796
+      name: "Events"
+      url: "/civic-participation/events/"
+  experiential-parenting:
+    - id: 13782
+      name: "Latest"
+      url: "/parenting/"
+    - id: 13784
+      name: "Notes"
+      url: "/parenting/evergreen-notes/"
+  "women-at-work-👩💻":
+    - id: 13789
+      name: "Latest"
+      url: "/women-at-work/"
+    - id: 13792
+      name: "Staff Picks"
+      url: "/women-at-work/staff-picks/"
+    - id: 13790
+      name: "Events"
+      url: "/women-at-work/events/"
+  sabi:
+    - id: 13820
+      name: "Journal"
+      url: "/sabi/"
+    - id: 13799
+      name: "Products"
+      url: "/sabi/snug-monsters/"
+    - id: 14240
+      name: "How Tos"
+      url: "/parenting/"
+    - id: 13877
+      name: ""
+      url: "https://chat.whatsapp.com/DJucm3LvzbN53MYbaaeeSr"
+    - id: 13880
+      name: ""
+      url: "https://www.instagram.com/iamnarishakti/"
+  new-header:
+    - id: 15002
+      name: "Sabi's 1st Book →"
+      url: "https://www.amazon.in/dp/B0FLQQF1C5/"
+    - id: 9728
+      name: "Parenting"
+      url: "/parenting/"
+    - id: 9731
+      name: "Work"
+      url: "/women-at-work/"
+    - id: 9729
+      name: "Society"
+      url: "/civic-participation/"
+    - id: 13818
+      name: "Sabi’s Blog"
+      url: "/sabi/"
+  footer:
+    - id: 15323
+      name: "Parenting by Skills"
+      url: "/parenting/"
+    - id: 15333
+      name: "Problem Solving 🧩"
+      url: "/problem-solving/"
+      parent: 15323
+    - id: 15332
+      name: "Reading 📚"
+      url: "/reading/"
+      parent: 15323
+    - id: 15335
+      name: "Communication ✍️"
+      url: "/communication/"
+      parent: 15323
+    - id: 15334
+      name: "Entrepreneurship 👷‍♀️"
+      url: "/entrepreneurship/"
+      parent: 15323
+    - id: 15331
+      name: "STEM 🔬"
+      url: "/stem/"
+      parent: 15323
+    - id: 15330
+      name: "Thinking 🤔"
+      url: "/thinking/"
+      parent: 15323
+    - id: 15310
+      name: "Parenting by Age"
+      url: "/parenting/"
+    - id: 15314
+      name: "0: Infant"
+      url: "/0-infants/"
+      parent: 15310
+    - id: 15315
+      name: "1-2: Toddler"
+      url: "/1-2-toddlers/"
+      parent: 15310
+    - id: 15317
+      name: "3-4: Preschooler"
+      url: "/3-4-preschoolers/"
+      parent: 15310
+    - id: 15318
+      name: "5-6: Early Childhood"
+      url: "/5-6-early-childhood/"
+      parent: 15310
+    - id: 15319
+      name: "7-9: Middle Childhood"
+      url: "/7-9-middle-childhood/"
+      parent: 15310
+    - id: 15316
+      name: "10-12: Preteen"
+      url: "/10-12-preteens/"
+      parent: 15310
+    - id: 15311
+      name: "Health"
+      url: "/health/"
+    - id: 15320
+      name: "Eat 🍜 🍵"
+      url: "/health/eat/"
+      parent: 15311
+    - id: 15322
+      name: "Move 🏃🏋️"
+      url: "/health/move/"
+      parent: 15311
+    - id: 15321
+      name: "Mind 🧘‍♀️"
+      url: "/health/mind/"
+      parent: 15311
+    - id: 15312
+      name: "Home OS"
+      url: "/home-os/"
+    - id: 15339
+      name: "Cleaning System 🧹"
+      url: "/the-home-operating-system-part-1-cleaning/15062/"
+      parent: 15312
+    - id: 15338
+      name: "Childcare & Hiring Help"
+      url: "/how-i-built-a-system-to-run-my-home-part-2-childcare-hiring-help/15087/"
+      parent: 15312
+    - id: 15340
+      name: "Food System (coming soon!) 👩🏻‍🍳"
+      url: "#"
+      parent: 15312
+    - id: 15336
+      name: "Sabi's Blog"
+      url: "/sabi/"
+    - id: 15337
+      name: "Snug Monsters"
+      url: "/sabi/snug-monsters/"
+      parent: 15336
+    - id: 15313
+      name: "Pregnancy"
+      url: "/pregnancy/"
+    - id: 15590
+      name: "Books"
+      url: "/books/"
+    - id: 15591
+      name: "About"
+      url: "/about-us/"
+  health:
+    - id: 15345
+      name: "Latest"
+      url: "/health/"
+    - id: 15344
+      name: "Notes"
+      url: "/health/evergreen-notes/"
+  header:
+    - id: 15623
+      name: "Books"
+      url: "/books/"
+    - id: 15263
+      name: "Parenting"
+      url: "/parenting/"
+    - id: 15251
+      name: "Health"
+      url: "/health/"
+    - id: 15262
+      name: "Sabi's Blog"
+      url: "/sabi/"
+    - id: 15728
+      name: "About"
+      url: "/about-us/"
+  site-level-footer:
+    - id: 8677
+      name: "Experiential Parenting 👩‍🍼"
+      url: "/parenting/"
+    - id: 13654
+      name: "Evergreen Notes"
+      url: "/parenting/evergreen-notes/"
+      parent: 8677
+    - id: 13586
+      name: "Home-cook Healthy Food 🍜 🍵"
+      url: "/health/eat/"
+      parent: 8677
+    - id: 8686
+      name: "OUTdoors in Delhi NCR 🌞🚶‍♀️🌳"
+      url: "/parenting/outdoor-activities/"
+      parent: 8677
+    - id: 8685
+      name: "Teach Hygiene to Children"
+      url: "/parenting/hygiene-cards/"
+      parent: 8677
+    - id: 8674
+      name: "Women at Work 👩‍💻"
+      url: "/women-at-work/"
+    - id: 13651
+      name: "Staff Picks"
+      url: "/women-at-work/staff-picks/"
+      parent: 8674
+    - id: 8679
+      name: "FemPanel: Say No to Manels"
+      url: "/civic-participation/fempanel/"
+      parent: 8674
+    - id: 8678
+      name: "HadHi Hai: Playbook of Bullies"
+      url: "/civic-participation/decoding-the-playbook-of-bullies/"
+      parent: 8674
+    - id: 8684
+      name: "SkillShots"
+      url: "/women-at-work/skillshots/"
+      parent: 8674
+    - id: 8675
+      name: "Civic Participation 🦸‍♀️"
+      url: "/civic-participation/"
+    - id: 13650
+      name: "Staff Picks"
+      url: "/civic-participation/staff-picks/"
+      parent: 8675
+    - id: 13656
+      name: "Evergreen Notes"
+      url: "/civic-participation/evergreen-notes/"
+      parent: 8675
+    - id: 8683
+      name: "Weaves of India"
+      url: "/civic-participation/weaves-of-india/"
+      parent: 8675
+    - id: 8682
+      name: "She Leads Green"
+      url: "/civic-participation/she-leads-green/"
+      parent: 8675
+    - id: 13821
+      name: "Sabi’s Blog"
+      url: "/sabi/"
+    - id: 10885
+      name: "Snug Monsters"
+      url: "/sabi/snug-monsters/"
+      parent: 13821
+    - id: 13724
+      name: "Workshops"
+      url: "https://humane.club/workshops/"
+    - id: 13725
+      name: "HadHi Hai: Playbook of Bullies"
+      url: "/civic-participation/decoding-the-playbook-of-bullies/"
+      parent: 13724
+    - id: 13726
+      name: "Teach Hygiene to Children"
+      url: "/parenting/hygiene-cards/"
+      parent: 13724
+    - id: 13727
+      name: "Lists or Databases"
+      url: "#"
+    - id: 13729
+      name: "Home-cook Healthy Food 🍜 🍵"
+      url: "/health/eat/"
+      parent: 13727
+    - id: 13728
+      name: "Outdoors in Delhi NCR 🌞🚶‍♀️🌳"
+      url: "/parenting/outdoor-activities/"
+      parent: 13727
+    - id: 13732
+      name: "Weaves of India"
+      url: "/civic-participation/weaves-of-india/"
+      parent: 13727
+    - id: 13731
+      name: "FemPanel: Say No to Manels"
+      url: "/civic-participation/fempanel/"
+      parent: 13727

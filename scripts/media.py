@@ -11,6 +11,7 @@ import io
 import subprocess
 import sys
 import unicodedata
+from concurrent.futures import ProcessPoolExecutor
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -76,24 +77,31 @@ def convert(source, target):
     target.write_bytes(data)
 
 
+def attempt(job):
+    """Convert one image; return (old, new, old_bytes, new_bytes) or (old, problem)."""
+    old, new, source, target = job
+    if source is None:
+        return old, "not found"
+    try:
+        convert(source, target)
+    except Exception as error:  # report and carry on with the rest
+        return old, f"failed: {error}"
+    return old, new, source.stat().st_size, target.stat().st_size
+
+
 def main(xml, uploads, root="."):
     root = Path(root)
-    files, taken, mapped, problems = index(uploads), set(), [], []
+    files, taken, jobs = index(uploads), set(), []
     for old in library(xml):
         new = Path("media") / Path(old).with_suffix(".webp")
         if str(new).lower() in taken:  # a.jpg and a.png would collide
             new = new.with_name(f"{new.stem}-{Path(old).suffix[1:].lower()}.webp")
         taken.add(str(new).lower())
-        source = files.get(old)
-        if source is None:
-            problems.append((old, "not found"))
-            continue
-        try:
-            convert(source, root / new)
-        except Exception as error:  # report and carry on with the rest
-            problems.append((old, f"failed: {error}"))
-            continue
-        mapped.append((old, str(new), source.stat().st_size, (root / new).stat().st_size))
+        jobs.append((old, str(new), files.get(old), root / new))
+    with ProcessPoolExecutor() as pool:
+        results = list(pool.map(attempt, jobs))
+    mapped = [r for r in results if len(r) == 4]
+    problems = [r for r in results if len(r) == 2]
 
     reports = root / "reports"
     reports.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,40 @@
+baseURL = "https://narishakti.in/"
+locale = "en"
+title = "NariShakti"
+disableKinds = ["taxonomy", "term"]
+enableEmoji = false
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[pagination]
+pagerSize = 12
+
+# Content lives in top-level folders; these mounts show it to Hugo.
+[[module.mounts]]
+source = "posts"
+target = "content/posts"
+[[module.mounts]]
+source = "pages"
+target = "content/pages"
+[[module.mounts]]
+source = "notes"
+target = "content/notes"
+[[module.mounts]]
+source = "events"
+target = "content/events"
+[[module.mounts]]
+source = "products"
+target = "content/products"
+[[module.mounts]]
+source = "data"
+target = "data"
+[[module.mounts]]
+source = "metadata.yml"
+target = "data/metadata.yml"
+[[module.mounts]]
+source = "static"
+target = "static"
+[[module.mounts]]
+source = "media"
+target = "static/media"

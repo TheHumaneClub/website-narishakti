@@ -1,0 +1,3 @@
+{{- $id := string . }}
+{{- with index (partialCached "ids.html" "x" "x") $id }}{{ partial "card.html" . }}
+{{- else }}{{ range hugo.Data.aggregations }}{{ if eq (string .wp_id) $id }}{{ partial "external-card.html" . }}{{ end }}{{ end }}{{ end -}}

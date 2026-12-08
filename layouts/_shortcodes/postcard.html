@@ -1,0 +1,1 @@
+{{ with partial "by-url.html" (.Get "url") }}<div class="cards one">{{ partial "card.html" . }}</div>{{ else }}<p><a href="{{ .Get "url" }}">{{ .Get "url" }}</a></p>{{ end }}
