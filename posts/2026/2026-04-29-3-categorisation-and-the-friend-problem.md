@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 image: "/media/2026/04/chp3-categorization-friend-problm.webp"
 aliases: ["/3-categorisation-and-the-friend-problem/"]
+previous: "/2-patterns-and-the-trios-fight/15406/"
+next: "/4-cause-effect-and-the-argument-with-sammy/15412/"
 ---
 
 Sophie the squirrel had many friends. But she had one problem: she always felt sad if her friends did not talk to her or did not invite her. Sometimes, she thought Lily the skunk was best friends with her, but then Sophie didn’t get invited to Lily’s birthday party. Sophie felt sad on that day. She really wished that Lily was friends with her again. 

@@ -7,9 +7,10 @@ url: "/parenting/outdoor-activities/about/"
 wp_id: 8559
 type: "pages"
 author: "shapers-gurugram"
+hide_title: true
 ---
 
-## About: OUTdoors
+# About: OUTdoors {.center}
 
 **OUTdoors** focuses on achieving sustainable development from the lens of Heritage and Culture. It aims to explore the urban greens, heritage structures/precincts and local culture & traditions that are hidden in the dense urban fabric and mostly remain unvisited.
 

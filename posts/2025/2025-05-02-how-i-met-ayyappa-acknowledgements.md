@@ -10,6 +10,7 @@ author: "sabi-parrikh"
 categories: ["how-i-met-ayyappa"]
 image: "/media/2026/04/image-2-edited.webp"
 aliases: ["/how-i-met-ayyappa-acknowledgements/"]
+next: "/how-i-met-ayyappa-foreword/15491/"
 ---
 
 First of all, thank you, Swami Ayyappa, for coming into my life early and planting the seed of desire to visit you.

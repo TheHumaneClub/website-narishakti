@@ -11,6 +11,8 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "She said she already knew patterns. She was right. But knowing a pattern and explaining why it exists are two different things."
 image: "/media/2026/03/patterns-cover.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-2-patterns-2/15147/", "/how-to-teach-computational-thinking-to-kids-ages-8-10-2-patterns/15147/", "/how-to-teach-computational-thinking-to-pre-teens-patterns/"]
+previous: "/how-to-teach-computational-thinking-to-pre-teens-sequencing/15135/"
+next: "/how-to-teach-computational-thinking-to-pre-teens-categorization/15161/"
 ---
 
 She said she already knew patterns. She was right. But knowing a pattern and explaining why it exists are two different things.

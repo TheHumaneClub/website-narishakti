@@ -7,8 +7,9 @@ url: "/projects-archive/"
 wp_id: 15264
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## Projects Archive
+# Projects Archive
 
 Between 2020 and 2022, NariShakti ran as a civic initiative under the Global Shapers community. These are the projects we built during that time: databases, toolkits, and resources for working women. They live here as an archive. The site has since moved to a different purpose.

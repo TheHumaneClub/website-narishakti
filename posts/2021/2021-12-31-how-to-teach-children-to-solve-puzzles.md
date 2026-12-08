@@ -275,6 +275,7 @@ Sabi began working on the 2000-piece Wild Animals Puzzle in mid-November, and it
 {{% /columns %}}
 
 [2000 piece puzzle completed](https://www.instagram.com/p/CYJfWQYPnJ2/ "2000 piece puzzle completed")
+{.center}
 
 ---
 

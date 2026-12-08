@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["how-i-met-ayyappa"]
 image: "/media/2026/04/image-6-png.webp"
 aliases: ["/day-2-the-train-fun-continues/"]
+previous: "/day-1-meeting-guruswami/15506/"
+next: "/day-3-tribal-dances-pamba-sabrimala-trek/15540/"
 ---
 
 I woke up at 6 am, and so did Pradnya. I pushed her in and sat up to see that the pillow was about to fall on Guruswami. That’s a problem. So I snatched the pillow and put it on the side. Srinivas woke up and told me to push Pradnya in, so I did so, but then Pradnya woke up and rolled to the edge. I told her to roll back, so she did so. I got up and started climbing up and down the fort. Pradnya too woke up and did the same. Pradnya even learned how to get off the berth by herself. 

@@ -7,9 +7,10 @@ url: "/civic-participation-2/"
 wp_id: 13615
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## Civic Participation
+# Civic Participation
 
 Navigating through personal & professional journeys requires us to be RESPONSIBLE for our own choices, community & the society. This section helps you with interactions & tools to strive for & work to build a better world around you.
 

@@ -9,6 +9,7 @@ type: "pages"
 author: "dhara-shah"
 categories: ["uncategorized"]
 excerpt: "Indian-origin women — Join us to gain on parenting, financial independence, and civic participation."
+hide_title: true
 ---
 
 Here are all the events that Narishakti has conducted or plans on conducting, including webinars, workshops, speaker sessions, interviews, and heritage walks. The events offer insights and inspiration on parenting, financial independence, and civic participation, empowering Indian-origin women to become socially responsible citizens and working professionals.

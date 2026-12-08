@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 image: "/media/2026/04/chp4-cause-effect-why.webp"
 aliases: ["/4-cause-effect-and-the-argument-with-sammy/"]
+previous: "/3-categorisation-and-the-friend-problem/15408/"
+next: "/5-conditions-and-madam-hoot/15414/"
 ---
 
 Sammy squirrel always had the same argument every day with his friend, Willow the bear. He didn’t know how it started, but out of the blue, someone would say something and the argument would start.

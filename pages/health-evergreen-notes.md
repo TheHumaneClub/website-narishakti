@@ -11,6 +11,6 @@ author: "dhara-shah"
 
 ## Health Evergreen Notes
 
-{{< listing id="486" title="Health Evergreen Notes" kind="subcategories" >}}
+{{< listing id="486" title="Health Evergreen Notes" kind="subcategories" layout="list" >}}
 
-{{< listing id="486" title="Health Evergreen Notes" >}}
+{{< listing id="486" title="Health Evergreen Notes" layout="list" >}}

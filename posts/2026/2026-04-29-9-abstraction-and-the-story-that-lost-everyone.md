@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 image: "/media/2026/04/chp9-abstraction-story-lost.webp"
 aliases: ["/9-abstraction-and-the-story-that-lost-everyone/"]
+previous: "/8-decomposition-and-lunas-treehouse/15421/"
+next: "/10-variables-and-tetus-bewildering-day/15425/"
 ---
 
 Jumper the rabbit was very talkative. One day, at school, a very interesting thing happened: Jumper was selected for a school basketball tournament.

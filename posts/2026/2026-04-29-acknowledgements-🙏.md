@@ -10,6 +10,7 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 image: "/media/2026/04/ack-cover.webp"
 aliases: ["/acknowledgements-%f0%9f%99%8f/"]
+next: "/foreword/15603/"
 ---
 
 **Mom:** This book would not exist without you. You took the time out to teach me. Every concept started with a story from my own life. I had already experienced computational thinking. You gave me the names.

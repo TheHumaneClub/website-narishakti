@@ -11,6 +11,8 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "She wanted to build a Sherlock Holmes mystery. We built a construction site instead. Here's what happened."
 image: "/media/2026/03/sequencing-1.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-1-sequencing/15135/", "/how-to-teach-computational-thinking-to-pre-teens-sequencing/"]
+previous: "/how-to-teach-computational-thinking-to-pre-teens-introduction/15138/"
+next: "/how-to-teach-computational-thinking-to-pre-teens-patterns/15147/"
 ---
 
 She wanted to build a Sherlock Holmes mystery. We built a construction site instead. Here's what happened.

@@ -13,7 +13,7 @@ writing_format: ["database"]
 image: "/media/2022/05/fempanel-cover-1.webp"
 ---
 
-## Equal gender representation in the next event you host
+## Equal gender representation in the next event you host {.t-main}
 
 **Fempanel** is a platform to discover women experts across industries. Bringing gender diversity to the events next to you & saying goodbye to all-male panels!
 
@@ -62,9 +62,10 @@ By volunteering with Fempanel - you can help us increase our ever-growing databa
 
 After all, our movement only gets stronger as more of you join to be a part of the solution!
 
-## Get involved
+## Get involved {.center}
 
 Looking to get more involved with Fempanel? Check out the options below:
+{.center}
 
 {{% columns %}}
 
@@ -115,8 +116,10 @@ Let us promote your efforts with our campaign. We'd be honoured
 ![](/media/2020/11/dhara.webp)
 
 **Dhara Shah**
+{.center}
 
 Project Lead
+{.center}
 
 {{% /column %}}
 
@@ -125,8 +128,10 @@ Project Lead
 ![](/media/2021/07/anurit.webp)
 
 **Anurit Kanti**
+{.center}
 
 Partnerships & Outreach
+{.center}
 
 {{% /column %}}
 
@@ -135,8 +140,10 @@ Partnerships & Outreach
 ![](/media/2023/04/1677462750363.webp)
 
 **Harshita Jain**
+{.center}
 
 Social Media & Campaigns
+{.center}
 
 {{% /column %}}
 
@@ -145,8 +152,10 @@ Social Media & Campaigns
 ![](/media/2023/04/1664048134965.webp)
 
 **Ishartek Pabla**
+{.center}
 
 Members Onboarding
+{.center}
 
 {{% /column %}}
 
@@ -159,8 +168,10 @@ Members Onboarding
 ![](/media/2022/06/ANKUSH_PHOTO-edited.webp)
 
 **Ankush** Kumar
+{.center}
 
 Researcher
+{.center}
 
 {{% /column %}}
 
@@ -168,9 +179,11 @@ Researcher
 
 ![](/media/2023/02/nidhi-baid-scaled.webp)
 
-**Nidhi Baid**
+**Nidhi Baid** 
+{.center}
 
-Events
+Events 
+{.center}
 
 {{% /column %}}
 
@@ -178,9 +191,11 @@ Events
 
 ![](/media/2023/02/riya-deb.webp)
 
-**Riya Deb**
+**Riya Deb** 
+{.center}
 
-Events
+Events 
+{.center}
 
 {{% /column %}}
 

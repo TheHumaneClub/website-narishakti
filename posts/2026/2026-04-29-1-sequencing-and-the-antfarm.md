@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 image: "/media/2026/04/chp1-sequencing-ant-farm-scaled.webp"
 aliases: ["/1-sequencing-and-the-antfarm/"]
+previous: "/introduction/15402/"
+next: "/2-patterns-and-the-trios-fight/15406/"
 ---
 
 Fern the sloth was very fond of insects, ants in general. One bright, sunny morning, Fern decided that he wanted an ant farm. Fern went to ask his mom about it. She said, "Fern, not yet". Fern went back to his room, disappointed.

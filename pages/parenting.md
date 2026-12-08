@@ -26,7 +26,7 @@ Each skill below is a series, not a single post. Browse the one most relevant to
 
 {{< listing id="464" title="Reading" limit="10" more="/reading/" >}}
 
-#### Entrepreneurship
+#### Entrepreneurship {.caps}
 
 {{< listing id="466" title="Entrepreneurship" limit="10" more="/entrepreneurship/" >}}
 

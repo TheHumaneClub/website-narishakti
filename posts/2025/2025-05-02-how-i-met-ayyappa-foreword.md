@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["how-i-met-ayyappa"]
 image: "/media/2026/04/image-1.webp"
 aliases: ["/foreword/15491/", "/how-i-met-ayyappa-foreword/"]
+previous: "/how-i-met-ayyappa-acknowledgements/15496/"
+next: "/how-i-met-ayyappa-introduction/15502/"
 ---
 
 Some children walk into a new place and quietly start noticing everything. Their wide eyes and quick thoughts begin to imagine things. The author of this book, Sabi Parikh, is one such child.

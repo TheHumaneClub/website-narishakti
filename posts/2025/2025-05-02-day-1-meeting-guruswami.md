@@ -9,6 +9,8 @@ type: "posts"
 author: "sabi-parrikh"
 categories: ["how-i-met-ayyappa"]
 aliases: ["/day-1-meeting-guruswami/", "/day-1/15506/"]
+previous: "/how-i-met-ayyappa-introduction/15502/"
+next: "/day-2-the-train-fun-continues/15529/"
 ---
 
 I woke up at 7:00 am and started to get ready to meet the Sabarimala gang. My mom oiled up my hair and packed it with oil so that it could at least stay for a few days. Dad and I left at 8:15 a.m. Then we travelled from Nana and Nani’s house to Chembur by taxi. It took us 2 hrs to reach Chembur. 
@@ -87,6 +89,7 @@ As the pooja happened for everyone, we had to stand nearby and sing Swamiye Shar
 *uktasya deva karyaartham puraayan Kapilagrutham*\
 *Bhootanatha Sadhananda Sarva Bhutha dayabara*\
 *Raksha Raksha maha baaho Shastre tubhyam namo namaha*
+{.center}
 
 #### The Marathas make an entry
 

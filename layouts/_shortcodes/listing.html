@@ -9,7 +9,8 @@
 {{- $items := $new | append $old }}
 {{- if eq .add "end" }}{{ $items = $old | append (collections.Reverse $new) }}{{ end }}
 {{- if $items }}{{ $left := 0 }}{{ with $.Get "limit" }}{{ if gt (len $items) (int .) }}{{ $left = sub (len $items) (int .) }}{{ $items = first (int .) $items }}{{ end }}{{ end -}}
-<div class="cards">{{ range first 24 $items }}{{ . | safeHTML }}{{ end }}</div>
-{{- if gt (len $items) 24 }}<details class="more"><summary>Show all {{ len $items }}</summary><div class="cards">{{ range after 24 $items }}{{ . | safeHTML }}{{ end }}</div></details>{{ end }}
+{{ $class := cond (eq ($.Get "layout") "list") "feed" "cards" -}}
+<div class="{{ $class }}">{{ range first 24 $items }}{{ . | safeHTML }}{{ end }}</div>
+{{- if gt (len $items) 24 }}<details class="more"><summary>Show all {{ len $items }}</summary><div class="{{ $class }}">{{ range after 24 $items }}{{ . | safeHTML }}{{ end }}</div></details>{{ end }}
 {{- if $left }}{{ with $.Get "more" }}<p><a href="{{ . }}">+{{ $left }} more →</a></p>{{ end }}{{ end }}
 {{- end }}{{ end }}{{ end -}}

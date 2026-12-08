@@ -7,9 +7,10 @@ url: "/partners/"
 wp_id: 9370
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## Our Partners
+# Our Partners
 
 {{% columns %}}
 

@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["how-i-met-ayyappa"]
 image: "/media/2026/04/image-29.webp"
 aliases: ["/day-4-ayyappas-birthday/", "/day-4/15559/"]
+previous: "/day-3-tribal-dances-pamba-sabrimala-trek/15540/"
+next: "/day-5-jackfruit-bananas-journey-home/15578/"
 ---
 
 Dad woke me up early. We quickly bathed with cold water and got ready. Later, we were setting out kumkum, chandan, bhasma, and haldi, separating them. While listening to Guru Swami, I accidentally poured some bhasma into the chandan. Srinivas assured me, saying, “Oh, don’t worry. It’s fine. It will be mixed up.” He mixed it, and everything was okay, but I felt really bad about my mistake.

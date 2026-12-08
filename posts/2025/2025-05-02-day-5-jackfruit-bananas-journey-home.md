@@ -10,6 +10,7 @@ author: "sabi-parrikh"
 categories: ["how-i-met-ayyappa"]
 image: "/media/2026/04/image-42.webp"
 aliases: ["/day-5-jackfruit-bananas-journey-home/", "/day-5/15578/"]
+previous: "/day-4-ayyappas-birthday/15559/"
 ---
 
 I woke in the morning, got ready, and had breakfast.

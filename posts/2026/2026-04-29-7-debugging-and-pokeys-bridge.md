@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 image: "/media/2026/04/chp7-debugging-brifge.webp"
 aliases: ["/7-debugging-and-pokeys-bridge/"]
+previous: "/6-loops-and-practizania/15416/"
+next: "/8-decomposition-and-lunas-treehouse/15421/"
 ---
 
 Pokey the porcupine had a school project to complete with his team. He had to make a bridge that worked and held weight. Pokey and his team built a bridge with cardboard and put a table tennis ball on it. It worked; the bridge stayed put! 

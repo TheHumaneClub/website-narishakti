@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 image: "/media/2026/04/republic-day-intro.webp"
 aliases: ["/introduction/"]
+previous: "/a-note-for-parents/15397/"
+next: "/1-sequencing-and-the-antfarm/15403/"
 ---
 
 My name is Sabi. I am a 9-year-old Gujarati girl, and I live in Delhi, India. Let me tell you why I am interested in building technology.

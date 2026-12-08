@@ -7,13 +7,16 @@ url: "/books/how-parents-can-teach-computational-thinking-to-pre-teens/"
 wp_id: 15471
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
+
+{{% band bg="#5b197b" dark="true" %}}
 
 {{% columns %}}
 
 {{% column width="50" %}}
 
-## <mark>A Parent's Guide: Computational Thinking for </mark>*<mark>Pre-Teens</mark>*
+# <mark style="color:#ffffff">A Parent's Guide: Computational Thinking for </mark>*<mark style="color:#b96eb2">Pre-Teens</mark>*
 
 *The companion to Sabi’s book. Part Memoir, Part Guide: The Real Story of 12 days Building AI-Powered Games, with Hands-On STEM Projects, Coding Concepts, and Activities for Children aged 8–12.*
 
@@ -33,7 +36,11 @@ By **Dhara Shah**
 
 {{% /columns %}}
 
-### ABOUT THIS BOOK
+{{% /band %}}
+
+{{% band bg="#fdfaff" %}}
+
+### ABOUT THIS BOOK {.t-main}
 
 {{% columns %}}
 
@@ -71,10 +78,16 @@ Memoir and guide
 
 ---
 
-### WHAT'S INSIDE
+{{% /band %}}
+
+{{% band bg="#fdfaff" %}}
+
+### WHAT'S INSIDE {.t-main}
 
 Twelve chapters. One per concept. Each one follows the same structure: the real story of how the concept was introduced, what went wrong, what the design document looked like, how the game was built, and what the whole session was actually building in a nine-year-old.
 
 Embedded in each chapter: the questions to ask before the session, the screen-free activity to do first, the AI prompt that produced the game, and two extension ideas for children who race ahead or need more time.
 
 {{< listing id="491" title="How Parents Can Teach Computational Thinking to Pre-Teens" >}}
+
+{{% /band %}}

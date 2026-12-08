@@ -11,6 +11,8 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "Eleven sessions. Eleven games. One game waiting in the backlog since day one. She didn't ask about the Sherlock Holmes game at the end of this session. She didn't need to. She was already there."
 image: "/media/2026/04/functions.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-11-functions/15202/", "/how-to-teach-computational-thinking-to-pre-teens-functions/"]
+previous: "/how-to-teach-computational-thinking-to-pre-teens-variables/15201/"
+next: "/how-to-teach-computational-thinking-to-pre-teens-sherlock-holmes-game/15204/"
 ---
 
 Eleven sessions. Eleven games. One game waiting in the backlog since day one. She didn't ask about the Sherlock Holmes game at the end of this session. She didn't need to. She was already there.

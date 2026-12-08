@@ -11,6 +11,7 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "Hands-On Parent's Guide to STEM Projects, Coding Concepts and AI-Powered Games for Ages 8–10"
 image: "/media/2026/03/computationa-think-series-intro.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-introduction/15138/", "/how-to-teach-computational-thinking-to-pre-teens-introduction/"]
+next: "/how-to-teach-computational-thinking-to-pre-teens-sequencing/15135/"
 ---
 
 Part Memoir, Part Guide with Hands-On STEM Projects, Coding Concepts and AI-Powered Games for Ages 8–12

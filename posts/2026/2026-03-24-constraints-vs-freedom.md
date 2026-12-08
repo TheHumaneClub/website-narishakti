@@ -11,6 +11,8 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "This post is not about a concept. It's about a decision I made midway through the series and why I think it matters beyond this project."
 image: "/media/2026/03/constraint-freedom-cover.webp"
 aliases: ["/constraints-vs-freedom/"]
+previous: "/how-to-teach-computational-thinking-to-pre-teens-cause-effect/15177/"
+next: "/how-to-teach-computational-thinking-to-pre-teens-conditions/15181/"
 ---
 
 This post is not about a concept. It's about a decision I made midway through the series and why I think it matters beyond this project.

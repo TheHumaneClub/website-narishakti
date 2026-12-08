@@ -11,6 +11,8 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "Three days on one concept changed everything: from a flashy but pointless feature to a game where every choice had a reason. Same objects, different groupings — and she finally saw that categorisation depends on what you’re trying to find."
 image: "/media/2026/03/categorization.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-3-categorization/15161/", "/how-to-teach-computational-thinking-to-pre-teens-categorization/"]
+previous: "/how-to-teach-computational-thinking-to-pre-teens-patterns/15147/"
+next: "/how-to-teach-computational-thinking-to-pre-teens-cause-effect/15177/"
 ---
 
 Three days on one concept changed everything: from a flashy but pointless feature to a game where every choice had a reason. Same objects, different groupings. She finally saw that categorisation depends on what you’re trying to find.

@@ -88,6 +88,7 @@ def php(value):
 
 # The theme's named colours, read from the live site.
 PALETTE = {"primary-main": "#5b197b", "primary-dark": "#5b197b", "primary-faded": "#f0eef6", "secondary-main": "#ddcaed",
+           "primary-pastel": "#b96eb2",
            "brightness-7": "#121212", "brightness-46": "#767676", "brightness-86": "#dbdbdb", "brightness-93": "#ededed",
            "brightness-97": "#f6f6f6", "brightness-100": "#ffffff"}
 
@@ -128,6 +129,9 @@ class Site:
                 self.images.setdefault("exact:" + nfc(row["old"]).lower(), "/" + row["new"])
         self.reports = defaultdict(set)
         self.external = json.loads((Path(__file__).parent / "external-images.json").read_text())
+        # Captured from narishakti.in on 8 Dec 2026: what the theme shows that the export does not say.
+        self.live_pages = json.loads((Path(__file__).parent / "live-pages.json").read_text())
+        self.live_nav = json.loads((Path(__file__).parent / "live-nav.json").read_text())
 
     def list_page(self, playlist):
         """Address of the page that shows a playlist in full, if there is one."""
@@ -270,7 +274,8 @@ class Document:
             return self.recipe(attrs)
         if name in ("humane-blocks/automated", "humane-blocks/subcategories"):
             return self.line(short("listing", id=attrs.get("playlist_id"), title=attrs.get("playlist_name"),
-                                   kind="subcategories" if name.endswith("subcategories") else ""))
+                                   kind="subcategories" if name.endswith("subcategories") else "",
+                                   layout="list" if self.where in self.site.live_pages["feeds"] else ""))
         if name in ("humane-blocks/carousel", "humane-blocks/topten"):
             if attrs.get("playlist_id"):
                 return self.line(short("listing", id=attrs["playlist_id"], title=attrs.get("playlist_name"),
@@ -311,6 +316,12 @@ class Document:
             return self.wrap("details", inner(), summary=attrs.get("panelTitle"))
         if name == "columns":
             return self.columns(attrs, nodes, depth)
+        if name == "super-normal/humane-container" and depth == 0:
+            background = attrs.get("background_color", "")
+            if re.fullmatch(r"#[0-9a-fA-F]{6}", background) and background.lower() != "#ffffff":  # a full-width band
+                return self.wrap("band", inner(), bg=background, dark="true" if is_dark(background) or background.lower() == PALETTE["primary-pastel"] else "")
+        if name in ("heading", "paragraph"):
+            return self.styled(attrs, inner(), heading=name == "heading")
         if name == "group" and colour(attrs):
             return self.wrap("columns", self.column(attrs, nodes, inner()))
         if name == "media-text":
@@ -330,7 +341,8 @@ class Document:
             background, words = colour(attrs), colour(attrs, "text")
             custom = background not in ("", PALETTE["primary-dark"])
             return self.buttons(inner(), bg=background if custom else "", color=words if custom else "",
-                                align=self.align if self.align in ("center", "right") else "")
+                                align=self.align if self.align in ("center", "right") else "",
+                                style="outline" if "outline" in attrs.get("className", "") else "")
         if name == "code":
             return self.code(inner())
         if name == "table":
@@ -407,6 +419,23 @@ class Document:
                      or [n for n in [clean(a.get("notes", ""))] if n],
         }
         return self.line(short("recipe", index=str(self.add("recipes", recipe))))
+
+    def styled(self, attrs, body, heading):
+        """Keep a heading's or paragraph's colour, capitals and centring, as Markdown attributes."""
+        style = attrs.get("style") or {}
+        words = colour(attrs, "text").lower()
+        names = [{PALETTE["primary-dark"]: "main", PALETTE["primary-pastel"]: "pastel", "#e8b84b": "gold"}.get(words)]
+        names = [f"t-{n}" for n in names if n]
+        if (style.get("typography") or {}).get("textTransform") == "uppercase":
+            names.append("caps")
+        if "center" in (attrs.get("textAlign"), attrs.get("align")):
+            names.append("center")
+        if not names or not re.sub(r"<[^>]+>|&nbsp;|\s", "", body):
+            return body
+        mark = " ".join(f".{n}" for n in names)
+        if heading:
+            return re.sub(r"(</h[1-6]>)", lambda m: self.hold(f" {{{mark}}}") + m[1], body, count=1)
+        return re.sub(r"(</p>)", lambda m: self.hold(f"\n{{{mark}}}") + m[1], body, count=1)
 
     def column(self, attrs, nodes, rendered, width=""):
         """One column or coloured box, with the parts of its WordPress styling that show."""
@@ -511,11 +540,21 @@ class Document:
         body = self.figures(body)
         body = re.sub(r"<(script|style|svg)\b.*?</\1>|<(meta|link)\b[^>]*>|<!--.*?-->", "", body, flags=re.S)
         body = re.sub(r"<iframe\b.*?</iframe>", lambda m: self.line(m[0]), body, flags=re.S)
-        body = re.sub(r"<mark\b[^>]*>(.*?)</mark>", lambda m: self.hold("<mark>") + m[1] + self.hold("</mark>"), body, flags=re.S)
-        body = re.sub(r"<(/?)h1\b", r"<\1h2", body)
+        def mark(match):  # coloured words stay coloured; anything else is a highlight
+            tag, words = match[1], ""
+            if "rgba(0, 0, 0, 0)" in tag:
+                named = re.search(r"has-([\w-]+?)-color", tag.replace("has-inline-color", ""))
+                inline = re.search(r"[;\"]color:\s*(#[0-9a-fA-F]{6})", tag)
+                words = inline[1] if inline else PALETTE.get(named[1], "") if named else ""
+            opening = f'<mark style="color:{words}">' if words else "<mark>"
+            return self.hold(opening) + match[2] + self.hold("</mark>")
+
+        body = re.sub(r"<mark\b([^>]*)>(.*?)</mark>", mark, body, flags=re.S)
+        if self.where not in self.site.live_pages["no_title"]:  # else the page's own h1 is its title
+            body = re.sub(r"<(/?)h1\b", r"<\1h2", body)
         body = re.sub(r"</?span\b[^>]*>", "", body)  # spans carry only styling
         # A Markdown heading is one line, so its line breaks are kept as <br>.
-        body = re.sub(r"(<h[2-6]\b[^>]*>)(.*?)(</h[2-6]>)",
+        body = re.sub(r"(<h[1-6]\b[^>]*>)(.*?)(</h[1-6]>)",
                       lambda m: m[1] + re.sub(r"<br\s*/?>\s*", lambda _: self.hold("<br>"), m[2].strip()) + m[3], body, flags=re.S)
         # Spaces just inside bold or italics would leave the ** markers showing; move them outside.
         space = r"(?:&nbsp;|\xa0|[ \t\n]|<br\s*/?>)+"
@@ -622,6 +661,11 @@ def front_matter(site, item, doc, live):
     for key, field in (("previous", "humane_guided_tour_previous"), ("next", "humane_guided_tour_next")):
         if m.get(field, "").isdigit() and site.path_of(m[field]):
             fm[key] = site.path_of(m[field])
+    for key, path in zip(("previous", "next"), site.live_nav.get(urllib.parse.unquote(url), [])):
+        if path:  # what the live page links to, which also covers book chapters
+            fm[key] = path
+    if url in site.live_pages["no_title"]:
+        fm["hide_title"] = True
     trail = re.findall(r"\[(post|cat)-(\d+)\]", m.get("humane_custom_breadcrumb", ""))
     if trail:
         crumbs = [site.path_of(i) if k == "post" else (f"/{site.terms[i]}/" if i in site.terms else "") for k, i in trail]

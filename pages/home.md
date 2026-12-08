@@ -9,26 +9,37 @@ type: "pages"
 author: "dhara-shah"
 categories: ["uncategorized"]
 excerpt: "Field notes on raising children, running a home, and building a life with rigour, cultural rootedness, and intellectual honesty. Systems thinking and the Indic lens, applied to family life."
+hide_title: true
 build:
   render: "never"
   list: "never"
 ---
 
-## Life,<br>*<mark>by design.</mark>*
+{{% band bg="#fdfaff" %}}
+
+# Life,<br>*<mark style="color:#b96eb2">by design.</mark>*
 
 Field notes on raising children, running a home, and building a life with **rigour, cultural rootedness, and intellectual honesty**. Systems thinking and the Indic lens, applied to family life.
 
 {{< button url="/about-us/" text="Read our story →" >}}
 
+{{% /band %}}
+
+{{% band bg="#fdfaff" %}}
+
 ---
 
-### Fresh OFF THE Notebook
+### Fresh OFF THE Notebook {.t-main .caps}
 
 {{< postlist layout="list" categories="parenting,health,home-os,pregnancy,wealth" count="4" >}}
 
+{{% /band %}}
+
+{{% band bg="#fdfaff" %}}
+
 ---
 
-### SIX AREAS
+### SIX AREAS {.t-main .caps}
 
 {{% columns %}}
 
@@ -96,27 +107,36 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 
 ### *The Indic tradition is not a category here.*
 
-### *It is a* <mark>lens that runs through everything</mark>.
+### *It is a* <mark style="color:#e8b84b">lens that runs through everything</mark>.
 
 {{% /column %}}
 
 {{% /columns %}}
 
+{{% /band %}}
+
+{{% band bg="#fdfaff" %}}
+
 ---
 
-### NEW HERE? START WITH THESE
+### NEW HERE? START WITH THESE {.t-main .caps}
 
 {{< postlist tags="featured" count="8" >}}
 
+{{% /band %}}
+
+{{% band bg="#fdfaff" %}}
+
 ---
 
-### SABI'S CORNER
+### SABI'S CORNER {.t-main .caps}
 
 {{% columns %}}
 
 {{% column bg="#5b197b" dark="true" eyebrow="true" %}}
 
 Our older daughter
+{.caps}
 
 {{% columns %}}
 
@@ -140,7 +160,7 @@ Our older daughter
 
 {{% column accent="#e8b84b" %}}
 
-### *10*
+### *10* {.t-gold}
 
 Years old
 
@@ -148,7 +168,7 @@ Years old
 
 {{% column accent="#e8b84b" %}}
 
-### *1,292*
+### *1,292* {.t-gold}
 
 Pages of Maratha history read in one year
 
@@ -156,7 +176,7 @@ Pages of Maratha history read in one year
 
 {{% column accent="#e8b84b" %}}
 
-### *5+*
+### *5+* {.t-gold}
 
 Years running Snug Monsters
 
@@ -164,7 +184,7 @@ Years running Snug Monsters
 
 {{% column accent="#e8b84b" %}}
 
-### *3*
+### *3* {.t-gold}
 
 Books published
 
@@ -178,9 +198,13 @@ Books published
 
 Sabi writes her own blog, runs her own business, and has published her first book. That arc wasn't curated for the internet. It was documented, including the hard parts.
 
+{{% /band %}}
+
+{{% band bg="#fdfaff" %}}
+
 ---
 
-### BOOKS WE'VE WRITTEN
+### BOOKS WE'VE WRITTEN {.t-main .caps}
 
 {{% columns %}}
 
@@ -197,6 +221,7 @@ Sabi writes her own blog, runs her own business, and has published her first boo
 *Sabi Parikh*
 
 Read more →
+{.t-main}
 
 {{% /column %}}
 
@@ -213,6 +238,7 @@ Read more →
 *Sabi Parikh*
 
 Read more →
+{.t-main}
 
 {{% /column %}}
 
@@ -229,9 +255,12 @@ A Sabarimala Travelogue by an 8-Year-Old Gujarati Girl.
 *Sabi Parikh*
 
 [Read more →](/books/how-i-met-ayyappa/)
+{.t-main}
 
 {{% /column %}}
 
 {{% /columns %}}
 
 {{< button url="/books" text="Browse all books →" align="center" >}}
+
+{{% /band %}}

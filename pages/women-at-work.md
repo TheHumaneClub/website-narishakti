@@ -14,6 +14,6 @@ image: "/media/2023/10/89078538_533305830937215_3232265339951854987_n.webp"
 
 Insights and resources for Indian-origin women professionals seeking financial independence.
 
-{{< listing id="26" title="It's the economy, stupid" kind="subcategories" >}}
+{{< listing id="26" title="It's the economy, stupid" kind="subcategories" layout="list" >}}
 
-{{< listing id="26" title="Women at Work" >}}
+{{< listing id="26" title="Women at Work" layout="list" >}}

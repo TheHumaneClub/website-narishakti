@@ -1,0 +1,5 @@
+<div class="band{{ if .Get "dark" }} dark{{ end }}" style="{{ printf "background:%s" (.Get "bg") | safeCSS }}">
+
+{{ .Inner }}
+
+</div>

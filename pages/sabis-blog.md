@@ -11,6 +11,6 @@ author: "dhara-shah"
 
 ## Sabi's Blog
 
-{{< listing id="404" title="Sabi's Blog" kind="subcategories" >}}
+{{< listing id="404" title="Sabi's Blog" kind="subcategories" layout="list" >}}
 
-{{< listing id="404" title="Sabi's Blog" >}}
+{{< listing id="404" title="Sabi's Blog" layout="list" >}}

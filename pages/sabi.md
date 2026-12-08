@@ -14,7 +14,7 @@ image: "/media/2023/10/cover-image-for-entrepreneurship-post-e1729844213412.webp
 
 Welcome to Sabi's blog. Sabi is a 8-year-old builder, warrior, and seller. She runs Snug Monsters, a business specializing in bookmarks and Basil Tea. The objective of this blog is to inspire other parents and children to learn through firsthand lived experiences. The blog chronicles Sabi's growth as she tries, fails, learns, and overcomes various life situations. While the blog is currently managed by Sabi's parents, we soon hope to make her an active contributor to this blog.
 
-{{< listing id="301" title="Sabi — The Snug Monster Girl" kind="subcategories" >}}
+{{< listing id="301" title="Sabi — The Snug Monster Girl" kind="subcategories" layout="list" >}}
 
 ---
 
@@ -36,4 +36,4 @@ Welcome to Sabi's blog. Sabi is a 8-year-old builder, warrior, and seller. She r
 
 {{% /columns %}}
 
-{{< listing id="404" title="Sabi's Blog" >}}
+{{< listing id="404" title="Sabi's Blog" layout="list" >}}

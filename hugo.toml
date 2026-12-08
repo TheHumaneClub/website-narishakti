@@ -4,6 +4,9 @@ title = "NariShakti"
 disableKinds = ["taxonomy", "term"]
 enableEmoji = false
 
+[markup.goldmark.parser.attribute]
+block = true
+
 [markup.goldmark.renderer]
 unsafe = true
 

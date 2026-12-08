@@ -1,5 +1,5 @@
 {{ define "main" }}
-<article class="wide"><h1>{{ .Title }}</h1>
+<article><h1>{{ .Title }}</h1>
 {{ $pager := .Paginate .RegularPagesRecursive.ByDate.Reverse }}
 <div class="cards">{{ range $pager.Pages }}{{ partial "card.html" . }}{{ end }}</div>
 {{ partial "pagination.html" . }}

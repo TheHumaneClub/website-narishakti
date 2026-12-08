@@ -11,6 +11,8 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "Some sessions are breakthroughs. Some are three days of rebuilding the same game until it's good enough. And some are half a day, three prompts, one bug, and a clean finish."
 image: "/media/2026/03/cause-effect.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-4-cause-effect/15177/", "/how-to-teach-computational-thinking-to-pre-teens-cause-effect/"]
+previous: "/how-to-teach-computational-thinking-to-pre-teens-categorization/15161/"
+next: "/constraints-vs-freedom/15188/"
 ---
 
 Some sessions are breakthroughs. Some are three days of rebuilding the same game until it's good enough. And some are half a day, three prompts, one bug, and a clean finish.

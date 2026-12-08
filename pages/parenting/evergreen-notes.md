@@ -14,4 +14,4 @@ image: "/media/2023/10/88241660_2795689260484428_2034090928324290135_n.webp"
 
 Here are short notes on the fundamental principles and values that guide our experiential parenting journey. These notes are like bite-sized tweets of our daily experiences, updates, insights, and information.
 
-{{< listing id="386" title="Parenting Evergreen Notes" >}}
+{{< listing id="386" title="Parenting Evergreen Notes" layout="list" >}}

@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens", "uncategorized"]
 image: "/media/2026/04/chp8-decomposition-treehouse.webp"
 aliases: ["/8-decomposition-and-lunas-treehouse/"]
+previous: "/7-debugging-and-pokeys-bridge/15418/"
+next: "/9-abstraction-and-the-story-that-lost-everyone/15423/"
 ---
 
 Luna the cat had a great idea. She wanted to build a treehouse so that her friends and she could play and make plans. She got a group of friends to help her.

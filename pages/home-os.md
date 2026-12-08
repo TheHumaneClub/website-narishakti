@@ -7,6 +7,7 @@ url: "/home-os/"
 wp_id: 15252
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
 ## Home OS

@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 image: "/media/2026/04/image-edited.webp"
 aliases: ["/a-note-for-parents/"]
+previous: "/foreword/15603/"
+next: "/introduction/15402/"
 ---
 
 *– By Dhara (Sabi’s mom)*

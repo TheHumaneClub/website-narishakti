@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["how-i-met-ayyappa"]
 image: "/media/2026/04/image-14.webp"
 aliases: ["/day-3-tribal-dances-pamba-sabrimala-trek/", "/day-3/15540/"]
+previous: "/day-2-the-train-fun-continues/15529/"
+next: "/day-4-ayyappas-birthday/15559/"
 ---
 
 ### Good Morning

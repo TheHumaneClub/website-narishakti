@@ -9,6 +9,7 @@ type: "posts"
 author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 aliases: ["/12-using-computational-thinking/"]
+previous: "/11-functions-and-midnights-code-language/15427/"
 ---
 
 You have read 11 stories. Each one taught you a concept through a character who was dealing with a real problem. Fern, Sophie, Pokey, Midnight, and the rest of them are not the only ones using computational thinking. We are using it, too, without even noticing.

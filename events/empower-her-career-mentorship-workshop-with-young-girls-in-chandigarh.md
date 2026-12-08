@@ -47,8 +47,10 @@ Through this workshop, we would like to:
 ![](/media/2023/01/diljot-png.webp)
 
 **Diljott**
+{.center}
 
 *Singer*
+{.center}
 
 {{% /column %}}
 
@@ -57,8 +59,10 @@ Through this workshop, we would like to:
 ![](/media/2023/01/ritika-singh.webp)
 
 **Ritika Singh**
+{.center}
 
 *Founder, Kontent Factory*
+{.center}
 
 {{% /column %}}
 
@@ -67,8 +71,10 @@ Through this workshop, we would like to:
 ![](/media/2023/01/manraj-edited.webp)
 
 **Manraj Grewal**
+{.center}
 
 *Resident Editor, Indian Express*
+{.center}
 
 {{% /column %}}
 
@@ -77,8 +83,10 @@ Through this workshop, we would like to:
 ![](/media/2023/01/pritika.webp)
 
 **Pritika** **Menta**
+{.center}
 
 *Founder & CEO, Sock Soho*
+{.center}
 
 {{% /column %}}
 
@@ -87,8 +95,10 @@ Through this workshop, we would like to:
 ![](/media/2023/01/mehakdeep.webp)
 
 **Mehakdeep Kaur**
+{.center}
 
 *Founder, 99beagles*
+{.center}
 
 {{% /column %}}
 
@@ -97,8 +107,10 @@ Through this workshop, we would like to:
 ![](/media/2023/01/nikita.webp)
 
 **Nikita Khurana**
+{.center}
 
 *Operations Head, Chandigarh Angels* *Network*
+{.center}
 
 {{% /column %}}
 

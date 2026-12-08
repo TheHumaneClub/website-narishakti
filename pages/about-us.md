@@ -7,15 +7,19 @@ url: "/about-us/"
 wp_id: 15224
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
+
+{{% band bg="#fdfaff" %}}
 
 {{% columns %}}
 
 {{% column width="45" eyebrow="true" %}}
 
 About NariShakti
+{.t-pastel .caps}
 
-## Life,<mark>by design.</mark>
+# Life,<mark style="color:#b96eb2">by design.</mark>
 
 ---
 
@@ -23,7 +27,7 @@ Hi, I am Dhara Shah. I live in Delhi with my husband Ritvvij and our two daughte
 
 I've spent my career building things. First Pykih, a data visualisation agency that helped organisations find clarity in complex information. Now [Humane Club](https://humane.club/), a product company that builds elegant, self-sustaining websites for think tanks, academics, media, and businesses who want to do their life's work without agency fatigue.
 
-Both built on the same conviction: <mark>that structure, when designed well, creates freedom rather than constraint.</mark> The companies are evidence of that belief. So is this site.
+Both built on the same conviction: <mark style="color:#b96eb2">that structure, when designed well, creates freedom rather than constraint.</mark> The companies are evidence of that belief. So is this site.
 
 That conviction followed me home. Into how we raise children, how we eat, how we run home, how we think about money. I can't help looking for the system underneath things, even when it would be easier not to.
 
@@ -39,13 +43,17 @@ NariShakti is where I document that conviction in its most humane form.
 
 {{% /columns %}}
 
+{{% /band %}}
+
+{{% band bg="#b96eb2" dark="true" %}}
+
 {{% columns %}}
 
 {{% column width="30" %}}
 
-#### Systems thinking and Indic lens applied to family life
+#### Systems thinking and Indic lens applied to family life {.caps}
 
-## I architect.
+# I architect. {.t-pastel}
 
 {{% /column %}}
 
@@ -59,13 +67,17 @@ NariShakti is where I document that conviction in its most humane form.
 
 {{% /columns %}}
 
-## What lives here
+{{% /band %}}
+
+{{% band bg="#ddcaed" %}}
+
+## What lives here {.center}
 
 {{% columns %}}
 
 {{% column bg="#fdfaff" %}}
 
-#### 👫 Parenting
+#### 👫 Parenting {.t-main}
 
 Documented responses to real challenges we faced while raising our children. Start with the skill or the age that's most relevant to you.
 
@@ -73,7 +85,7 @@ Documented responses to real challenges we faced while raising our children. Sta
 
 {{% column bg="#fdfaff" %}}
 
-#### 🍜 Health
+#### 🍜 Health {.t-main}
 
 How our family eats, moves, and recovers. For children and adults equally.
 
@@ -81,7 +93,7 @@ How our family eats, moves, and recovers. For children and adults equally.
 
 {{% column bg="#fdfaff" %}}
 
-#### 🏠 Home OS
+#### 🏠 Home OS {.t-main}
 
 The operational infrastructure of family life. If it lives only in your head, it will cost you every single day.
 
@@ -93,7 +105,7 @@ The operational infrastructure of family life. If it lives only in your head, it
 
 {{% column bg="#fdfaff" %}}
 
-#### 💰 Wealth
+#### 💰 Wealth {.t-main}
 
 The financial architecture of a family and long-horizon decisions for people who build wealth rather than just accumulate it.
 
@@ -101,7 +113,7 @@ The financial architecture of a family and long-horizon decisions for people who
 
 {{% column bg="#fdfaff" %}}
 
-#### 👩🏻‍💻 Work
+#### 👩🏻‍💻 Work {.t-main}
 
 Building Humane Club alongside raising two daughters. The specific texture of founder life as a woman in India.
 
@@ -109,7 +121,7 @@ Building Humane Club alongside raising two daughters. The specific texture of fo
 
 {{% column bg="#fdfaff" %}}
 
-#### 🤰🏻Pregnancy
+#### 🤰🏻Pregnancy {.t-main}
 
 From conception through the first year: prenatal care, postpartum recovery, breastfeeding, weaning, and how we navigated all of it.
 
@@ -117,13 +129,18 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 
 {{% /columns %}}
 
+{{% /band %}}
+
+{{% band bg="#121212" dark="true" %}}
+
 {{% columns %}}
 
 {{% column width="50" eyebrow="true" %}}
 
 Our older daughter
+{.t-gold .caps}
 
-## Sabi is the living argument for *<mark>everything we write about.</mark>*
+## Sabi is the living argument for *<mark style="color:#e8b84b">everything we write about.</mark>*
 
 ---
 
@@ -139,7 +156,7 @@ That arc wasn't curated for the internet. It was documented, including the hard 
 
 {{% column bg="#393138" dark="true" accent="#e8b84b" %}}
 
-### *10*
+### *10* {.t-gold}
 
 Years old
 
@@ -147,7 +164,7 @@ Years old
 
 {{% column bg="#393138" dark="true" accent="#e8b84b" %}}
 
-### *1,292*
+### *1,292* {.t-gold}
 
 Pages of Maratha history read in one year
 
@@ -159,7 +176,7 @@ Pages of Maratha history read in one year
 
 {{% column bg="#393138" dark="true" accent="#e8b84b" %}}
 
-### *5+*
+### *5+* {.t-gold}
 
 Years running Snug Monsters
 
@@ -167,7 +184,7 @@ Years running Snug Monsters
 
 {{% column bg="#393138" dark="true" accent="#e8b84b" %}}
 
-### *3*
+### *3* {.t-gold}
 
 Published book, written herself
 
@@ -179,11 +196,15 @@ Published book, written herself
 
 {{% /columns %}}
 
+{{% /band %}}
+
+{{% band bg="#ddcaed" %}}
+
 {{% columns %}}
 
 {{% column width="30" %}}
 
-### Who is it for
+### Who is it for {.caps}
 
 {{% /column %}}
 
@@ -197,10 +218,19 @@ That reader will find this worth their time.
 
 {{% /columns %}}
 
-Everything here is something we actually did, questioned, and documented.
+{{% /band %}}
 
-### *The discipline is consistent.*
+{{% band bg="#b96eb2" dark="true" %}}
+
+Everything here is something we actually did, questioned, and documented.
+{.center}
+
+### *The discipline is consistent.* {.center}
 
 The domains are beautifully, chaotically human.
+{.center}
 
 Welcome. 🥂
+{.t-gold .center}
+
+{{% /band %}}

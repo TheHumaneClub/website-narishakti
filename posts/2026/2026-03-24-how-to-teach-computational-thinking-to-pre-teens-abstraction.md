@@ -11,6 +11,8 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "Abstraction isn't about what's true. Everything on the list was true. It's about what's useful for this person in this moment. She built a game that makes the player practise exactly that judgment."
 image: "/media/2026/04/abstraction.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-9-abstraction/15200/", "/how-to-teach-computational-thinking-to-pre-teens-abstraction/"]
+previous: "/how-to-teach-computational-thinking-to-pre-teens-decomposition/15199/"
+next: "/how-to-teach-computational-thinking-to-pre-teens-variables/15201/"
 ---
 
 Abstraction isn't about what's true. Everything on the list was true. It's about what's useful for this person in this moment. She built a game that makes the player practise exactly that judgment.

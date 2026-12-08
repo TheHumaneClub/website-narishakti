@@ -7,9 +7,10 @@ url: "/download-home-operation-system-sop/"
 wp_id: 15069
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## \[Download\] Home Operation System SOP
+# \[Download\] Home Operation System SOP
 
 Thank you for signing up. You can download the template here
 

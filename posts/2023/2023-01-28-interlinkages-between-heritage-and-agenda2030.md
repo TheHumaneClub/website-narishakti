@@ -29,6 +29,7 @@ Even the pursuit of protecting, safeguarding and promoting heritage on the other
 All in all, our collective efforts towards the understanding, promotion and protection of heritage, through the many complexities of what makes our world, will be a key lever in our journey to create a more sustainable, inclusive and resilient future for the generations ahead.
 
 ***The Outdoors project is a step in spreading the awareness of this important linkage between heritage and SDGs, in a world which is increasingly pacing into a future fraught with uncertainties, to keep us grounded in our roots, our culture, and our heritage. Join us as we make these gems of our heritage more known and more accessible, and enable their conservation and contribution to sustainable development.***
+{.t-main}
 
 The following blog series which explores the interlinkages between the Sustainable Development Goals and Heritage, and the criticality of heritage in UN Agenda 2030, will be divided into **5 thematic areas**, which have various SDGs clubbed under each area.
 

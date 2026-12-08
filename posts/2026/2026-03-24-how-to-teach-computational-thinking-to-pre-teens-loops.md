@@ -11,6 +11,8 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "She was two years old the first time she understood loops. She just called it \"Aa papa.\" It meant up and down. What it actually meant was: do this again, keep doing it, I'll tell you when to stop."
 image: "/media/2026/03/loops.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-6-loops/15182/", "/how-to-teach-computational-thinking-to-pre-teens-loops/"]
+previous: "/how-to-teach-computational-thinking-to-pre-teens-conditions/15181/"
+next: "/how-to-teach-computational-thinking-to-pre-teens-debugging/15198/"
 ---
 
 She was two years old the first time she understood loops. She just called it "Aa papa." It meant up and down. What it actually meant was: do this again, keep doing it, I'll tell you when to stop.

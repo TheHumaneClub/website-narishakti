@@ -30,6 +30,7 @@ hide_cover: true
 
 \
 ---- More ways to listen ----
+{.center}
 
 {{% columns %}}
 

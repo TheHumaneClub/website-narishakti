@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["how-i-met-ayyappa"]
 image: "/media/2026/04/image-2.webp"
 aliases: ["/how-i-met-ayyappa-introduction/"]
+previous: "/how-i-met-ayyappa-foreword/15491/"
+next: "/day-1-meeting-guruswami/15506/"
 ---
 
 Hi, my name is Sabi Parikh. I am 8 years old. I am a Gujarati born in Mumbai, and I am now living in Delhi with my parents and my little 11-month-old sister, Vasuda.

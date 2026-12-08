@@ -11,6 +11,8 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "Ten sessions in, she stopped waiting for feedback and started giving it to herself. She found the bug, removed the redundant penalty, argued back on the arrow keys, and proposed the better solution. I hadn't suggested any of it."
 image: "/media/2026/04/variables.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-10-variables/15201/", "/how-to-teach-computational-thinking-to-pre-teens-variables/"]
+previous: "/how-to-teach-computational-thinking-to-pre-teens-abstraction/15200/"
+next: "/how-to-teach-computational-thinking-to-pre-teens-functions/15202/"
 ---
 
 Ten sessions in, she stopped waiting for feedback and started giving it to herself. She found the bug, removed the redundant penalty, argued back on the arrow keys, and proposed the better solution. I hadn't suggested any of it.

@@ -14,4 +14,4 @@ image: "/media/2023/10/87760125_2793691254057228_4407878741901231433_n.webp"
 
 Our work-in-progress notes on what it means to be socially responsible.
 
-{{< listing id="388" title="Civic Participation Evergreen Notes" >}}
+{{< listing id="388" title="Civic Participation Evergreen Notes" layout="list" >}}

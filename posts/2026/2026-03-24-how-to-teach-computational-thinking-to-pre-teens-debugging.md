@@ -11,6 +11,8 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "Every session had produced something broken. Post seven is where we stopped treating that as a side effect and made it the point."
 image: "/media/2026/04/debugging.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-7-debugging/15198/", "/how-to-teach-computational-thinking-to-pre-teens-debugging/"]
+previous: "/how-to-teach-computational-thinking-to-pre-teens-loops/15182/"
+next: "/how-to-teach-computational-thinking-to-pre-teens-decomposition/15199/"
 ---
 
 Every session had produced something broken. This is where we stopped treating that as a side effect and made it the point.

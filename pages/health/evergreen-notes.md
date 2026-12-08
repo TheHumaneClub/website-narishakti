@@ -10,4 +10,4 @@ author: "dhara-shah"
 categories: ["health"]
 ---
 
-{{< listing id="486" title="Health Evergreen Notes" >}}
+{{< listing id="486" title="Health Evergreen Notes" layout="list" >}}

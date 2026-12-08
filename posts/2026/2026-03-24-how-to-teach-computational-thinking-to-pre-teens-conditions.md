@@ -11,6 +11,8 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "She spent four days trying to fix a game that couldn't be fixed. The conditions made perfect sense in her head. They made no sense to anyone else."
 image: "/media/2026/03/conditions-scaled.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-5-conditions/15181/", "/how-to-teach-computational-thinking-to-pre-teens-conditions/"]
+previous: "/constraints-vs-freedom/15188/"
+next: "/how-to-teach-computational-thinking-to-pre-teens-loops/15182/"
 ---
 
 She spent four days trying to fix a game that couldn't be fixed. The conditions made perfect sense in her head. They made no sense to anyone else.

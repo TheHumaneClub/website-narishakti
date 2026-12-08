@@ -33,9 +33,10 @@ people:
       linkedin: "https://www.linkedin.com/in/piyush-narang-398ba7b0/"
 ---
 
-## She Leads Green
+## She Leads Green {.center}
 
 Viewing sustainability through a gender lens to increase the participation of women in the sector through advocacy, inspiration, and capacity-building.
+{.center}
 
 {{% cover image="/media/2021/11/she-leads-green-cover-scaled.webp" %}}
 

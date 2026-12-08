@@ -1,0 +1,394 @@
+{
+"/1-sequencing-and-the-antfarm/15403/": [
+"/introduction/15402/",
+"/2-patterns-and-the-trios-fight/15406/"
+],
+"/10-variables-and-tetus-bewildering-day/15425/": [
+"/9-abstraction-and-the-story-that-lost-everyone/15423/",
+"/11-functions-and-midnights-code-language/15427/"
+],
+"/11-functions-and-midnights-code-language/15427/": [
+"/10-variables-and-tetus-bewildering-day/15425/",
+"/12-using-computational-thinking/15429/"
+],
+"/12-using-computational-thinking/15429/": [
+"/11-functions-and-midnights-code-language/15427/",
+""
+],
+"/2-patterns-and-the-trios-fight/15406/": [
+"/1-sequencing-and-the-antfarm/15403/",
+"/3-categorisation-and-the-friend-problem/15408/"
+],
+"/3-categorisation-and-the-friend-problem/15408/": [
+"/2-patterns-and-the-trios-fight/15406/",
+"/4-cause-effect-and-the-argument-with-sammy/15412/"
+],
+"/4-cause-effect-and-the-argument-with-sammy/15412/": [
+"/3-categorisation-and-the-friend-problem/15408/",
+"/5-conditions-and-madam-hoot/15414/"
+],
+"/5-conditions-and-madam-hoot/15414/": [
+"/4-cause-effect-and-the-argument-with-sammy/15412/",
+"/6-loops-and-practizania/15416/"
+],
+"/6-loops-and-practizania/15416/": [
+"/5-conditions-and-madam-hoot/15414/",
+"/7-debugging-and-pokeys-bridge/15418/"
+],
+"/7-debugging-and-pokeys-bridge/15418/": [
+"/6-loops-and-practizania/15416/",
+"/8-decomposition-and-lunas-treehouse/15421/"
+],
+"/8-decomposition-and-lunas-treehouse/15421/": [
+"/7-debugging-and-pokeys-bridge/15418/",
+"/9-abstraction-and-the-story-that-lost-everyone/15423/"
+],
+"/9-abstraction-and-the-story-that-lost-everyone/15423/": [
+"/8-decomposition-and-lunas-treehouse/15421/",
+"/10-variables-and-tetus-bewildering-day/15425/"
+],
+"/a-note-for-parents/15397/": [
+"/foreword/15603/",
+"/introduction/15402/"
+],
+"/acknowledgements-🙏/15395/": [
+"",
+"/foreword/15603/"
+],
+"/bullies-are-envious-of-other-peoples-good-work/6263/": [
+"/bullies-fear-competition-from-talented-colleagues/6709/",
+"/bullies-want-to-seek-attention-and-become-popular/6707/"
+],
+"/bullies-casually-humiliate/6289/": [
+"/when-you-first-meet-them-bullies-sell-dreams/6307/",
+"/bullies-use-jokes-to-put-you-down/6319/"
+],
+"/bullies-crave-power-to-dominate/6262/": [
+"/bullies-take-credit-for-other-peoples-work/6294/",
+"/bullies-try-to-casually-criticize/6317/"
+],
+"/bullies-employ-famous-people-to-steal-their-network/6620/": [
+"/bullies-target-talented-people-out-of-inferiority/6618/",
+"/bullies-target-caring-and-collaborative-team-players/6624/"
+],
+"/bullies-fear-competition-from-talented-colleagues/6709/": [
+"/what-is-bullying/6259/",
+"/bullies-are-envious-of-other-peoples-good-work/6263/"
+],
+"/bullies-gate-keep-resources/6291/": [
+"/bullies-want-to-seek-attention-and-become-popular/6707/",
+"/when-you-first-meet-them-bullies-sell-dreams/6307/"
+],
+"/bullies-manipulate-behind-the-scenes/6292/": [
+"/bullies-use-jokes-to-put-you-down/6319/",
+"/bullies-socially-isolate/6318/"
+],
+"/bullies-socially-isolate/6318/": [
+"/bullies-manipulate-behind-the-scenes/6292/",
+"/bullies-take-credit-for-other-peoples-work/6294/"
+],
+"/bullies-take-credit-for-other-peoples-work/6294/": [
+"/bullies-socially-isolate/6318/",
+"/bullies-crave-power-to-dominate/6262/"
+],
+"/bullies-target-caring-and-collaborative-team-players/6624/": [
+"/bullies-employ-famous-people-to-steal-their-network/6620/",
+"/bullies-target-introverts-to-take-their-advantage/6625/"
+],
+"/bullies-target-introverts-to-take-their-advantage/6625/": [
+"/bullies-target-caring-and-collaborative-team-players/6624/",
+"/victims-of-bullying-suffer-from-anxiety-depression/6654/"
+],
+"/bullies-target-talented-people-out-of-inferiority/6618/": [
+"/when-things-dont-go-their-way-bullies-threaten/6288/",
+"/bullies-employ-famous-people-to-steal-their-network/6620/"
+],
+"/bullies-try-to-casually-criticize/6317/": [
+"/bullies-crave-power-to-dominate/6262/",
+"/when-things-dont-go-their-way-bullies-threaten/6288/"
+],
+"/bullies-use-jokes-to-put-you-down/6319/": [
+"/bullies-casually-humiliate/6289/",
+"/bullies-manipulate-behind-the-scenes/6292/"
+],
+"/bullies-want-to-seek-attention-and-become-popular/6707/": [
+"/bullies-are-envious-of-other-peoples-good-work/6263/",
+"/bullies-gate-keep-resources/6291/"
+],
+"/conduct-training-programs-for-your-employees/6687/": [
+"/do-your-research-on-workplace-policies/6682/",
+"/promote-speak-up-culture-for-healthy-work-habits/6692/"
+],
+"/constraints-vs-freedom/15188/": [
+"/how-to-teach-computational-thinking-to-pre-teens-cause-effect/15177/",
+"/how-to-teach-computational-thinking-to-pre-teens-conditions/15181/"
+],
+"/day-1-meeting-guruswami/15506/": [
+"/how-i-met-ayyappa-introduction/15502/",
+"/day-2-the-train-fun-continues/15529/"
+],
+"/day-2-the-train-fun-continues/15529/": [
+"/day-1-meeting-guruswami/15506/",
+"/day-3-tribal-dances-pamba-sabrimala-trek/15540/"
+],
+"/day-3-tribal-dances-pamba-sabrimala-trek/15540/": [
+"/day-2-the-train-fun-continues/15529/",
+"/day-4-ayyappas-birthday/15559/"
+],
+"/day-4-ayyappas-birthday/15559/": [
+"/day-3-tribal-dances-pamba-sabrimala-trek/15540/",
+"/day-5-jackfruit-bananas-journey-home/15578/"
+],
+"/day-5-jackfruit-bananas-journey-home/15578/": [
+"/day-4-ayyappas-birthday/15559/",
+""
+],
+"/do-not-blame-yourself-as-bullying-is-about-power/6695/": [
+"/promote-speak-up-culture-for-healthy-work-habits/6692/",
+""
+],
+"/do-your-research-on-workplace-policies/6682/": [
+"/talk-to-your-manager-or-hr/6675/",
+"/conduct-training-programs-for-your-employees/6687/"
+],
+"/foreword/15603/": [
+"/acknowledgements-🙏/15395/",
+"/a-note-for-parents/15397/"
+],
+"/garbha-sanskar-in-the-1st-trimester/14253/": [
+"/garbha-sanskar/14247/",
+"/garbha-sanskar-in-the-2nd-trimester/14256/"
+],
+"/garbha-sanskar-in-the-2nd-trimester/14256/": [
+"/garbha-sanskar-in-the-1st-trimester/14253/",
+""
+],
+"/garbha-sanskar/14247/": [
+"",
+"/garbha-sanskar-in-the-1st-trimester/14253/"
+],
+"/gender-parity-and-partnership-for-the-goals-sdg-17/7685/": [
+"/gender-parity-for-peace-justice-and-strong-institutions-sdg-16/7684/",
+""
+],
+"/gender-parity-for-a-healthier-world-sdg-3/7626/": [
+"/gender-parity-for-hunger-eradication-sdg-2/7623/",
+"/gender-parity-for-quality-education-sdg-4/7655/"
+],
+"/gender-parity-for-access-to-clean-and-affordable-energy-sdg-7/7657/": [
+"/gender-parity-for-clean-water-and-sanitation-sdg-6/7656/",
+"/gender-parity-for-decent-work-and-economic-growth-sdg-8/7658/"
+],
+"/gender-parity-for-clean-water-and-sanitation-sdg-6/7656/": [
+"/gender-parity-for-quality-education-sdg-4/7655/",
+"/gender-parity-for-access-to-clean-and-affordable-energy-sdg-7/7657/"
+],
+"/gender-parity-for-climate-action-sdg-13/7681/": [
+"/gender-parity-for-responsible-consumption-and-production-sdg-12/7680/",
+"/gender-parity-for-life-below-water-sdg-14/7682/"
+],
+"/gender-parity-for-decent-work-and-economic-growth-sdg-8/7658/": [
+"/gender-parity-for-access-to-clean-and-affordable-energy-sdg-7/7657/",
+"/gender-parity-for-industry-innovation-and-infrastructure-sdg-9/7659/"
+],
+"/gender-parity-for-hunger-eradication-sdg-2/7623/": [
+"/gender-parity-to-accelerate-poverty-alleviation-sdg-1/7616/",
+"/gender-parity-for-a-healthier-world-sdg-3/7626/"
+],
+"/gender-parity-for-industry-innovation-and-infrastructure-sdg-9/7659/": [
+"/gender-parity-for-decent-work-and-economic-growth-sdg-8/7658/",
+"/gender-parity-for-reducing-inequalities-sdg-10/7678/"
+],
+"/gender-parity-for-life-below-water-sdg-14/7682/": [
+"/gender-parity-for-climate-action-sdg-13/7681/",
+"/gender-parity-for-life-on-land-sdg-15/7683/"
+],
+"/gender-parity-for-life-on-land-sdg-15/7683/": [
+"/gender-parity-for-life-below-water-sdg-14/7682/",
+"/gender-parity-for-peace-justice-and-strong-institutions-sdg-16/7684/"
+],
+"/gender-parity-for-peace-justice-and-strong-institutions-sdg-16/7684/": [
+"/gender-parity-for-life-on-land-sdg-15/7683/",
+"/gender-parity-and-partnership-for-the-goals-sdg-17/7685/"
+],
+"/gender-parity-for-quality-education-sdg-4/7655/": [
+"/gender-parity-for-a-healthier-world-sdg-3/7626/",
+"/gender-parity-for-clean-water-and-sanitation-sdg-6/7656/"
+],
+"/gender-parity-for-reducing-inequalities-sdg-10/7678/": [
+"/gender-parity-for-industry-innovation-and-infrastructure-sdg-9/7659/",
+"/gender-parity-for-sustainable-cities-and-communities-sdg-11/7679/"
+],
+"/gender-parity-for-responsible-consumption-and-production-sdg-12/7680/": [
+"/gender-parity-for-sustainable-cities-and-communities-sdg-11/7679/",
+"/gender-parity-for-climate-action-sdg-13/7681/"
+],
+"/gender-parity-for-sustainable-cities-and-communities-sdg-11/7679/": [
+"/gender-parity-for-reducing-inequalities-sdg-10/7678/",
+"/gender-parity-for-responsible-consumption-and-production-sdg-12/7680/"
+],
+"/gender-parity-to-accelerate-poverty-alleviation-sdg-1/7616/": [
+"/introduction-to-sdg5-interlinkages/7746/",
+"/gender-parity-for-hunger-eradication-sdg-2/7623/"
+],
+"/how-i-met-ayyappa-acknowledgements/15496/": [
+"",
+"/how-i-met-ayyappa-foreword/15491/"
+],
+"/how-i-met-ayyappa-foreword/15491/": [
+"/how-i-met-ayyappa-acknowledgements/15496/",
+"/how-i-met-ayyappa-introduction/15502/"
+],
+"/how-i-met-ayyappa-introduction/15502/": [
+"/how-i-met-ayyappa-foreword/15491/",
+"/day-1-meeting-guruswami/15506/"
+],
+"/how-to-cultivate-a-habit-of-reading-fiction-in-children-aged-5-to-7/8817/": [
+"/how-to-teach-reading-to-preschoolers-age-3-5/9588/",
+"/how-to-introduce-non-fiction-to-children-aged-5-to-7/9578/"
+],
+"/how-to-foster-an-affinity-for-reading-aged-1-to-3/9435/": [
+"/how-to-introduce-non-fiction-to-children-aged-5-to-7/9578/",
+"/how-to-teach-reading-to-preschoolers-age-3-5/9588/"
+],
+"/how-to-introduce-non-fiction-to-children-aged-5-to-7/9578/": [
+"/how-to-cultivate-a-habit-of-reading-fiction-in-children-aged-5-to-7/8817/",
+"/how-to-introduce-religion-to-children-aged-6/8773/"
+],
+"/how-to-introduce-religion-to-children-aged-6/8773/": [
+"/how-to-introduce-non-fiction-to-children-aged-5-to-7/9578/",
+""
+],
+"/how-to-teach-children-to-solve-puzzles/9436/": [
+"/how-to-teach-visual-communication-to-children/9471/",
+""
+],
+"/how-to-teach-computational-thinking-to-pre-teens-abstraction/15200/": [
+"/how-to-teach-computational-thinking-to-pre-teens-decomposition/15199/",
+"/how-to-teach-computational-thinking-to-pre-teens-variables/15201/"
+],
+"/how-to-teach-computational-thinking-to-pre-teens-categorization/15161/": [
+"/how-to-teach-computational-thinking-to-pre-teens-patterns/15147/",
+"/how-to-teach-computational-thinking-to-pre-teens-cause-effect/15177/"
+],
+"/how-to-teach-computational-thinking-to-pre-teens-cause-effect/15177/": [
+"/how-to-teach-computational-thinking-to-pre-teens-categorization/15161/",
+"/constraints-vs-freedom/15188/"
+],
+"/how-to-teach-computational-thinking-to-pre-teens-conditions/15181/": [
+"/constraints-vs-freedom/15188/",
+"/how-to-teach-computational-thinking-to-pre-teens-loops/15182/"
+],
+"/how-to-teach-computational-thinking-to-pre-teens-debugging/15198/": [
+"/how-to-teach-computational-thinking-to-pre-teens-loops/15182/",
+"/how-to-teach-computational-thinking-to-pre-teens-decomposition/15199/"
+],
+"/how-to-teach-computational-thinking-to-pre-teens-decomposition/15199/": [
+"/how-to-teach-computational-thinking-to-pre-teens-debugging/15198/",
+"/how-to-teach-computational-thinking-to-pre-teens-abstraction/15200/"
+],
+"/how-to-teach-computational-thinking-to-pre-teens-functions/15202/": [
+"/how-to-teach-computational-thinking-to-pre-teens-variables/15201/",
+"/how-to-teach-computational-thinking-to-pre-teens-sherlock-holmes-game/15204/"
+],
+"/how-to-teach-computational-thinking-to-pre-teens-introduction/15138/": [
+"",
+"/how-to-teach-computational-thinking-to-pre-teens-sequencing/15135/"
+],
+"/how-to-teach-computational-thinking-to-pre-teens-loops/15182/": [
+"/how-to-teach-computational-thinking-to-pre-teens-conditions/15181/",
+"/how-to-teach-computational-thinking-to-pre-teens-debugging/15198/"
+],
+"/how-to-teach-computational-thinking-to-pre-teens-patterns/15147/": [
+"/how-to-teach-computational-thinking-to-pre-teens-sequencing/15135/",
+"/how-to-teach-computational-thinking-to-pre-teens-categorization/15161/"
+],
+"/how-to-teach-computational-thinking-to-pre-teens-sequencing/15135/": [
+"/how-to-teach-computational-thinking-to-pre-teens-introduction/15138/",
+"/how-to-teach-computational-thinking-to-pre-teens-patterns/15147/"
+],
+"/how-to-teach-computational-thinking-to-pre-teens-sherlock-holmes-game/15204/": [
+"/how-to-teach-computational-thinking-to-pre-teens-functions/15202/",
+""
+],
+"/how-to-teach-computational-thinking-to-pre-teens-variables/15201/": [
+"/how-to-teach-computational-thinking-to-pre-teens-abstraction/15200/",
+"/how-to-teach-computational-thinking-to-pre-teens-functions/15202/"
+],
+"/how-to-teach-entrepreneurship-to-children-age-6-7/9663/": [
+"/how-to-teach-entrepreneurship-to-children-aged-5-to-6/8723/",
+""
+],
+"/how-to-teach-entrepreneurship-to-children-aged-5-to-6/8723/": [
+"",
+"/how-to-teach-entrepreneurship-to-children-age-6-7/9663/"
+],
+"/how-to-teach-reading-to-preschoolers-age-3-5/9588/": [
+"/how-to-foster-an-affinity-for-reading-aged-1-to-3/9435/",
+"/how-to-cultivate-a-habit-of-reading-fiction-in-children-aged-5-to-7/8817/"
+],
+"/how-to-teach-visual-communication-to-children/9471/": [
+"",
+"/how-to-teach-children-to-solve-puzzles/9436/"
+],
+"/indian-scriptures-on-pregnancy/14259/": [
+"",
+"/garbha-sanskar/14247/"
+],
+"/introduction-to-sdg5-interlinkages/7746/": [
+"/the-gender-snapshot-leave-no-women-or-girl-behind/7743/",
+"/gender-parity-to-accelerate-poverty-alleviation-sdg-1/7616/"
+],
+"/introduction/15402/": [
+"/a-note-for-parents/15397/",
+"/1-sequencing-and-the-antfarm/15403/"
+],
+"/promote-speak-up-culture-for-healthy-work-habits/6692/": [
+"/conduct-training-programs-for-your-employees/6687/",
+"/do-not-blame-yourself-as-bullying-is-about-power/6695/"
+],
+"/record-all-events-and-conversation-big-or-small/6674/": [
+"/speak-up-and-confront-your-bully-early-on/6673/",
+"/talk-to-your-manager-or-hr/6675/"
+],
+"/speak-up-and-confront-your-bully-early-on/6673/": [
+"/victims-of-bullying-have-low-commitment-to-work/6661/",
+"/record-all-events-and-conversation-big-or-small/6674/"
+],
+"/talk-to-your-manager-or-hr/6675/": [
+"/record-all-events-and-conversation-big-or-small/6674/",
+"/do-your-research-on-workplace-policies/6682/"
+],
+"/the-gender-snapshot-leave-no-women-or-girl-behind/7743/": [
+"",
+"/introduction-to-sdg5-interlinkages/7746/"
+],
+"/victims-of-bullying-have-low-commitment-to-work/6661/": [
+"/victims-of-bullying-lack-confidence/6660/",
+"/speak-up-and-confront-your-bully-early-on/6673/"
+],
+"/victims-of-bullying-lack-confidence/6660/": [
+"",
+"/victims-of-bullying-have-low-commitment-to-work/6661/"
+],
+"/victims-of-bullying-suffer-from-anxiety-depression/6654/": [
+"/bullies-target-introverts-to-take-their-advantage/6625/",
+"/victims-of-bullying-suffer-from-sleep-deprivation/6659/"
+],
+"/victims-of-bullying-suffer-from-sleep-deprivation/6659/": [
+"/victims-of-bullying-suffer-from-anxiety-depression/6654/",
+"/victims-of-bullying-lack-confidence/6660/"
+],
+"/what-is-bullying/6259/": [
+"",
+"/bullies-fear-competition-from-talented-colleagues/6709/"
+],
+"/when-things-dont-go-their-way-bullies-threaten/6288/": [
+"/bullies-try-to-casually-criticize/6317/",
+"/bullies-target-talented-people-out-of-inferiority/6618/"
+],
+"/when-you-first-meet-them-bullies-sell-dreams/6307/": [
+"/bullies-gate-keep-resources/6291/",
+"/bullies-casually-humiliate/6289/"
+]
+}

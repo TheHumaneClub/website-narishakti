@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 image: "/media/2026/04/chp11-functions-code.webp"
 aliases: ["/11-functions-and-midnights-code-language/"]
+previous: "/10-variables-and-tetus-bewildering-day/15425/"
+next: "/12-using-computational-thinking/15429/"
 ---
 
 Midnight the owl really liked word games. One day, she decided to make a secret code that she could use with her friend Yoj the cat.

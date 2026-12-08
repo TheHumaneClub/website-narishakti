@@ -14,15 +14,16 @@ excerpt: "Enabling awareness and action to achieve sustainable development throu
 image: "/media/2022/02/OUTdoors-Cover-scaled.webp"
 ---
 
-## Outdoor activities in Delhi NCR
+## Outdoor activities in Delhi NCR {.center}
 
 Enabling awareness and action to achieve sustainable development through the lens of heritage & culture.
+{.center}
 
-{{< button url="/parenting/outdoor-activities/" text="About" align="center" >}}
+{{< button url="/parenting/outdoor-activities/" text="About" align="center" style="outline" >}}
 
-{{< button url="#work" text="Our work" align="center" >}}
+{{< button url="#work" text="Our work" align="center" style="outline" >}}
 
-{{< button url="#partners" text="Our partners" align="center" >}}
+{{< button url="#partners" text="Our partners" align="center" style="outline" >}}
 
 {{% cover image="/media/2022/02/OUTdoors-Cover-scaled.webp" %}}
 
@@ -109,8 +110,10 @@ A research-intensive series of blogs to explore the interlinkages between Herita
 ![](/media/2023/02/1637578495763.webp)
 
 **Aditi Rai**
+{.center}
 
 Project Lead
+{.center}
 
 {{% /column %}}
 
@@ -119,8 +122,10 @@ Project Lead
 ![](/media/2021/07/anurit.webp)
 
 **Anurit Kanti**
+{.center}
 
 Researcher & Outreach
+{.center}
 
 {{% /column %}}
 
@@ -129,8 +134,10 @@ Researcher & Outreach
 ![](/media/2022/06/ANKUSH_PHOTO-edited.webp)
 
 Ankush Kumar
+{.center}
 
 Producer (Content)
+{.center}
 
 {{% /column %}}
 
@@ -139,8 +146,10 @@ Producer (Content)
 ![](/media/2023/02/IMG_20230216_193507.webp)
 
 Aayushi Sukhija
+{.center}
 
 Producer (Content)
+{.center}
 
 {{% /column %}}
 
@@ -153,8 +162,10 @@ Producer (Content)
 ![](/media/2023/02/1588746026951.webp)
 
 Yash Gupta
+{.center}
 
 Heritage Walk & Workshop Coordinator
+{.center}
 
 {{% /column %}}
 
@@ -163,8 +174,10 @@ Heritage Walk & Workshop Coordinator
 ![](/media/2023/02/IMG_20230217_092848.webp)
 
 **S**ukeerti Raikwar
+{.center}
 
 Heritage Walk Coordinator
+{.center}
 
 {{% /column %}}
 
@@ -173,8 +186,10 @@ Heritage Walk Coordinator
 ![](/media/2023/02/IMG_20230217_093658.webp)
 
 Gaurav Thapak
+{.center}
 
 Researcher & Heritage Walk Coordinator
+{.center}
 
 {{% /column %}}
 
@@ -183,8 +198,10 @@ Researcher & Heritage Walk Coordinator
 ![](/media/2021/04/WhatsApp-Image-2021-04-12-at-12.02.48-PM-e1618211046809.webp)
 
 **Vaibhav Mahajan**
+{.center}
 
 Producer (Visual)
+{.center}
 
 {{% /column %}}
 

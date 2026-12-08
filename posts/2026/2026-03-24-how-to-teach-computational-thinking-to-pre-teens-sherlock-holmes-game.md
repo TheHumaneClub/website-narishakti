@@ -11,6 +11,7 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "Twelve sessions. Twelve games. One that had been waiting since day one. When it was finally done, she didn't stop. She picked up her notebook and started writing a book."
 image: "/media/2026/03/sherlock-holmes-cover.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-12-sherlock-holmes-game/15204/", "/how-to-teach-computational-thinking-to-pre-teens-sherlock-holmes-game/"]
+previous: "/how-to-teach-computational-thinking-to-pre-teens-functions/15202/"
 ---
 
 Twelve sessions. Twelve games. One that had been waiting since day one. When it was finally done, she didn't stop. She picked up her notebook and started writing a book.

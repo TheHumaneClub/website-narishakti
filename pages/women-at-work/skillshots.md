@@ -11,6 +11,7 @@ categories: ["uncategorized"]
 writing_format: ["virtual-events"]
 excerpt: "A series with young women achievers talking about skills and providing practical tips that can help women in their professional development and advance in their careers."
 image: "/media/2021/04/card-skillshots.webp"
+hide_title: true
 people:
   - - name: "Dhara Shah"
       bio: "Dhara Shah runs pykih. When not coding and designing, she volunteers with Global Shapers Gurgaon. She leads the project NariShakti."
@@ -26,7 +27,7 @@ people:
 
 {{% column %}}
 
-## SkillShots
+# SkillShots
 
 A new format to highlight and learn from amazing women and people supporting them.
 
@@ -60,7 +61,7 @@ A monthly interactive sessions with exceptional women leaders from diverse field
 
 The past speakers have been from the civil society, entrepreneurship ecosystem and private sector, thus engaging directly with a focused group of 40 women professionals in each of the sessions.
 
-<mark>This series was led by Dhara Shah. Supported by Anomitra, Deepshikha, Niharika, Prabhu, Rabani and Vaibhav (sorted alphabetically).</mark>
+<mark style="color:#767676">This series was led by Dhara Shah. Supported by Anomitra, Deepshikha, Niharika, Prabhu, Rabani and Vaibhav (sorted alphabetically).</mark>
 
 ---
 

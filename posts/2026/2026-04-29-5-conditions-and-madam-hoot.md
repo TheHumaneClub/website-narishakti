@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 image: "/media/2026/04/chp5-conditions-madam-hoot.webp"
 aliases: ["/5-conditions-and-madam-hoot/"]
+previous: "/4-cause-effect-and-the-argument-with-sammy/15412/"
+next: "/6-loops-and-practizania/15416/"
 ---
 
 Veer-raj the deer was really good at arm wrestling. He and his friend Jumper the rabbit would arm wrestle every recess. One day, their teacher, Madam Hoot, saw them arm wrestling. She told them to stop arm wrestling, as it was violating the rules. 

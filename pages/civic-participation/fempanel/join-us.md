@@ -7,6 +7,7 @@ url: "/civic-participation/fempanel/join-us/"
 wp_id: 8523
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
 {{% columns %}}
@@ -46,3 +47,4 @@ We want to team up with colleges, organizations, communities and groups to offer
 {{% /columns %}}
 
 **Reach out to us at <dharashah410@humane.club> and <harshita@mashglobal.org>**
+{.center}

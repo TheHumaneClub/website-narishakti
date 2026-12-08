@@ -11,6 +11,8 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "She set aside three complete game ideas and started again. Not because they were broken — because she understood that the concept required the player to decompose, not the designer."
 image: "/media/2026/04/decomposition.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-8-decomposition/15199/", "/how-to-teach-computational-thinking-to-pre-teens-decomposition/"]
+previous: "/how-to-teach-computational-thinking-to-pre-teens-debugging/15198/"
+next: "/how-to-teach-computational-thinking-to-pre-teens-abstraction/15200/"
 ---
 
 She set aside three complete game ideas and started again. Not because they were broken. Because she understood that the concept required the player to decompose, not the designer.

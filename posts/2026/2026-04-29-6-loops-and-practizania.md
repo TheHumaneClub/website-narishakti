@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 image: "/media/2026/04/chp6-loops-practzania.webp"
 aliases: ["/6-loops-and-practizania/"]
+previous: "/5-conditions-and-madam-hoot/15414/"
+next: "/7-debugging-and-pokeys-bridge/15418/"
 ---
 
 Lily the skunk used to practice karate every day. But after she learned the basics, she felt like she wasn’t getting anywhere. To improve, she kept pushing her body, but she kept injuring herself. One day, she would get an arm ache; the other, her skin would peel off due to the punching; and on yet another, her leg would over-stretch.

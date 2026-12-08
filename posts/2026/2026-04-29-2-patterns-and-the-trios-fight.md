@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 image: "/media/2026/04/chp2-patterns-trio-trouble-scaled.webp"
 aliases: ["/2-patterns-and-the-trios-fight/"]
+previous: "/1-sequencing-and-the-antfarm/15403/"
+next: "/3-categorisation-and-the-friend-problem/15408/"
 ---
 
 Every Thursday, a fight would happen in the line. The kids of Class 4A, WabiSabi the owl, Buyum the cat, and Kreeday the lizard, would always be ahead. But Willow the bear from 4B would always push them on the side in order to go ahead.

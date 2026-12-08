@@ -10,6 +10,8 @@ author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
 image: "/media/2026/04/chp10-variables-tetu.webp"
 aliases: ["/10-variables-and-tetus-bewildering-day/"]
+previous: "/9-abstraction-and-the-story-that-lost-everyone/15423/"
+next: "/11-functions-and-midnights-code-language/15427/"
 ---
 
 Tetu the owl was no longer a little owlet. She was growing up. Many things were changing and Tetu was very confused. Tetu would spend more time with friends than with her family, her preferences were changing, and the things that she did were changing.

@@ -1,9 +1,9 @@
 {{ define "main" }}
-<article>
+<article class="{{ if eq .Type "posts" }}post{{ end }}{{ if .Params.hide_title }} untitled{{ end }}">
   {{ with .Params.breadcrumbs }}<nav class="crumbs">{{ range . }}{{ with partial "by-url.html" . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a> › {{ end }}{{ end }}</nav>{{ end }}
-  <h1>{{ .Title }}</h1>
+  {{ if not .Params.hide_title }}<h1>{{ .Title }}</h1>{{ end }}
   {{ if eq .Type "posts" }}<p class="byline">{{ with index hugo.Data.metadata.authors (.Params.author | default "-") }}{{ . }} · {{ end }}{{ .Date.Format "2 January 2006" }}</p>{{ end }}
-  {{ if and .Params.image (not .Params.hide_cover) }}<img class="hero" src="{{ .Params.image }}" alt="">{{ end }}
+  {{ if and .Params.image (not .Params.hide_cover) (ne .Type "pages") }}<img class="hero" src="{{ .Params.image }}" alt="">{{ end }}
   {{ if eq .Type "events" }}<dl class="facts">
     {{ with .Params.event_start_time }}<dt>When</dt><dd>{{ . }}{{ with $.Params.event_end_time }} to {{ . }}{{ end }}</dd>{{ end }}
     {{ with .Params.event_address }}<dt>Where</dt><dd>{{ . }}{{ with $.Params.event_maps_link }} (<a href="{{ . }}">map</a>){{ end }}</dd>{{ end }}
@@ -11,8 +11,8 @@
   {{ .Content }}
   {{ with .Params.specifications }}<dl class="facts">{{ range . }}<dt>{{ .label }}</dt><dd>{{ .value }}</dd>{{ end }}</dl>{{ end }}
   {{ if or .Params.previous .Params.next }}<nav class="series">
-    {{ with .Params.previous }}{{ with partial "by-url.html" . }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}{{ end }}
-    {{ with .Params.next }}{{ with partial "by-url.html" . }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}{{ end }}
+    {{ with .Params.next }}{{ with partial "by-url.html" . }}<a class="button" href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}{{ end }}
+    {{ with .Params.previous }}{{ with partial "by-url.html" . }}<a class="previous" href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}{{ end }}
   </nav>{{ end }}
 </article>
 {{ end }}
