@@ -1,15 +1,23 @@
 ---
-title: "About"
-date: "2026-04-23T15:58:14+05:30"
-lastmod: "2026-11-30T11:50:08+05:30"
-slug: "about-us"
-url: "/about-us/"
-wp_id: 15224
-type: "pages"
-author: "dhara-shah"
-hide_title: true
+aliases: []
+tags: []
+owner: dharashah410@humane.club
+automatic-linker-exclude: false
+automatic-linker-off: false
+created_by: dharashah410@humane.club
+created_at: 2026-12-09T13:38:57 Asia/Calcutta
+updated_by: dharashah410@humane.club
+updated_at: 2026-12-09T13:40:57 Asia/Calcutta
+title: About
+date: 2026-04-23T15:58:14+05:30
+lastmod: 2026-11-30T11:50:08+05:30
+slug: about-us
+url: /about-us/
+wp_id: "15224"
+type: pages
+author: dhara-shah
+hide_title: "true"
 ---
-
 {{% columns %}}
 
 {{% column width="45" eyebrow="true" %}}
@@ -46,8 +54,6 @@ NariShakti is where I document that conviction in its most humane form.
 {{% column width="30" %}}
 
 #### Systems thinking and Indic lens applied to family life {.caps}
-
-# I architect.
 
 {{% /column %}}
 
@@ -123,10 +129,7 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 
 {{% column width="50" eyebrow="true" %}}
 
-Our older daughter
-{.caps}
-
-## Sabi is the living argument for *everything we write about.*
+### Sabi is the living argument for *everything we write about.*
 
 ---
 
@@ -188,17 +191,9 @@ Published book, written herself
 
 ### Who is it for {.caps}
 
-{{% /column %}}
-
-{{% column width="60" %}}
-
 Working professionals who want to bring structure and clarity in their family life. Who want to see how someone else actually thinks, not just what they concluded. Who approach family life the way they'd approach a hard professional problem, with genuine curiosity, a tolerance for being wrong in public, and a bias toward writing things down so they compound over time.
 
 That reader will find this worth their time.
-
-{{% /column %}}
-
-{{% /columns %}}
 
 Everything here is something we actually did, questioned, and documented.
 {.center}
@@ -211,3 +206,7 @@ The domains are beautifully, chaotically human.
 Welcome. 🥂
 {.center}
 
+
+{{% /column %}}
+
+{{% /columns %}}

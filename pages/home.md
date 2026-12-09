@@ -1,21 +1,30 @@
 ---
-title: "NariShakti"
-date: "2019-01-03T09:38:41+05:30"
-lastmod: "2026-11-30T11:51:45+05:30"
-slug: "narishakti"
-url: "/"
-wp_id: 4883
-type: "pages"
-author: "dhara-shah"
-categories: ["uncategorized"]
-excerpt: "Field notes on raising children, running a home, and building a life with rigour, cultural rootedness, and intellectual honesty. Systems thinking and the Indic lens, applied to family life."
-hide_title: true
+aliases: []
+tags: []
+owner: dharashah410@humane.club
+automatic-linker-exclude: false
+automatic-linker-off: false
+created_by: dharashah410@humane.club
+created_at: 2026-12-09T13:47:03 Asia/Calcutta
+updated_by: dharashah410@humane.club
+updated_at: 2026-12-09T13:49:15 Asia/Calcutta
+title: NariShakti
+date: 2019-01-03T09:38:41+05:30
+lastmod: 2026-11-30T11:51:45+05:30
+slug: narishakti
+url: /
+wp_id: "4883"
+type: pages
+author: dhara-shah
+categories:
+  - uncategorized
+excerpt: Field notes on raising children, running a home, and building a life with rigour, cultural rootedness, and intellectual honesty. Systems thinking and the Indic lens, applied to family life.
+hide_title: "true"
 build:
-  render: "never"
-  list: "never"
+  render: never
+  list: never
 ---
-
-# Life,<br>*by design.*
+# Life,*by design.*
 
 Field notes on raising children, running a home, and building a life with **rigour, cultural rootedness, and intellectual honesty**. Systems thinking and the Indic lens, applied to family life.
 
@@ -23,13 +32,13 @@ Field notes on raising children, running a home, and building a life with **rig
 
 ---
 
-### Fresh OFF THE Notebook {.caps}
+### Fresh off the Notebook
 
 {{< postlist layout="list" categories="parenting,health,home-os,pregnancy,wealth" count="4" >}}
 
 ---
 
-### SIX AREAS {.caps}
+### Six areas
 
 {{% columns %}}
 
@@ -95,9 +104,7 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 
 {{% column %}}
 
-### *The Indic tradition is not a category here.*
-
-### *It is a* lens that runs through everything.
+### *The Indic tradition is not a category here. It is a* lens that runs through everything.
 
 {{% /column %}}
 
@@ -105,13 +112,11 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 
 ---
 
-### NEW HERE? START WITH THESE {.caps}
+### New here? Start with these
 
 {{< postlist tags="featured" count="8" >}}
 
 ---
-
-### SABI'S CORNER {.caps}
 
 {{% columns %}}
 
@@ -122,13 +127,13 @@ Our older daughter
 
 {{% columns %}}
 
-{{% column width="33.33" %}}
+{{% column width="50" %}}
 
-### *Sabi's world,*<br>*in her own words.*
+### *Sabi's world, in her own words.*
 
 {{% /column %}}
 
-{{% column width="66.66" %}}
+{{% column width="50" %}}
 
 {{< button url="/sabi" text="Visit Sabi's Blog →" align="right" >}}
 
@@ -182,7 +187,7 @@ Sabi writes her own blog, runs her own business, and has published her first boo
 
 ---
 
-### BOOKS WE'VE WRITTEN {.caps}
+### Books we've written
 
 {{% columns %}}
 
