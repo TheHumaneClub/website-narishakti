@@ -11,8 +11,6 @@ excerpt: "On top of documenting family life on NariShakti, we write books about 
 hide_title: true
 ---
 
-{{% band %}}
-
 # Books
 
 # *written from experience*
@@ -101,4 +99,3 @@ A Sabarimala Travelogue by an 8-Year-Old Gujarati Girl.
 
 {{% /columns %}}
 
-{{% /band %}}

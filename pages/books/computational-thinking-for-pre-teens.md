@@ -11,8 +11,6 @@ excerpt: "A 9 year old's twelve short stories on growing up and thinking clearly
 hide_title: true
 ---
 
-{{% band %}}
-
 {{% columns %}}
 
 {{% column width="50" %}}
@@ -41,10 +39,6 @@ A child's honest account of what it means to think computationally, told through
 
 {{% /columns %}}
 
-{{% /band %}}
-
-{{% band %}}
-
 ### ABOUT THIS BOOK
 
 {{% columns %}}
@@ -71,14 +65,9 @@ Each of the eleven stories maps a specific concept: sequencing, debugging, abstr
 
 ---
 
-{{% /band %}}
-
-{{% band %}}
-
 ### WHAT'S INSIDE
 
 Each story teaches one computational thinking concept, mapped onto a situation from Sabi's own life. Read them in sequence or jump to the concept most relevant to your child.
 
 {{< listing id="490" title="Computational Thinking for Pre-Teens" >}}
 
-{{% /band %}}

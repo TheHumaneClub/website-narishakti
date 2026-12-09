@@ -10,8 +10,6 @@ author: "dhara-shah"
 hide_title: true
 ---
 
-{{% band %}}
-
 {{% columns %}}
 
 {{% column width="45" eyebrow="true" %}}
@@ -43,10 +41,6 @@ NariShakti is where I document that conviction in its most humane form.
 
 {{% /columns %}}
 
-{{% /band %}}
-
-{{% band %}}
-
 {{% columns %}}
 
 {{% column width="30" %}}
@@ -66,10 +60,6 @@ NariShakti is where I document that conviction in its most humane form.
 {{% /column %}}
 
 {{% /columns %}}
-
-{{% /band %}}
-
-{{% band %}}
 
 ## What lives here {.center}
 
@@ -128,10 +118,6 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 {{% /column %}}
 
 {{% /columns %}}
-
-{{% /band %}}
-
-{{% band %}}
 
 {{% columns %}}
 
@@ -196,10 +182,6 @@ Published book, written herself
 
 {{% /columns %}}
 
-{{% /band %}}
-
-{{% band %}}
-
 {{% columns %}}
 
 {{% column width="30" %}}
@@ -218,10 +200,6 @@ That reader will find this worth their time.
 
 {{% /columns %}}
 
-{{% /band %}}
-
-{{% band %}}
-
 Everything here is something we actually did, questioned, and documented.
 {.center}
 
@@ -233,4 +211,3 @@ The domains are beautifully, chaotically human.
 Welcome. 🥂
 {.center}
 
-{{% /band %}}

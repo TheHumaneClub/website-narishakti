@@ -1,54 +1,35 @@
 ---
-aliases: []
-tags: []
-owner: dharashah410@humane.club
-automatic-linker-exclude: false
-automatic-linker-off: false
-created_by: dharashah410@humane.club
-created_at: 2026-12-09T13:29:50 Asia/Calcutta
-updated_by: dharashah410@humane.club
-updated_at: 2026-12-09T13:32:39 Asia/Calcutta
-title: NariShakti
-date: 2019-01-03T09:38:41+05:30
-lastmod: 2026-11-30T11:51:45+05:30
-slug: narishakti
-url: /
-wp_id: "4883"
-type: pages
-author: dhara-shah
-categories:
-  - uncategorized
-excerpt: Field notes on raising children, running a home, and building a life with rigour, cultural rootedness, and intellectual honesty. Systems thinking and the Indic lens, applied to family life.
-hide_title: "true"
+title: "NariShakti"
+date: "2019-01-03T09:38:41+05:30"
+lastmod: "2026-11-30T11:51:45+05:30"
+slug: "narishakti"
+url: "/"
+wp_id: 4883
+type: "pages"
+author: "dhara-shah"
+categories: ["uncategorized"]
+excerpt: "Field notes on raising children, running a home, and building a life with rigour, cultural rootedness, and intellectual honesty. Systems thinking and the Indic lens, applied to family life."
+hide_title: true
 build:
-  render: never
-  list: never
+  render: "never"
+  list: "never"
 ---
-{{% band %}}
 
-# Life,*by design.*
+# Life,<br>*by design.*
 
 Field notes on raising children, running a home, and building a life with **rigour, cultural rootedness, and intellectual honesty**. Systems thinking and the Indic lens, applied to family life.
 
 {{< button url="/about-us/" text="Read our story →" >}}
 
-{{% /band %}}
-
-{{% band %}}
-
 ---
 
-### Fresh Off The Notebook
+### Fresh OFF THE Notebook {.caps}
 
 {{< postlist layout="list" categories="parenting,health,home-os,pregnancy,wealth" count="4" >}}
 
-{{% /band %}}
-
-{{% band %}}
-
 ---
 
-### Six Areas
+### SIX AREAS {.caps}
 
 {{% columns %}}
 
@@ -114,29 +95,23 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 
 {{% column %}}
 
-### *The Indic tradition is not a category here. It is a* lens that runs through everything.
+### *The Indic tradition is not a category here.*
+
+### *It is a* lens that runs through everything.
 
 {{% /column %}}
 
 {{% /columns %}}
 
-{{% /band %}}
-
-{{% band %}}
-
 ---
 
-### New Here? Start With These
+### NEW HERE? START WITH THESE {.caps}
 
 {{< postlist tags="featured" count="8" >}}
 
-{{% /band %}}
-
-{{% band %}}
-
 ---
 
-### Sabi's Corner 
+### SABI'S CORNER {.caps}
 
 {{% columns %}}
 
@@ -149,7 +124,7 @@ Our older daughter
 
 {{% column width="33.33" %}}
 
-### *Sabi's world, in her own words.*
+### *Sabi's world,*<br>*in her own words.*
 
 {{% /column %}}
 
@@ -205,13 +180,9 @@ Books published
 
 Sabi writes her own blog, runs her own business, and has published her first book. That arc wasn't curated for the internet. It was documented, including the hard parts.
 
-{{% /band %}}
-
-{{% band %}}
-
 ---
 
-### Books We've Written
+### BOOKS WE'VE WRITTEN {.caps}
 
 {{% columns %}}
 
@@ -267,4 +238,3 @@ A Sabarimala Travelogue by an 8-Year-Old Gujarati Girl.
 
 {{< button url="/books" text="Browse all books →" align="center" >}}
 
-{{% /band %}}

@@ -312,10 +312,6 @@ class Document:
             return self.wrap("details", inner(), summary=attrs.get("panelTitle"))
         if name == "columns":
             return self.columns(attrs, nodes, depth)
-        if name == "super-normal/humane-container" and depth == 0:
-            background = attrs.get("background_color", "")
-            if re.fullmatch(r"#[0-9a-fA-F]{6}", background) and background.lower() != "#ffffff":  # a full-width band
-                return self.wrap("band", inner())
         if name in ("heading", "paragraph"):
             return self.styled(attrs, inner(), heading=name == "heading")
         if name == "group" and colour(attrs):
@@ -703,6 +699,9 @@ GONE_IMAGES = {
 def convert_item(site, item, live):
     doc = Document(site, item)
     body = doc.markdown(text(item, "c:encoded"))
+    # Notes written in Obsidian leave [[path|words]] links behind; keep only the words.
+    body = re.sub(r"\[\[([^\]|]*)\|([^\]]*)\]\]", r"\2", body)
+    body = re.sub(r"\[\[([^\]]*)\]\]", r"\1", body)
     for image, words in GONE_IMAGES.items():
         body = re.sub(r"!\[[^\]]*\]\(" + re.escape(image) + r"\)", words, body)
     fm = front_matter(site, item, doc, live)

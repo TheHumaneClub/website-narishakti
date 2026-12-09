@@ -10,8 +10,6 @@ author: "dhara-shah"
 hide_title: true
 ---
 
-{{% band %}}
-
 {{% columns %}}
 
 {{% column width="50" %}}
@@ -35,10 +33,6 @@ By **Dhara Shah**
 {{% /column %}}
 
 {{% /columns %}}
-
-{{% /band %}}
-
-{{% band %}}
 
 ### ABOUT THIS BOOK
 
@@ -68,10 +62,6 @@ No computer science degree required. No expensive equipment. Just a curious chil
 
 ---
 
-{{% /band %}}
-
-{{% band %}}
-
 ### WHAT'S INSIDE
 
 Twelve chapters. One per concept. Each one follows the same structure: the real story of how the concept was introduced, what went wrong, what the design document looked like, how the game was built, and what the whole session was actually building in a nine-year-old.
@@ -80,4 +70,3 @@ Embedded in each chapter: the questions to ask before the session, the screen-fr
 
 {{< listing id="491" title="How Parents Can Teach Computational Thinking to Pre-Teens" >}}
 
-{{% /band %}}

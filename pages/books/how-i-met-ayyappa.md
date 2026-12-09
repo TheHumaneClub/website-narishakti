@@ -10,8 +10,6 @@ author: "sabi-parrikh"
 hide_title: true
 ---
 
-{{% band %}}
-
 {{% columns %}}
 
 {{% column width="50" %}}
@@ -37,10 +35,6 @@ By **Sabi Parikh**, age 8
 {{% /column %}}
 
 {{% /columns %}}
-
-{{% /band %}}
-
-{{% band %}}
 
 ### ABOUT THIS BOOK
 
@@ -68,14 +62,9 @@ From train forts and coconut mishaps to temple rituals, river swims, and midnigh
 
 ---
 
-{{% /band %}}
-
-{{% band %}}
-
 ### WHAT'S INSIDE
 
 Five days. One pilgrimage. Read in sequence: this is a journey, not a collection.
 
 {{< listing id="492" title="How I Met Ayyappa (And Other Adventures)" >}}
 
-{{% /band %}}
