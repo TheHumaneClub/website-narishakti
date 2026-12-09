@@ -38,7 +38,7 @@ COLLECTIONS = {
                    fields=[("Type", "Project_Section"), ("Address", "Address"), ("Summer Timings", "Summer_Timing"),
                            ("Winter Timings", "Winter_Timing"), ("Google Map URL", "Google_Maps_Route")])),
     "reading-list-for-6-to-8-yo": dict(
-        name="Reading list for 6 to 8 yo", data="9_data-27.json", per_page=6,
+        name="Reading list for 6 to 8 yo", data="9_data-27.json", per_page=6, ratio="5 / 3",
         card=dict(image="Book_Cover_URL", title="Name", subtitle="Author", badge="Type", hint="Genre"),
         modal=dict(layout="side", title="Name", image="Book_Cover_URL",
                    fields=[("Genre", "Genre"), ("Type", "Type"), ("Author", "Author"), ("Description", "Description")])),
@@ -107,6 +107,7 @@ def main():
         lines = [f"# Replaces the old \"Ten thousand\" collection (data was a JSON file on the old site).",
                  f"# card: what shows on each card.  modal: what the pop-up lists.",
                  f"name: {q(c['name'])}", f"per_page: {c['per_page']}",
+                 *([f"card_ratio: {q(c['ratio'])}"] if c.get("ratio") else []),
                  f"card: {json.dumps(c['card'])}", "modal:"]
         m = c["modal"]
         for key in ("layout", "title", "badge", "text", "image"):

@@ -4,7 +4,7 @@
 {{- $c := $data.card -}}
 {{- $m := $data.modal -}}
 <div class="coll" data-per="{{ $data.per_page | default 16 }}">
-<div class="coll-grid">
+<div class="coll-grid"{{ with $data.card_ratio }} style="{{ printf "--ratio:%s" . | safeCSS }}"{{ end }}>
 {{- range $data.rows }}{{ $row := . }}{{ $title := index $row $c.title }}
 <a class="coll-card" href="?title={{ $title | urlquery }}" data-title="{{ $title }}">
   <span class="coll-img">{{ with $c.image }}{{ with index $row . }}<img src="{{ . }}" alt="{{ $title }}" loading="lazy">{{ end }}{{ end }}{{ with $c.badge }}{{ with index $row . }}<span class="coll-badge">{{ . }}</span>{{ end }}{{ end }}</span>

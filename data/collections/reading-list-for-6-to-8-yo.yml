@@ -2,6 +2,7 @@
 # card: what shows on each card.  modal: what the pop-up lists.
 name: "Reading list for 6 to 8 yo"
 per_page: 6
+card_ratio: "5 / 3"
 card: {"image": "Book_Cover_URL", "title": "Name", "subtitle": "Author", "badge": "Type", "hint": "Genre"}
 modal:
   layout: "side"

@@ -146,3 +146,4 @@ footer .head{font-weight:700}
 .coll-row b{flex:0 0 28%}
 .coll-row span{min-width:0;word-break:break-word}
 .coll-dialog{max-height:90vh;overflow:auto}
+.coll-grid[style*="--ratio"] .coll-img img{aspect-ratio:var(--ratio);object-fit:cover;object-position:top}
