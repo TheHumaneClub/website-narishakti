@@ -1,9 +1,0 @@
-{{- $style := "" }}
-{{- with .Get "width" }}{{ $style = printf "flex-grow:%s;" . }}{{ end }}
-{{- with .Get "bg" }}{{ $style = printf "%sbackground:%s;" $style . }}{{ end }}
-{{- with .Get "accent" }}{{ $style = printf "%s--accent:%s;" $style . }}{{ end -}}
-<div class="column{{ if or (.Get "bg") (.Get "border") }} boxed{{ end }}{{ if .Get "border" }} bordered{{ end }}{{ if .Get "dark" }} dark{{ end }}{{ if .Get "accent" }} accent{{ end }}{{ if .Get "eyebrow" }} eyebrow{{ end }}{{ with .Get "align" }} {{ . }}{{ end }}{{ with .Get "valign" }} {{ . }}{{ end }}"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>
-
-{{ .Inner }}
-
-</div>

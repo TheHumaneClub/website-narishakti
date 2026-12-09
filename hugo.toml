@@ -3,7 +3,10 @@ locale = "en"
 title = "NariShakti"
 disableKinds = ["taxonomy", "term"]
 enableEmoji = false
+theme = ["hugo-supernormal"]
+themesDir = "themes"
 
+# Hugo does not take markup settings from a theme, so every site repeats these two.
 [markup.goldmark.parser.attribute]
 block = true
 

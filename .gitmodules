@@ -1,0 +1,3 @@
+[submodule "themes/hugo-supernormal"]
+	path = themes/hugo-supernormal
+	url = git@github.com:TheHumaneClub/hugo-supernormal.git

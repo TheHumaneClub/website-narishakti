@@ -1,1 +1,0 @@
-{{- $map := dict }}{{ range partialCached "all.html" . "all" }}{{ $map = merge $map (dict (string .Params.wp_id) .) }}{{ end }}{{ return $map -}}

@@ -1,1 +1,0 @@
-{{ range index .Page.Params.testimonials (int (.Get "index")) }}<blockquote>{{ with .image }}<img class="avatar" src="{{ . }}" alt="" loading="lazy">{{ end }}<p>{{ .quote }}</p><cite>{{ .name }}</cite></blockquote>{{ end }}

@@ -1,1 +1,0 @@
-{{- $all := slice }}{{ range site.RegularPages }}{{ if .Params.wp_id }}{{ $all = $all | append . }}{{ end }}{{ end }}{{ return $all -}}

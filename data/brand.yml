@@ -1,0 +1,11 @@
+# NariShakti's brand. Anything left out falls back to the theme's default (themes/hugo-supernormal/layouts/_partials/brand-defaults.html).
+colors:
+  primary: "#5b197b"
+  primary_dark: "#5b197b"
+  primary_pastel: "#b96eb2"
+  primary_faded: "#f0eef6"
+  secondary: "#ddcaed"
+fonts:
+  heading: "Raleway"
+  body: "Avenir"
+page_width: "940px"
