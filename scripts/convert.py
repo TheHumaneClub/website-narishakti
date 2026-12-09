@@ -456,6 +456,8 @@ class Document:
     def columns(self, attrs, nodes, depth):
         found = [n for n in nodes if not isinstance(n, str) and n[0] == "column"]
         rendered = [self.children(c[2], depth) for c in found]
+        if re.search(r"\bletter\b", attrs.get("className", "")):  # a journal page on yellow paper
+            return self.wrap("letter", "".join(rendered))
         filled = [bool(re.sub(r"<(?!img|iframe|video|hr)[^>]*>|&nbsp;|\s", "", r)) for r in rendered]
         styled = any(colour(c[1]) or "hc-border-primary-main" in c[1].get("className", "") for c in found)
         if sum(filled) < 2 and not styled:  # nothing to put side by side

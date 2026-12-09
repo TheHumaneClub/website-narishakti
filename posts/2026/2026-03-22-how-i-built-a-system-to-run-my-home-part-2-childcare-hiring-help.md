@@ -59,6 +59,8 @@ This is one of the journal entry from that period. Raw. Unedited. I'm sharing it
 
 ---
 
+{{% letter %}}
+
 ## When Even the Help Says No
 
 24th March 2025
@@ -106,6 +108,8 @@ Maybe that's what this is really about, not maids or milestones. The women who c
 Today, I felt invisible. But maybe by writing this down, I make myself seen again.
 
 ![](/media/humane/2024/01/dhara-shah.webp)
+
+{{% /letter %}}
 
 That entry was March 2025. I kept writing entries like this for months. What I didn't know then, what I only saw looking back, was that each failure was teaching me something specific. I just hadn't organised it into anything useful yet.
 
