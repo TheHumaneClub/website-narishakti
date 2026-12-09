@@ -22,12 +22,7 @@ hide_title: "true"
 
 {{% column width="45" eyebrow="true" %}}
 
-About NariShakti
-{.caps}
-
-# Life,by design.
-
----
+# About Us
 
 Hi, I am Dhara Shah. I live in Delhi with my husband Ritvvij and our two daughters, Sabi and Vasuda.
 
@@ -49,25 +44,16 @@ NariShakti is where I document that conviction in its most humane form.
 
 {{% /columns %}}
 
-{{% columns %}}
+---
 
-{{% column width="30" %}}
-
-#### Systems thinking and Indic lens applied to family life {.caps}
-
-{{% /column %}}
-
-{{% column width="70" %}}
+### Systems thinking and Indic lens applied to family life
 
 *NariShakti is a personal field record.*
 
 *A living knowledge base built from one family's attempt to treat the household as a system. Raising children with intention. Running a home without losing the best hours of the day to invisible mental labour. Making financial decisions that hold up a decade later.* *And doing all of it through an Indic lens: not as nostalgia, but as a body of knowledge worth understanding, testing, and passing down intact.*
 
-{{% /column %}}
-
-{{% /columns %}}
-
-## What lives here {.center}
+---
+### What lives here
 
 {{% columns %}}
 
@@ -125,86 +111,25 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 
 {{% /columns %}}
 
+---
+
 {{% columns %}}
 
 {{% column width="50" eyebrow="true" %}}
 
-### Sabi is the living argument for *everything we write about.*
 
----
 
-Our older daughter has her own corner here. She writes her own blog. She runs Snug Monsters, a business selling bookmarks, Tulsi Tea, ISRO rocket models and her self-published books.
-
-That arc wasn't curated for the internet. It was documented, including the hard parts. There were Sundays she didn't want to open the stall and Karate classes she cried through.
-
-{{% /column %}}
-
-{{% column width="45" valign="middle" %}}
-
-{{% columns %}}
-
-{{% column %}}
-
-### *10*
-
-Years old
-
-{{% /column %}}
-
-{{% column %}}
-
-### *1,292*
-
-Pages of Maratha history read in one year
-
-{{% /column %}}
-
-{{% /columns %}}
-
-{{% columns %}}
-
-{{% column %}}
-
-### *5+*
-
-Years running Snug Monsters
-
-{{% /column %}}
-
-{{% column %}}
-
-### *3*
-
-Published book, written herself
-
-{{% /column %}}
-
-{{% /columns %}}
-
-{{% /column %}}
-
-{{% /columns %}}
-
-{{% columns %}}
-
-{{% column width="30" %}}
-
-### Who is it for {.caps}
+### Who is it for
 
 Working professionals who want to bring structure and clarity in their family life. Who want to see how someone else actually thinks, not just what they concluded. Who approach family life the way they'd approach a hard professional problem, with genuine curiosity, a tolerance for being wrong in public, and a bias toward writing things down so they compound over time.
 
 That reader will find this worth their time.
 
 Everything here is something we actually did, questioned, and documented.
-{.center}
 
-### *The discipline is consistent.* {.center}
-
-The domains are beautifully, chaotically human.
-{.center}
+The discipline is consistent. The domains are beautifully, chaotically human.
 
 Welcome. 🥂
-{.center}
 
 
 {{% /column %}}
