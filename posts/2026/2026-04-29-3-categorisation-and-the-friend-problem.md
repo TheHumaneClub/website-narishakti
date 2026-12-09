@@ -26,41 +26,20 @@ Sophie loved the idea, but she thought that she would like to start with somethi
 
 Sophie immediately got to work. She took out a sheet of paper and made her own friend groups. This is what she made:
 
-**Close friends**
-
-**Not close friends**
-
-Midnight the owl
-
-Lily the skunk
-
-Willow the bear
-
-Jumper the rabbit
-
-Pokey
+| **Close friends** | **Not close friends** |
+|-------------------|-----------------------|
+| Midnight the owl  | Lily the skunk        |
+| Willow the bear   | Jumper the rabbit     |
+|                   | Pokey                 |
 
 But then she got stuck. Fern the sloth wasn’t a close friend. Neither was he a non-close friend. Where should he go? Soon, Sophie got an idea. She could make a completely new bucket. She would call that bucket, ‘5-minute Hi and Hello friends’. She also realized that Lily went in the ‘5 mins Hi and Hello friends’ bucket. 
 
 mins Hi and Hello friends’ bucket. 
 
-Close friends
-
-**Not close friends**
-
-**5 mins Hi and Hello friends**
-
-Willow the bear
-
-Jumper the rabbit
-
-Lily the skunk
-
-Midnight the owl
-
-Pokey
-
-Fern the sloth
+| Close friends    | **Not close friends** | **5 mins Hi and Hello friends** |
+|------------------|-----------------------|---------------------------------|
+| Willow the bear  | Jumper the rabbit     | Lily the skunk                  |
+| Midnight the owl | Pokey                 | Fern the sloth                  |
 
 But now she was missing some other friends with whom she would draw, run, play, thumb fight, and play chess. She needed to categorize them too. But there was one more problem: Midnight the owl, who was in the ‘Close friends’ category, was also in the ‘Friends of Activity’ list. 
 
@@ -70,31 +49,11 @@ Then, she got an idea and wrote it down as an answer: What should I name the buc
 
 With this answer, Sophie immediately completed her buckets like she had before:”
 
-**Close friends**
-
-**Not close friends**
-
-**5 mins Hi and Hello friends**
-
-**Friends of Activity**
-
-Midnight 
-
-Jumper
-
-Lily
-
-Luna - drawing
-
-Willow
-
-Pokey
-
-Fern
-
-Midnight - building
-
-Sammy - cycling
+| **Close friends** | **Not close friends** | **5 mins Hi and Hello friends** | **Friends of Activity** |
+|----|----|----|----|
+| Midnight  | Jumper | Lily | Luna - drawing |
+| Willow | Pokey | Fern | Midnight - building |
+|  |  |  | Sammy - cycling |
 
 Sophie thought, “*Hmm... The ‘Not Close Friends’ bucket isn’t really useful. Maybe I should remove it.*" So she removed it. But then she noticed something. Jumper the rabbit had been in that bucket. Now that the bucket was gone, where did he go? 
 
@@ -104,25 +63,11 @@ Sophie chewed her pencil for a moment. Then she wrote at the bottom of her paper
 
 She drew a small box around his name and left it to the side of her system. So here is the updated version:
 
-**Close friends** 
-
-**5 mins Hi and Hello friends**
-
-**Friends of Activity**
-
-Midnight
-
-Lily
-
-Luna - drawing
-
-Willow
-
-Fern
-
-Midnight - building
-
-Sammy - cycling
+| **Close friends**  | **5 mins Hi and Hello friends** | **Friends of Activity** |
+|--------------------|---------------------------------|-------------------------|
+| Midnight           | Lily                            | Luna - drawing          |
+| Willow             | Fern                            | Midnight - building     |
+|                    |                                 | Sammy - cycling         |
 
 Sophie thought to herself, "*Sorting Midnight was slightly hard. I didn’t expect her to be in two places! I made these buckets so I know what to expect from each friend, not to rank them.*" 
 

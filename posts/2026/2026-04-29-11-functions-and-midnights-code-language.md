@@ -24,41 +24,10 @@ They got to work. Yoj  whispered, “*Opposite Ray*, *Sunday*!" Midnight immedi
 
 They started to talk about what they should do in the playdate. Midnight decided to say, "Let’s keep it on Sunday." This is how she reversed it:
 
-**Steps**
-
-**Word 1**
-
-**Word 2**
-
-**Word 3**
-
-**Word 4**
-
-**Word 5**
-
-Step 1
-
-s’tel
-
-peek
-
-ti
-
-no
-
-yadnus
-
-Step 2
-
-yadnus
-
-no
-
-ti
-
-peek
-
-s’tel
+| **Steps** | **Word 1** | **Word 2** | **Word 3** | **Word 4** | **Word 5** |
+|-----------|------------|------------|------------|------------|------------|
+| Step 1    | s’tel      | peek       | ti         | no         | yadnus     |
+| Step 2    | yadnus     | no         | ti         | peek       | s’tel      |
 
 She then said, "*Opposite Ray*, *Joy*. Yadnus no ti peek s’tel.” Yoj thought, "This code is a little complicated. It is easier to just write letters in order to communicate. But I guess I’ll get used to it."
 

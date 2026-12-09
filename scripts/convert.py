@@ -502,9 +502,12 @@ class Document:
             return self.line(re.sub(r"\n\s*\n", "\n", cleaned)) + tail
         simple = table[0]
         if "<thead" not in simple:  # Markdown tables need a header row
+            simple = re.sub(r"<tbody[^>]*>", "", simple)
+            simple = simple.replace("</tbody>", "")
             simple = re.sub(r"<tr\b[^>]*>(.*?)</tr>",
-                            lambda m: "<thead><tr>" + m[1].replace("<td", "<th").replace("</td>", "</th>") + "</tr></thead>",
+                            lambda m: "<thead><tr>" + m[1].replace("<td", "<th").replace("</td>", "</th>") + "</tr></thead><tbody>",
                             simple, count=1, flags=re.S)
+            simple = simple.replace("</table>", "</tbody></table>")
         return re.sub(r"<colgroup>.*?</colgroup>", "", simple, flags=re.S) + tail
 
     def figures(self, body):

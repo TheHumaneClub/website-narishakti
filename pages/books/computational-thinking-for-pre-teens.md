@@ -59,21 +59,11 @@ Each of the eleven stories maps a specific concept: sequencing, debugging, abstr
 
 {{% column width="50" %}}
 
-**YEAR WHEN WRITTEN**
-
-2026
-
-**FORMAT**
-
-Short Stories
-
-**FOR AGES**
-
-8-12 years
-
-**COMPANION**
-
-[**Parent's Guide**](/books/how-parents-can-teach-computational-thinking-to-pre-teens/ "Parent's Guide")
+| **YEAR WHEN WRITTEN** | 2026 |
+|----|----|
+| **FORMAT** | Short Stories |
+| **FOR AGES** | 8-12 years |
+| **COMPANION** | [**Parent's Guide**](/books/how-parents-can-teach-computational-thinking-to-pre-teens/ "Parent's Guide") |
 
 {{% /column %}}
 

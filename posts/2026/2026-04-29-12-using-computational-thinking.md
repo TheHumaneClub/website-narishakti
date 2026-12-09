@@ -38,25 +38,12 @@ How to NOT Get Tired at School
 
 Decompose what "tired" actually means. Usually, it is one of these four "bugs." Once you debug the cause, the solution is obvious:
 
-**Problem**
-
-**Solution**
-
-Hot
-
-Take a fan to school
-
-Thirsty
-
-Take extra water
-
-Zapped Out {Not Zappy}
-
-Conserve energy, drink water in between
-
-Bored
-
-Take a book OR draw
+| **Problem**            | **Solution**                            |
+|------------------------|-----------------------------------------|
+| Hot                    | Take a fan to school                    |
+| Thirsty                | Take extra water                        |
+| Zapped Out {Not Zappy} | Conserve energy, drink water in between |
+| Bored                  | Take a book OR draw                     |
 
 How to Be More Mindful
 

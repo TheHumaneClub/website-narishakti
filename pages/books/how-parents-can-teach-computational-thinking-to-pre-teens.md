@@ -56,21 +56,11 @@ No computer science degree required. No expensive equipment. Just a curious chil
 
 {{% column width="50" %}}
 
-**YEAR WHEN WRITTEN**
-
-2026
-
-**FORMAT**
-
-Memoir and guide
-
-**FOR AGES**
-
-8-12 years
-
-**COMPANION**
-
-[**Children's Story Book**](/books/computational-thinking-for-pre-teens/ "Children's Story Book ")
+| **YEAR WHEN WRITTEN** | 2026 |
+|----|----|
+| **FORMAT** | Memoir and guide |
+| **FOR AGES** | 8-12 years |
+| **COMPANION** | [**Children's Story Book**](/books/computational-thinking-for-pre-teens/ "Children's Story Book ") |
 
 {{% /column %}}
 

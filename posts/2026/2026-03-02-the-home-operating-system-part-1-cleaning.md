@@ -71,41 +71,13 @@ Most household task lists are room-based. The problem is that tasks in the same 
 
 So everything got sorted into five levels:
 
-**Level**
-
-**Frequency**
-
-**What it covers**
-
-**Daily**
-
-Every day
-
-The essentials: sofa, floors, kitchen, washrooms, plants, entrance, garbage
-
-**Weekly**
-
-Mon - Fri
-
-One deep-clean focus area per day, spread across the week
-
-**Weekend**
-
-Sat & Sun
-
-Outdoors eg: terrace, staircase, railings, common areas
-
-**Bi-Weekly**
-
-1st & 15th
-
-Easy to forget, hard to ignore eg: fans, switches, RO cabinet etc.
-
-**Monthly+**
-
-Monthly / Quarterly
-
-The big resets eg: fridge interior, store room, shoe rack, wardrobe organization
+| **Level** | **Frequency** | **What it covers** |
+|----|----|----|
+| **Daily** | Every day | The essentials: sofa, floors, kitchen, washrooms, plants, entrance, garbage |
+| **Weekly** | Mon - Fri | One deep-clean focus area per day, spread across the week |
+| **Weekend** | Sat & Sun | Outdoors eg: terrace, staircase, railings, common areas |
+| **Bi-Weekly** | 1st & 15th | Easy to forget, hard to ignore eg: fans, switches, RO cabinet etc. |
+| **Monthly+** | Monthly / Quarterly | The big resets eg: fridge interior, store room, shoe rack, wardrobe organization |
 
 Most household chaos lives in the weekly level and above. Everyone knows the daily stuff that needs to be done. But when did someone last clean the window tracks? Or wash the detergent tray in the washing machine? Without a rotation, those tasks drift until they're suddenly a problem and by then they feel like a crisis because they've been invisible for so long.
 

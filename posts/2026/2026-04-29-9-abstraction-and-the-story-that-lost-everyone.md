@@ -32,25 +32,13 @@ Jumper said sulkily, "No". "Then why all the fuss?" his mom said. "Think logical
 
 Jumper took a pen and paper. He made two buckets and sorted the events into them:
 
-**Things to Ignore**
-
-**Things to Include**
-
-A pigeon flew by the class
-
-He got selected in basketball
-
-His friend talked about South Indian food in general.
-
-His teacher gave him her phone number.
-
-They had music class
-
-How practice went
-
-Who else was there 
-
-Where was the tournament
+| **Things to Ignore** | **Things to Include** |
+|----|----|
+| A pigeon flew by the class | He got selected in basketball |
+| His friend talked about South Indian food in general. | His teacher gave him her phone number. |
+| They had music class | How practice went |
+|  | Who else was there  |
+|  | Where was the tournament |
 
 But Jumper got confused with just one thing: "His friend had talked about the basketball tournament. Jumper wasn’t sure whether to talk about it or not". But then, Jumper thought, "*Maybe I should talk about it. It was interesting*".
 

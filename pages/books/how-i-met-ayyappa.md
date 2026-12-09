@@ -56,21 +56,11 @@ From train forts and coconut mishaps to temple rituals, river swims, and midnigh
 
 {{% column width="50" %}}
 
-**YEAR WHEN WRITTEN**
-
-2025
-
-**FORMAT**
-
-Travelogue
-
-**FOR AGES**
-
-5-12 years
-
-**AVAILABLE ON**
-
-Amazon India
+| **YEAR WHEN WRITTEN** | 2025         |
+|-----------------------|--------------|
+| **FORMAT**            | Travelogue   |
+| **FOR AGES**          | 5-12 years   |
+| **AVAILABLE ON**      | Amazon India |
 
 {{% /column %}}
 
