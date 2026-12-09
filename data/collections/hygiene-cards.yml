@@ -1,11 +1,17 @@
-# Replaces the "Ten thousand" collection 10 (data was a JSON file on the old site).
-# card: what shows on each card; modal: what the pop-up lists.
-name: Hygiene Cards
+# Replaces the old "Ten thousand" collection 10 (data was a JSON file on the old site).
+# card: what shows on each card.  modal: what the pop-up lists.
+name: "Hygiene Cards"
 per_page: 16
 credit: "Visualized by The Humane Club"
-card: {image: Image, title: Title, subtitle: Category, badge: Format}
-modal: [Category, Scenarios, Format]
-labels: {Scenarios: Scenario}
+card: {"image": "Image", "title": "Title", "subtitle": "Category", "badge": "Format"}
+modal:
+  layout: "side"
+  title: "Title"
+  image: "Image"
+  fields:
+    - {label: "Category", field: "Category"}
+    - {label: "Scenario", field: "Scenarios"}
+    - {label: "Format", field: "Format"}
 rows:
   - Title: "Hands away from eyes"
     Category: "Safety"

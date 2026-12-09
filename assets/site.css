@@ -135,3 +135,14 @@ footer .head{font-weight:700}
 .coll-modal img{flex:1;min-width:0;max-width:100%;height:auto}
 .coll-close{position:absolute;top:14px;right:18px;border:0;background:none;font-size:32px;line-height:1;cursor:pointer}
 @media(max-width:600px){.coll-modal{flex-direction:column;gap:16px}.coll-modal dl{flex:none}}
+.coll-img{min-height:0;background:#ece3f1}
+.coll-img:empty{display:none}
+.coll-info small.hint{margin-top:-6px}
+.coll-pill{display:inline-block;background:#5b197b;color:#f0eef6;border-radius:16px;font-size:.8em;padding:2px 12px;margin-bottom:10px}
+.coll-modal:not(.side){display:block}
+.coll-modal:not(.side) img{display:block;width:100%;height:auto;margin:16px 0}
+.coll-modal h3{margin:20px 0 8px;font-size:1.1em}
+.coll-row{display:flex;gap:20px;margin-bottom:8px}
+.coll-row b{flex:0 0 28%}
+.coll-row span{min-width:0;word-break:break-word}
+.coll-dialog{max-height:90vh;overflow:auto}

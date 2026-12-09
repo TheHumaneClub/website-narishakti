@@ -1,18 +1,30 @@
+{{- /* A gallery of cards with a pop-up, built from data/collections/<name>.yml (see scripts/galleries.py). */ -}}
 {{- $data := index hugo.Data.collections (urlize (.Get "name")) -}}
 {{- if $data -}}
 {{- $c := $data.card -}}
+{{- $m := $data.modal -}}
 <div class="coll" data-per="{{ $data.per_page | default 16 }}">
 <div class="coll-grid">
-{{- range $data.rows }}{{ $row := . }}
-<a class="coll-card" href="?title={{ index . $c.title | urlquery }}" data-title="{{ index . $c.title }}">
-  <span class="coll-img"><img src="{{ index . $c.image }}" alt="{{ index . $c.title }}" loading="lazy">{{ with index . $c.badge }}<span class="coll-badge">{{ . }}</span>{{ end }}</span>
-  <span class="coll-info"><strong>{{ index . $c.title }}</strong><small>{{ index . $c.subtitle }}</small></span>
+{{- range $data.rows }}{{ $row := . }}{{ $title := index $row $c.title }}
+<a class="coll-card" href="?title={{ $title | urlquery }}" data-title="{{ $title }}">
+  <span class="coll-img">{{ with $c.image }}{{ with index $row . }}<img src="{{ . }}" alt="{{ $title }}" loading="lazy">{{ end }}{{ end }}{{ with $c.badge }}{{ with index $row . }}<span class="coll-badge">{{ . }}</span>{{ end }}{{ end }}</span>
+  <span class="coll-info"><strong>{{ $title }}</strong>{{ with $c.subtitle }}{{ with index $row . }}<small>{{ . }}</small>{{ end }}{{ end }}{{ with $c.hint }}{{ with index $row . }}<small class="hint">{{ . }}</small>{{ end }}{{ end }}</span>
   <template>
-    <h2>{{ index . $c.title }}</h2>
-    <div class="coll-modal">
-      <dl>{{ range $data.modal }}<dt>{{ index $data.labels . | default . }}</dt><dd>{{ index $row . }}</dd>{{ end }}</dl>
-      <img src="{{ index . $c.image }}" alt="{{ index . $c.title }}">
+    <h2>{{ $title }}</h2>
+    {{- $image := "" }}{{ with $m.image }}{{ $image = index $row . }}{{ end }}
+    {{- if eq $m.layout "side" }}
+    <div class="coll-modal side">
+      <dl>{{ range $m.fields }}{{ $f := . }}{{ with index $row $f.field }}<dt>{{ $f.label }}</dt><dd>{{ . }}</dd>{{ end }}{{ end }}</dl>
+      {{ with $image }}<img src="{{ . }}" alt="{{ $title }}">{{ end }}
     </div>
+    {{- else }}
+    <div class="coll-modal">
+      {{ with $m.badge }}{{ with index $row . }}<span class="coll-pill">{{ . }}</span>{{ end }}{{ end }}
+      {{ with $m.text }}{{ with index $row . }}<p>{{ . }}</p>{{ end }}{{ end }}
+      {{ with $image }}<img src="{{ . }}" alt="{{ $title }}">{{ end }}
+      {{ range $m.fields }}{{ if .heading }}<h3>{{ .heading }}</h3>{{ else }}{{ $v := index $row .field }}{{ if $v }}<div class="coll-row"><b>{{ .label }}</b><span>{{ if hasPrefix $v "http" }}<a href="{{ $v }}" rel="noopener">{{ $v }}</a>{{ else }}{{ $v }}{{ end }}</span></div>{{ end }}{{ end }}{{ end }}
+    </div>
+    {{- end }}
   </template>
 </a>
 {{- end }}
