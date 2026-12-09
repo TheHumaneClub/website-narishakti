@@ -1,1 +1,25 @@
-<p class="todo">Not yet migrated: the "{{ .Get "name" }}" collection.</p>
+{{- $data := index hugo.Data.collections (urlize (.Get "name")) -}}
+{{- if $data -}}
+{{- $c := $data.card -}}
+<div class="coll" data-per="{{ $data.per_page | default 16 }}">
+<div class="coll-grid">
+{{- range $data.rows }}{{ $row := . }}
+<a class="coll-card" href="?title={{ index . $c.title | urlquery }}" data-title="{{ index . $c.title }}">
+  <span class="coll-img"><img src="{{ index . $c.image }}" alt="{{ index . $c.title }}" loading="lazy">{{ with index . $c.badge }}<span class="coll-badge">{{ . }}</span>{{ end }}</span>
+  <span class="coll-info"><strong>{{ index . $c.title }}</strong><small>{{ index . $c.subtitle }}</small></span>
+  <template>
+    <h2>{{ index . $c.title }}</h2>
+    <div class="coll-modal">
+      <dl>{{ range $data.modal }}<dt>{{ index $data.labels . | default . }}</dt><dd>{{ index $row . }}</dd>{{ end }}</dl>
+      <img src="{{ index . $c.image }}" alt="{{ index . $c.title }}">
+    </div>
+  </template>
+</a>
+{{- end }}
+</div>
+<nav class="coll-pages" hidden></nav>
+{{ with $data.credit }}<p class="coll-credit">{{ . }}</p>{{ end }}
+<dialog class="coll-dialog"><button type="button" class="coll-close" aria-label="Close">×</button><div></div></dialog>
+</div>
+<script src="{{ (resources.Get "coll.js" | minify).RelPermalink }}" defer></script>
+{{- else }}<p class="todo">Not yet migrated: the "{{ .Get "name" }}" collection.</p>{{ end -}}

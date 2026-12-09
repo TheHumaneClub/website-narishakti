@@ -1,0 +1,134 @@
+# Replaces the "Ten thousand" collection 10 (data was a JSON file on the old site).
+# card: what shows on each card; modal: what the pop-up lists.
+name: Hygiene Cards
+per_page: 16
+credit: "Visualized by The Humane Club"
+card: {image: Image, title: Title, subtitle: Category, badge: Format}
+modal: [Category, Scenarios, Format]
+labels: {Scenarios: Scenario}
+rows:
+  - Title: "Hands away from eyes"
+    Category: "Safety"
+    Format: "Do nots"
+    Scenarios: "How to stay safe"
+    Image: /media/2020/09/2-hygiene-cards.webp
+  - Title: "Hands away from mouth"
+    Category: "Safety"
+    Format: "Do nots"
+    Scenarios: "How to stay safe"
+    Image: /media/2020/09/3-hygiene-cards.webp
+  - Title: "Avoid picking your nose"
+    Category: "Safety"
+    Format: "Do nots"
+    Scenarios: "How to stay safe"
+    Image: /media/2020/09/4-hygiene-cards.webp
+  - Title: "Licking fingers is dangerous"
+    Category: "Safety"
+    Format: "Do nots"
+    Scenarios: "How to stay safe"
+    Image: /media/2020/09/5-hygiene-cards.webp
+  - Title: "Licking is very unsafe"
+    Category: "Safety"
+    Format: "Do nots"
+    Scenarios: "How to stay safe"
+    Image: /media/2020/09/6-hygiene-cards.webp
+  - Title: "Wash hands regularly"
+    Category: "Wash Hands"
+    Format: "Dos"
+    Scenarios: "How to wash hands"
+    Image: /media/2020/09/7-hygiene-cards.webp
+  - Title: "Wash hands while you sing A to Z"
+    Category: "Wash Hands"
+    Format: "Dos"
+    Scenarios: "How to wash hands"
+    Image: /media/2020/09/8-hygiene-cards.webp
+  - Title: "Use sanitizer when outdoors"
+    Category: "Wash Hands"
+    Format: "Dos"
+    Scenarios: "How to wash hands"
+    Image: /media/2020/09/9-hygiene-cards.webp
+  - Title: "Hand shakes can transfer the virus"
+    Category: "Greet"
+    Format: "Do nots"
+    Scenarios: "How to greet"
+    Image: /media/2020/09/10-hygiene-cards.webp
+  - Title: "Namaste, it's the safest way"
+    Category: "Greet"
+    Format: "Dos"
+    Scenarios: "How to greet"
+    Image: /media/2020/09/11-hygiene-cards.webp
+  - Title: "Hugging isn't good for now"
+    Category: "With Friends"
+    Format: "Do nots"
+    Scenarios: "How to be with friends"
+    Image: /media/2020/09/12-hygiene-cards.webp
+  - Title: "Touching their face isn't safe"
+    Category: "With Friends"
+    Format: "Do nots"
+    Scenarios: "How to be with friends"
+    Image: /media/2020/09/13-hygiene-cards.webp
+  - Title: "Poking their nose isn't allowed"
+    Category: "With Friends"
+    Format: "Do nots"
+    Scenarios: "How to be with friends"
+    Image: /media/2020/09/14-hygiene-cards.webp
+  - Title: "Tell them no pulling cheeks"
+    Category: "With Adults"
+    Format: "Do nots"
+    Scenarios: "How to be with adults"
+    Image: /media/2020/09/15-hygiene-cards.webp
+  - Title: "Tell them no hugging"
+    Category: "With Adults"
+    Format: "Do nots"
+    Scenarios: "How to be with adults"
+    Image: /media/2020/09/16-hygiene-cards.webp
+  - Title: "Sneeze and cough in the open is very unsafe"
+    Category: "Sneeze and Cough"
+    Format: "Do nots"
+    Scenarios: "How to sneeze and cough"
+    Image: /media/2020/09/17-hygiene-cards.webp
+  - Title: "Sneeze and cough into a tissue and throw it"
+    Category: "Sneeze and Cough"
+    Format: "Dos"
+    Scenarios: "How to sneeze and cough"
+    Image: /media/2020/09/18-hygiene-cards.webp
+  - Title: "Sneeze and cough into your elbow"
+    Category: "Sneeze and Cough"
+    Format: "Dos"
+    Scenarios: "How to sneeze and cough"
+    Image: /media/2020/09/19-hygiene-cards.webp
+  - Title: "Stay away from sneezes"
+    Category: "Sneeze and Cough"
+    Format: "Dos"
+    Scenarios: "How to sneeze and cough"
+    Image: /media/2020/09/20-hygiene-cards.webp
+  - Title: "Masks are important for saving us"
+    Category: "Masks"
+    Format: "Dos"
+    Scenarios: "How to handle masks"
+    Image: /media/2020/09/21-hygiene-cards.webp
+  - Title: "Masks shouldn't be touched"
+    Category: "Masks"
+    Format: "Do nots"
+    Scenarios: "How to handle masks"
+    Image: /media/2020/09/22-hygiene-cards.webp
+  - Title: "Masks wont help if they're lose"
+    Category: "Masks"
+    Format: "Do nots"
+    Scenarios: "How to handle masks"
+    Image: /media/2020/09/23-hygiene-cards.webp
+  - Title: "Masks can be put securely by an adult"
+    Category: "Masks"
+    Format: "Dos"
+    Scenarios: "How to handle masks"
+    Image: /media/2020/09/24-hygiene-cards.webp
+  - Title: "Fruits and vegetables keep you strong"
+    Category: "Immunity"
+    Format: "Dos"
+    Scenarios: "How to build immunity"
+    Image: /media/2020/09/25-hygiene-cards.webp
+  - Title: "Cold food can make us unwell"
+    Category: "Immunity"
+    Format: "Do nots"
+    Scenarios: "How to build immunity"
+    Image: /media/2020/09/26-hygiene-cards.webp
