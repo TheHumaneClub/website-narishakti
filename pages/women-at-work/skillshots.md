@@ -61,7 +61,7 @@ A monthly interactive sessions with exceptional women leaders from diverse field
 
 The past speakers have been from the civil society, entrepreneurship ecosystem and private sector, thus engaging directly with a focused group of 40 women professionals in each of the sessions.
 
-<mark style="color:#767676">This series was led by Dhara Shah. Supported by Anomitra, Deepshikha, Niharika, Prabhu, Rabani and Vaibhav (sorted alphabetically).</mark>
+This series was led by Dhara Shah. Supported by Anomitra, Deepshikha, Niharika, Prabhu, Rabani and Vaibhav (sorted alphabetically).
 
 ---
 

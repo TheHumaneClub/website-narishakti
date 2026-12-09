@@ -59,7 +59,7 @@ Jaya Nagar is the founder of Tradition, Heritage, Ecology (T.H.E.), a Delhi-bas
 
 {{% /column %}}
 
-{{% column width="35" bg="#f6f6f6" %}}
+{{% column width="35" %}}
 
 ### Details
 

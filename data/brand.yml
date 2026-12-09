@@ -1,8 +1,4 @@
-# NariShakti's brand colours, the only thing a brand changes. Anything left out falls back to the theme's default.
+# NariShakti's brand colour. It is used only for links and buttons; everything else is black on white.
 colors:
   primary: "#5b197b"
-  primary_dark: "#5b197b"
-  primary_pastel: "#b96eb2"
-  primary_faded: "#f0eef6"
-  secondary: "#ddcaed"
 logo: "/media/2021/06/ns-r.webp"

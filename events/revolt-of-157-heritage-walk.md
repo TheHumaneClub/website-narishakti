@@ -63,7 +63,7 @@ A translator and presenter by profession, she started her organisation to take h
 
 {{% /column %}}
 
-{{% column width="35" bg="#f6f6f6" %}}
+{{% column width="35" %}}
 
 ### Details
 

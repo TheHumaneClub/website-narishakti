@@ -131,7 +131,7 @@ Her commit message captures what changed: *"I have changed the questions to scie
 
 ![](/media/2026/04/PredictionRacers1-ezgif.com-video-to-gif-converter.webp)
 
-{{< button url="https://prediction-racers.vercel.app/" text="Play Game 👾" bg="#f6bb42" color="#121212" align="center" >}}
+{{< button url="https://prediction-racers.vercel.app/" text="Play Game 👾" align="center" >}}
 
 ## What this is actually building
 

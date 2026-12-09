@@ -134,7 +134,7 @@ She wasn't describing a concept. She was describing something she'd lived and bu
 
 ![](/media/2026/04/IgnoreandInclude-ezgif.com-video-to-gif-converter.webp)
 
-{{< button url="https://ignore-and-include.vercel.app/" text="Play Game 👾" bg="#f6bb42" color="#121212" align="center" >}}
+{{< button url="https://ignore-and-include.vercel.app/" text="Play Game 👾" align="center" >}}
 
 ## What this is actually building
 

@@ -128,7 +128,7 @@ No significant bugs. No tears. No twelve-prompt debugging sessions. A session th
 
 ![](/media/2026/04/TheSecretSpy-ezgif.com-video-to-gif-converter.webp)
 
-{{< button url="https://name-the-game-three.vercel.app/" text="Play Game 👾" bg="#f6bb42" color="#121212" align="center" >}}
+{{< button url="https://name-the-game-three.vercel.app/" text="Play Game 👾" align="center" >}}
 
 ## What this is actually building
 

@@ -10,13 +10,13 @@ author: "dhara-shah"
 hide_title: true
 ---
 
-{{% band bg="#5b197b" dark="true" %}}
+{{% band %}}
 
 {{% columns %}}
 
 {{% column width="50" %}}
 
-# <mark style="color:#ffffff">A Parent's Guide: Computational Thinking for </mark>*<mark style="color:#b96eb2">Pre-Teens</mark>*
+# A Parent's Guide: Computational Thinking for *Pre-Teens*
 
 *The companion to Sabi’s book. Part Memoir, Part Guide: The Real Story of 12 days Building AI-Powered Games, with Hands-On STEM Projects, Coding Concepts, and Activities for Children aged 8–12.*
 
@@ -24,7 +24,7 @@ hide_title: true
 
 By **Dhara Shah**
 
-{{< button url="#explore-toc" text="Explore the Book ↓" bg="#e8b84b" color="#121212" >}}
+{{< button url="#explore-toc" text="Explore the Book ↓" >}}
 
 {{% /column %}}
 
@@ -38,9 +38,9 @@ By **Dhara Shah**
 
 {{% /band %}}
 
-{{% band bg="#fdfaff" %}}
+{{% band %}}
 
-### ABOUT THIS BOOK {.t-main}
+### ABOUT THIS BOOK
 
 {{% columns %}}
 
@@ -70,9 +70,9 @@ No computer science degree required. No expensive equipment. Just a curious chil
 
 {{% /band %}}
 
-{{% band bg="#fdfaff" %}}
+{{% band %}}
 
-### WHAT'S INSIDE {.t-main}
+### WHAT'S INSIDE
 
 Twelve chapters. One per concept. Each one follows the same structure: the real story of how the concept was introduced, what went wrong, what the design document looked like, how the game was built, and what the whole session was actually building in a nine-year-old.
 

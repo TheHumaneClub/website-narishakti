@@ -1,23 +1,32 @@
 ---
-title: "NariShakti"
-date: "2019-01-03T09:38:41+05:30"
-lastmod: "2026-11-30T11:51:45+05:30"
-slug: "narishakti"
-url: "/"
-wp_id: 4883
-type: "pages"
-author: "dhara-shah"
-categories: ["uncategorized"]
-excerpt: "Field notes on raising children, running a home, and building a life with rigour, cultural rootedness, and intellectual honesty. Systems thinking and the Indic lens, applied to family life."
-hide_title: true
+aliases: []
+tags: []
+owner: dharashah410@humane.club
+automatic-linker-exclude: false
+automatic-linker-off: false
+created_by: dharashah410@humane.club
+created_at: 2026-12-09T13:29:50 Asia/Calcutta
+updated_by: dharashah410@humane.club
+updated_at: 2026-12-09T13:32:39 Asia/Calcutta
+title: NariShakti
+date: 2019-01-03T09:38:41+05:30
+lastmod: 2026-11-30T11:51:45+05:30
+slug: narishakti
+url: /
+wp_id: "4883"
+type: pages
+author: dhara-shah
+categories:
+  - uncategorized
+excerpt: Field notes on raising children, running a home, and building a life with rigour, cultural rootedness, and intellectual honesty. Systems thinking and the Indic lens, applied to family life.
+hide_title: "true"
 build:
-  render: "never"
-  list: "never"
+  render: never
+  list: never
 ---
+{{% band %}}
 
-{{% band bg="#fdfaff" %}}
-
-# Life,<br>*<mark style="color:#b96eb2">by design.</mark>*
+# Life,*by design.*
 
 Field notes on raising children, running a home, and building a life with **rigour, cultural rootedness, and intellectual honesty**. Systems thinking and the Indic lens, applied to family life.
 
@@ -25,25 +34,25 @@ Field notes on raising children, running a home, and building a life with **rig
 
 {{% /band %}}
 
-{{% band bg="#fdfaff" %}}
+{{% band %}}
 
 ---
 
-### Fresh OFF THE Notebook {.t-main .caps}
+### Fresh Off The Notebook
 
 {{< postlist layout="list" categories="parenting,health,home-os,pregnancy,wealth" count="4" >}}
 
 {{% /band %}}
 
-{{% band bg="#fdfaff" %}}
+{{% band %}}
 
 ---
 
-### SIX AREAS {.t-main .caps}
+### Six Areas
 
 {{% columns %}}
 
-{{% column bg="#ffffff" border="true" %}}
+{{% column border="true" %}}
 
 #### 👫 Parenting
 
@@ -51,7 +60,7 @@ Documented responses to real challenges we faced while raising our children. Sta
 
 {{% /column %}}
 
-{{% column bg="#ffffff" border="true" %}}
+{{% column border="true" %}}
 
 #### 🍜 Health
 
@@ -63,7 +72,7 @@ How our family eats, moves, and recovers. For children and adults equally.
 
 {{% columns %}}
 
-{{% column bg="#ffffff" border="true" %}}
+{{% column border="true" %}}
 
 #### 🏠 Home OS
 
@@ -71,7 +80,7 @@ The operational infrastructure of family life. If it lives only in your head, it
 
 {{% /column %}}
 
-{{% column bg="#ffffff" border="true" %}}
+{{% column border="true" %}}
 
 #### 💰 Wealth
 
@@ -83,7 +92,7 @@ The financial architecture of a family and long-horizon decisions for people who
 
 {{% columns %}}
 
-{{% column bg="#ffffff" border="true" %}}
+{{% column border="true" %}}
 
 #### 👩🏻‍💻 Work
 
@@ -91,7 +100,7 @@ Building Humane Club alongside raising two daughters. The specific texture of fo
 
 {{% /column %}}
 
-{{% column bg="#ffffff" border="true" %}}
+{{% column border="true" %}}
 
 #### 🤰🏻Pregnancy
 
@@ -103,11 +112,9 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 
 {{% columns %}}
 
-{{% column bg="#121212" dark="true" %}}
+{{% column %}}
 
-### *The Indic tradition is not a category here.*
-
-### *It is a* <mark style="color:#e8b84b">lens that runs through everything</mark>.
+### *The Indic tradition is not a category here. It is a* lens that runs through everything.
 
 {{% /column %}}
 
@@ -115,25 +122,25 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 
 {{% /band %}}
 
-{{% band bg="#fdfaff" %}}
+{{% band %}}
 
 ---
 
-### NEW HERE? START WITH THESE {.t-main .caps}
+### New Here? Start With These
 
 {{< postlist tags="featured" count="8" >}}
 
 {{% /band %}}
 
-{{% band bg="#fdfaff" %}}
+{{% band %}}
 
 ---
 
-### SABI'S CORNER {.t-main .caps}
+### Sabi's Corner 
 
 {{% columns %}}
 
-{{% column bg="#5b197b" dark="true" eyebrow="true" %}}
+{{% column eyebrow="true" %}}
 
 Our older daughter
 {.caps}
@@ -142,13 +149,13 @@ Our older daughter
 
 {{% column width="33.33" %}}
 
-### *Sabi's world,*<br>*in her own words.*
+### *Sabi's world, in her own words.*
 
 {{% /column %}}
 
 {{% column width="66.66" %}}
 
-{{< button url="/sabi" text="Visit Sabi's Blog →" bg="#e8b84b" color="#121212" align="right" >}}
+{{< button url="/sabi" text="Visit Sabi's Blog →" align="right" >}}
 
 {{% /column %}}
 
@@ -158,33 +165,33 @@ Our older daughter
 
 {{% columns %}}
 
-{{% column accent="#e8b84b" %}}
+{{% column %}}
 
-### *10* {.t-gold}
+### *10*
 
 Years old
 
 {{% /column %}}
 
-{{% column accent="#e8b84b" %}}
+{{% column %}}
 
-### *1,292* {.t-gold}
+### *1,292*
 
 Pages of Maratha history read in one year
 
 {{% /column %}}
 
-{{% column accent="#e8b84b" %}}
+{{% column %}}
 
-### *5+* {.t-gold}
+### *5+*
 
 Years running Snug Monsters
 
 {{% /column %}}
 
-{{% column accent="#e8b84b" %}}
+{{% column %}}
 
-### *3* {.t-gold}
+### *3*
 
 Books published
 
@@ -200,11 +207,11 @@ Sabi writes her own blog, runs her own business, and has published her first boo
 
 {{% /band %}}
 
-{{% band bg="#fdfaff" %}}
+{{% band %}}
 
 ---
 
-### BOOKS WE'VE WRITTEN {.t-main .caps}
+### Books We've Written
 
 {{% columns %}}
 
@@ -221,7 +228,6 @@ Sabi writes her own blog, runs her own business, and has published her first boo
 *Sabi Parikh*
 
 Read more →
-{.t-main}
 
 {{% /column %}}
 
@@ -238,7 +244,6 @@ Read more →
 *Sabi Parikh*
 
 Read more →
-{.t-main}
 
 {{% /column %}}
 
@@ -255,7 +260,6 @@ A Sabarimala Travelogue by an 8-Year-Old Gujarati Girl.
 *Sabi Parikh*
 
 [Read more →](/books/how-i-met-ayyappa/)
-{.t-main}
 
 {{% /column %}}
 

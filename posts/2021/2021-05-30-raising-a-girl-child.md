@@ -55,7 +55,7 @@ Inrestingly, the world starts inviting the idea of gender roles very early on. T
 
 {{% columns %}}
 
-{{% column bg="#fafee7" %}}
+{{% column %}}
 
 ![](/media/2021/01/Screen-Shot-2021-01-05-at-15.34.32.webp)
 

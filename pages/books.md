@@ -11,11 +11,11 @@ excerpt: "On top of documenting family life on NariShakti, we write books about 
 hide_title: true
 ---
 
-{{% band bg="#fdfaff" %}}
+{{% band %}}
 
 # Books
 
-# *written from experience* {.t-pastel}
+# *written from experience*
 
 ---
 
@@ -29,9 +29,9 @@ hide_title: true
 
 {{% column width="66.66" %}}
 
-{{< button text="Sabi Parikh" bg="#fef7e6" color="#8b6a00" >}}
+{{< button text="Sabi Parikh" >}}
 
-{{< button text="2026" bg="#fef7e6" color="#8b6a00" >}}
+{{< button text="2026" >}}
 
 ### Scientific Thinking for Pre-Teens
 
@@ -55,9 +55,9 @@ hide_title: true
 
 {{% column width="66.66" %}}
 
-{{< button text="Sabi Parikh" bg="#fef7e6" color="#8b6a00" >}}
+{{< button text="Sabi Parikh" >}}
 
-{{< button text="2026" bg="#fef7e6" color="#8b6a00" >}}
+{{< button text="2026" >}}
 
 ### Computational Thinking for Pre-Teens
 
@@ -83,9 +83,9 @@ hide_title: true
 
 {{% column width="66.66" %}}
 
-{{< button text="SABI PARIKH" bg="#fef7e6" color="#8b6a00" >}}
+{{< button text="SABI PARIKH" >}}
 
-{{< button text="2025" bg="#fef7e6" color="#8b6a00" >}}
+{{< button text="2025" >}}
 
 ### How I Met Ayyappa (and Other Adventures)
 

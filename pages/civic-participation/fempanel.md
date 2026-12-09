@@ -14,7 +14,7 @@ image: "/media/2022/05/fempanel-cover-1.webp"
 hide_title: true
 ---
 
-# Equal gender representation in the next event you host {.t-main}
+# Equal gender representation in the next event you host
 
 **Fempanel** is a platform to discover women experts across industries. Bringing gender diversity to the events next to you & saying goodbye to all-male panels!
 
@@ -70,7 +70,7 @@ Looking to get more involved with Fempanel? Check out the options below:
 
 {{% columns %}}
 
-{{% column bg="#f0eef6" %}}
+{{% column %}}
 
 ### Get Featured
 
@@ -82,7 +82,7 @@ We're excited to have you onboard & enable more speaking gigs your way
 
 {{% /column %}}
 
-{{% column bg="#f0eef6" %}}
+{{% column %}}
 
 ### Nominate
 
@@ -94,7 +94,7 @@ Nominate one/all your female heroes using the form below
 
 {{% /column %}}
 
-{{% column bg="#f0eef6" %}}
+{{% column %}}
 
 ### Partner/ Collaborate
 

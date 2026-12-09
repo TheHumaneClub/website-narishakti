@@ -25,7 +25,7 @@ hide_title: true
 
 {{< license type="by/4.0" >}}
 
-{{< button url="https://mc.cognitive.ly/hygiene-cards" text="Download PDF" bg="#0e5ea5" color="#ffffff" >}}
+{{< button url="https://mc.cognitive.ly/hygiene-cards" text="Download PDF" >}}
 
 {{% /column %}}
 
@@ -123,7 +123,7 @@ This deck covers:
 
 Be the social distancing superhero your child needs. Download the illustrations by subscribing.
 
-{{< button url="https://mc.cognitive.ly/hygiene-cards" text="Download PDF" bg="#0e5ea5" color="#ffffff" >}}
+{{< button url="https://mc.cognitive.ly/hygiene-cards" text="Download PDF" >}}
 
 {{% /column %}}
 

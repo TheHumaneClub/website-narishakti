@@ -68,7 +68,7 @@ He is associated with the International Council for Monuments and Sites (ICOMOS)
 
 {{% /column %}}
 
-{{% column width="35" bg="#f6f6f6" %}}
+{{% column width="35" %}}
 
 ### Details
 

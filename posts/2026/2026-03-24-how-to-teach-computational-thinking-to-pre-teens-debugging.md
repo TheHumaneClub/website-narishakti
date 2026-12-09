@@ -109,7 +109,7 @@ She tested it herself before closing the laptop. It was the first session where 
 
 ![](/media/2026/03/TheBugTest-ezgif.com-video-to-gif-converter.webp)
 
-{{< button url="https://the-bug-test.vercel.app/" text="Play Game 👾" bg="#f6bb42" color="#121212" align="center" >}}
+{{< button url="https://the-bug-test.vercel.app/" text="Play Game 👾" align="center" >}}
 
 ## What this is actually building
 

@@ -100,10 +100,6 @@ def colour(attrs, kind="background"):
     return value if re.fullmatch(r"#[0-9a-fA-F]{6}", value) else ""
 
 
-def is_dark(value):
-    return bool(value) and sum(int(value[i:i + 2], 16) * w for i, w in ((1, .299), (3, .587), (5, .114))) < 110
-
-
 # ---------------------------------------------------------------- source data
 
 class Site:
@@ -319,7 +315,7 @@ class Document:
         if name == "super-normal/humane-container" and depth == 0:
             background = attrs.get("background_color", "")
             if re.fullmatch(r"#[0-9a-fA-F]{6}", background) and background.lower() != "#ffffff":  # a full-width band
-                return self.wrap("band", inner(), bg=background, dark="true" if is_dark(background) or background.lower() == PALETTE["primary-pastel"] else "")
+                return self.wrap("band", inner())
         if name in ("heading", "paragraph"):
             return self.styled(attrs, inner(), heading=name == "heading")
         if name == "group" and colour(attrs):
@@ -338,9 +334,7 @@ class Document:
             self.align = ""
             return out
         if name == "button":
-            background, words = colour(attrs), colour(attrs, "text")
-            custom = background not in ("", PALETTE["primary-dark"])
-            return self.buttons(inner(), bg=background if custom else "", color=words if custom else "",
+            return self.buttons(inner(),
                                 align=self.align if self.align in ("center", "right") else "",
                                 style="outline" if "outline" in attrs.get("className", "") else "")
         if name == "code":
@@ -421,11 +415,9 @@ class Document:
         return self.line(short("recipe", index=str(self.add("recipes", recipe))))
 
     def styled(self, attrs, body, heading):
-        """Keep a heading's or paragraph's colour, capitals and centring, as Markdown attributes."""
+        """Keep a heading's or paragraph's capitals and centring, as Markdown attributes. Colours are not kept: the theme uses black text."""
         style = attrs.get("style") or {}
-        words = colour(attrs, "text").lower()
-        names = [{PALETTE["primary-dark"]: "main", PALETTE["primary-pastel"]: "pastel", "#e8b84b": "gold"}.get(words)]
-        names = [f"t-{n}" for n in names if n]
+        names = []
         if (style.get("typography") or {}).get("textTransform") == "uppercase":
             names.append("caps")
         if "center" in (attrs.get("textAlign"), attrs.get("align")):
@@ -440,14 +432,11 @@ class Document:
     def column(self, attrs, nodes, rendered, width=""):
         """One column or coloured box, with the parts of its WordPress styling that show."""
         classes = attrs.get("className", "")
-        background = colour(attrs)
         first = next((n for n in nodes if not isinstance(n, str) and n[0] != "spacer"), None)
         headings = [n[1] for n in nodes if not isinstance(n, str) and n[0] == "heading"]
         return self.wrap(
-            "column", rendered, width=width, bg=background, dark="true" if is_dark(background) else "",
+            "column", rendered, width=width,
             border="true" if "hc-border-primary-main" in classes else "",
-            accent=next((c for c in (colour(h, "text") for h in headings)
-                         if c and c not in PALETTE.values()), ""),
             align="center" if headings and all(h.get("textAlign") == "center" for h in headings) else "",
             valign="middle" if attrs.get("verticalAlignment") == "center" else "",
             eyebrow="true" if first and first[0] == "paragraph" and
@@ -545,14 +534,10 @@ class Document:
         body = self.figures(body)
         body = re.sub(r"<(script|style|svg)\b.*?</\1>|<(meta|link)\b[^>]*>|<!--.*?-->", "", body, flags=re.S)
         body = re.sub(r"<iframe\b.*?</iframe>", lambda m: self.line(m[0]), body, flags=re.S)
-        def mark(match):  # coloured words stay coloured; anything else is a highlight
-            tag, words = match[1], ""
-            if "rgba(0, 0, 0, 0)" in tag:
-                named = re.search(r"has-([\w-]+?)-color", tag.replace("has-inline-color", ""))
-                inline = re.search(r"[;\"]color:\s*(#[0-9a-fA-F]{6})", tag)
-                words = inline[1] if inline else PALETTE.get(named[1], "") if named else ""
-            opening = f'<mark style="color:{words}">' if words else "<mark>"
-            return self.hold(opening) + match[2] + self.hold("</mark>")
+        def mark(match):  # coloured words become plain words; anything else is a highlight
+            if "rgba(0, 0, 0, 0)" in match[1]:
+                return match[2]
+            return self.hold("<mark>") + match[2] + self.hold("</mark>")
 
         body = re.sub(r"<mark\b([^>]*)>(.*?)</mark>", mark, body, flags=re.S)
         if self.where not in self.site.live_pages["no_title"]:  # else the page's own h1 is its title

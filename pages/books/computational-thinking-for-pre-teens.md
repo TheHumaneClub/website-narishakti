@@ -11,13 +11,13 @@ excerpt: "A 9 year old's twelve short stories on growing up and thinking clearly
 hide_title: true
 ---
 
-{{% band bg="#5b197b" dark="true" %}}
+{{% band %}}
 
 {{% columns %}}
 
 {{% column width="50" %}}
 
-# <mark style="color:#ffffff">Computational </mark><br><mark style="color:#ffffff">Thinking for</mark><br>*<mark style="color:#b96eb2">Pre-Teens</mark>*
+# Computational <br>Thinking for<br>*Pre-Teens*
 
 *Eleven short stories on growing up* *and thinking clearly.*
 
@@ -27,7 +27,7 @@ By **Sabi Parikh**, age 9
 
 A child's honest account of what it means to think computationally, told through the situations she actually encountered.
 
-{{< button url="https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/" text="Buy the Book →" bg="#e8b84b" color="#121212" >}}
+{{< button url="https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/" text="Buy the Book →" >}}
 
 {{< button url="#explore-toc" text="Explore the Book ↓" style="outline" >}}
 
@@ -43,9 +43,9 @@ A child's honest account of what it means to think computationally, told through
 
 {{% /band %}}
 
-{{% band bg="#fdfaff" %}}
+{{% band %}}
 
-### ABOUT THIS BOOK {.t-main}
+### ABOUT THIS BOOK
 
 {{% columns %}}
 
@@ -73,9 +73,9 @@ Each of the eleven stories maps a specific concept: sequencing, debugging, abstr
 
 {{% /band %}}
 
-{{% band bg="#fdfaff" %}}
+{{% band %}}
 
-### WHAT'S INSIDE {.t-main}
+### WHAT'S INSIDE
 
 Each story teaches one computational thinking concept, mapped onto a situation from Sabi's own life. Read them in sequence or jump to the concept most relevant to your child.
 
