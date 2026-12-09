@@ -124,7 +124,7 @@ Extra fields by type: events (address, map link, start, end, time zone, video); 
 | `/?p=ID` | Not possible |
 | Old image URLs | **Will stop working**; pages use the new `/media/...webp` addresses |
 | PDF, video and audio URLs | Unchanged: files are published at the same path |
-| `/search/`, `/login/`, `/checkout/`, `/confirmation/`, `/orders/`, `/payment-history/`, `/billing-and-plans/`, `/pricing/`, `/wish-list/` | Removed, with redirect pages to the home page |
+| `/search/`, `/login/`, `/checkout/`, `/confirmation/`, `/orders/`, `/payment-history/`, `/billing-and-plans/`, `/pricing/`, `/wish-list/` | Removed. No redirect pages: these addresses now return 404 |
 
 **Why old image and feed addresses cannot be redirected.** GitHub Pages only hands out files and has no redirect rules. The one workaround is a small HTML page that tells the browser to go elsewhere. A request for `photo.jpg` is answered as a picture, so HTML saved under that name would show as a broken image. A feed reader likewise expects XML and will not follow such a page. An old address keeps working only if a real file of the right kind stays there. Keeping JPEG and PNG copies at the old paths would do that, at the cost of a larger repository.
 

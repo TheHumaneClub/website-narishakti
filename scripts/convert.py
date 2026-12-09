@@ -845,18 +845,6 @@ def aggregations(site):
     return sorted(out, key=lambda e: e["date"], reverse=True)
 
 
-def redirect_pages(root):
-    """GitHub Pages has no server redirects, so each removed address gets a page that forwards home."""
-    page = ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><title>NariShakti</title>'
-            f'<link rel="canonical" href="{SITE.rstrip("/")}/"><meta name="robots" content="noindex">'
-            '<meta http-equiv="refresh" content="0; url=/"></head>'
-            '<body><a href="/">Continue to NariShakti</a></body></html>\n')
-    for url in sorted(REMOVED):
-        target = root / "static" / url.strip("/") / "index.html"
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(page)
-
-
 def main(xml, root="."):
     root = Path(root)
     site = Site(xml, root)
@@ -882,8 +870,6 @@ def main(xml, root="."):
     data.mkdir(exist_ok=True)
     (data / "listings.yml").write_text(yaml(listings(site, written)) + "\n")
     (data / "aggregations.yml").write_text(yaml(aggregations(site)) + "\n")
-    redirect_pages(root)
-    (data / "redirects.yml").write_text(yaml({u: "/" for u in sorted(REMOVED)}) + "\n")
     (root / "metadata.yml").write_text(yaml(metadata(site, {u for u, _ in results})) + "\n")
 
     reports = root / "reports"
