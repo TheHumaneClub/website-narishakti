@@ -7,9 +7,10 @@ url: "/0-infants/"
 wp_id: 15299
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## 0: Infants
+# 0: Infants
 
 {{< listing id="442" title="0: Infants" kind="subcategories" >}}
 

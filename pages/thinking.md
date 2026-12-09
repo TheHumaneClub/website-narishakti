@@ -7,9 +7,10 @@ url: "/thinking/"
 wp_id: 15329
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## Thinking
+# Thinking
 
 {{< listing id="468" title="Thinking" kind="subcategories" >}}
 

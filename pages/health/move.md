@@ -8,9 +8,10 @@ wp_id: 15260
 type: "pages"
 author: "dhara-shah"
 categories: ["health"]
+hide_title: true
 ---
 
-## Move 🏃🏋️
+# Move 🏃🏋️
 
 {{< listing id="280" title="Move 🏃🏋️" kind="subcategories" >}}
 

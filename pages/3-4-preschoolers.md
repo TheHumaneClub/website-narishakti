@@ -7,9 +7,10 @@ url: "/3-4-preschoolers/"
 wp_id: 15301
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## 3-4: Preschoolers
+# 3-4: Preschoolers
 
 {{< listing id="444" title="3-4: Preschoolers" kind="subcategories" >}}
 

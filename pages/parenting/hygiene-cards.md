@@ -12,13 +12,14 @@ tags: ["featured"]
 writing_format: ["database"]
 excerpt: "26 visual cards to teach 2-6 year olds about hygiene and immunity."
 image: "/media/2020/11/hygiene-cards-1-png.webp"
+hide_title: true
 ---
 
 {{% columns %}}
 
 {{% column %}}
 
-## Behaviour change cards for Hygiene
+# Behaviour change cards for Hygiene
 
 26 visual cards to teach 2-5 year olds about hygiene and immunity.
 

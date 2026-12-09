@@ -7,9 +7,10 @@ url: "/communication/"
 wp_id: 15324
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## Communication
+# Communication
 
 {{< listing id="465" title="Communication" kind="subcategories" >}}
 

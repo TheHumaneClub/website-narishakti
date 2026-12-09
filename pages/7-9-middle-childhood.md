@@ -7,9 +7,10 @@ url: "/7-9-middle-childhood/"
 wp_id: 15303
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## 7-9: Middle Childhood
+# 7-9: Middle Childhood
 
 {{< listing id="446" title="7-9: Middle Childhood" kind="subcategories" >}}
 

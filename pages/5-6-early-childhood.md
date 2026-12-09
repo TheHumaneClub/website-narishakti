@@ -7,9 +7,10 @@ url: "/5-6-early-childhood/"
 wp_id: 15302
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## 5-6: Early Childhood
+# 5-6: Early Childhood
 
 {{< listing id="445" title="5-6: Early Childhood" kind="subcategories" >}}
 

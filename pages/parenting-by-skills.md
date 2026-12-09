@@ -7,9 +7,10 @@ url: "/parenting-by-skills/"
 wp_id: 15270
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## Parenting by Skills
+# Parenting by Skills
 
 {{< listing id="483" title="Parenting by Skills" kind="subcategories" >}}
 

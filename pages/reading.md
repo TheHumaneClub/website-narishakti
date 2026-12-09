@@ -7,9 +7,10 @@ url: "/reading/"
 wp_id: 15327
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## Reading
+# Reading
 
 {{< listing id="464" title="Reading" kind="subcategories" >}}
 

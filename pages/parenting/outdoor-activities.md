@@ -12,9 +12,10 @@ tags: ["outdoors", "featured"]
 writing_format: ["database"]
 excerpt: "Enabling awareness and action to achieve sustainable development through the lens of heritage & culture."
 image: "/media/2022/02/OUTdoors-Cover-scaled.webp"
+hide_title: true
 ---
 
-## Outdoor activities in Delhi NCR {.center}
+# Outdoor activities in Delhi NCR {.center}
 
 Enabling awareness and action to achieve sustainable development through the lens of heritage & culture.
 {.center}

@@ -11,6 +11,7 @@ categories: ["civic-participation"]
 tags: ["featured"]
 writing_format: ["database"]
 image: "/media/2021/09/weaves-cover-1.webp"
+hide_title: true
 ---
 
 {{% columns %}}
@@ -23,7 +24,7 @@ image: "/media/2021/09/weaves-cover-1.webp"
 
 {{% column %}}
 
-## Weaves Of India
+# Weaves Of India
 
 According to [Isha Foundation](https://isha.sadhguru.org/outreach/save-the-weave/introduction), India is home to more than 136 unique weaves, mostly in the form of sarees. Know your weaves is an initiative to bring awareness in India (and globally) to preserve traditional weave and move towards sustainable living.
 

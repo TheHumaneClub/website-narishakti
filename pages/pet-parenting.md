@@ -7,9 +7,10 @@ url: "/pet-parenting/"
 wp_id: 15292
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## Pet Parenting
+# Pet Parenting
 
 {{< listing id="451" title="Pet Parenting" kind="subcategories" >}}
 

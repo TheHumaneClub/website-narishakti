@@ -7,9 +7,10 @@ url: "/entrepreneurship/"
 wp_id: 15325
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## Entrepreneurship
+# Entrepreneurship
 
 {{< listing id="466" title="Entrepreneurship" kind="subcategories" >}}
 

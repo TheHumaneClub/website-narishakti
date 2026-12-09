@@ -12,6 +12,7 @@ tags: ["featured", "gender-bias"]
 writing_format: ["database"]
 excerpt: "30 behavior change cards to help professionals spot and stop bullying at workplace."
 image: "/media/2021/03/Frame-1-e1616227600962.webp"
+hide_title: true
 people:
   - - name: "Dhara Shah"
       bio: "Dhara Shah runs pykih. When not coding and designing, she volunteers with Global Shapers Gurgaon. She leads the project NariShakti."
@@ -29,7 +30,7 @@ people:
 
 {{% column %}}
 
-## Decoding the Playbook of Bullies
+# Decoding the Playbook of Bullies
 
 30 behavior change cards to help professionals spot and stop bullying at workplace.
 

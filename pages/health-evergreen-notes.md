@@ -7,9 +7,10 @@ url: "/health-evergreen-notes/"
 wp_id: 15346
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## Health Evergreen Notes
+# Health Evergreen Notes
 
 {{< listing id="486" title="Health Evergreen Notes" kind="subcategories" layout="list" >}}
 

@@ -11,9 +11,10 @@ categories: ["civic-participation"]
 tags: ["gender-bias"]
 writing_format: ["database"]
 image: "/media/2022/05/fempanel-cover-1.webp"
+hide_title: true
 ---
 
-## Equal gender representation in the next event you host {.t-main}
+# Equal gender representation in the next event you host {.t-main}
 
 **Fempanel** is a platform to discover women experts across industries. Bringing gender diversity to the events next to you & saying goodbye to all-male panels!
 

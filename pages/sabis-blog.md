@@ -7,9 +7,10 @@ url: "/sabis-blog/"
 wp_id: 13866
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## Sabi's Blog
+# Sabi's Blog
 
 {{< listing id="404" title="Sabi's Blog" kind="subcategories" layout="list" >}}
 

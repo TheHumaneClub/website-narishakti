@@ -8,9 +8,10 @@ wp_id: 15258
 type: "pages"
 author: "dhara-shah"
 categories: ["health"]
+hide_title: true
 ---
 
-## Health / Mind
+# Health / Mind
 
 {{< listing id="379" title="Health / Mind" kind="subcategories" >}}
 

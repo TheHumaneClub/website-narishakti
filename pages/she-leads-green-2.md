@@ -9,9 +9,10 @@ type: "pages"
 author: "gaurav-bhagchandani"
 categories: ["civic-participation"]
 tags: ["climate-change"]
+hide_title: true
 ---
 
-## She Leads Green
+# She Leads Green
 
 {{< listing id="202" title="She Leads Green" kind="subcategories" >}}
 

@@ -7,9 +7,10 @@ url: "/skillshots/"
 wp_id: 8546
 type: "pages"
 author: "gaurav-bhagchandani"
+hide_title: true
 ---
 
-## SkillShots
+# SkillShots
 
 A new format to highlight and learn from amazing women and people supporting them.In this series, you’ll meet real women having a real impact. Women achievers from various walks of life share their skills, learnings, practical tips and takeaways from their careers.
 

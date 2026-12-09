@@ -7,9 +7,10 @@ url: "/stem/"
 wp_id: 15328
 type: "pages"
 author: "dhara-shah"
+hide_title: true
 ---
 
-## STEM
+# STEM
 
 {{< listing id="467" title="STEM" kind="subcategories" >}}
 
