@@ -51,7 +51,7 @@ You can’t ban AI for your child. You also can’t just hand it over.
 
 {{% columns %}}
 
-{{% column border="true" %}}
+{{% column %}}
 
 #### 🌍 Our own jobs are shifting
 
@@ -59,7 +59,7 @@ Quick calculation, memorising, data analysis, polished reports: much of what we 
 
 {{% /column %}}
 
-{{% column border="true" %}}
+{{% column %}}
 
 #### 🏠 What happens at home
 
@@ -67,7 +67,7 @@ The more children lean on AI for homework, the less they practise figuring thing
 
 {{% /column %}}
 
-{{% column border="true" %}}
+{{% column %}}
 
 #### 🧭 No clear guidance
 
@@ -91,7 +91,7 @@ ThinkFirst works in two halves: Thinking Books for thinking on their own, and th
 
 {{% columns %}}
 
-{{% column border="true" %}}
+{{% column %}}
 
 ![Book cover: Computational Thinking for Pre-Teens](/media/think-first/computational-thinking.webp)
 
@@ -103,7 +103,7 @@ Written at age 9. Eleven short stories on growing up and thinking clearly.
 
 {{% /column %}}
 
-{{% column border="true" %}}
+{{% column %}}
 
 ![Book cover: Scientific Thinking for Pre-Teens](/media/think-first/scientific-thinking.webp)
 
@@ -125,7 +125,7 @@ Written at age 10. Six habits: observe, question, test and record.
 
 {{% columns %}}
 
-{{% column border="true" %}}
+{{% column %}}
 
 #### 🎯 1. Choose a situation
 
@@ -133,7 +133,7 @@ Homework, creative work or curiosity.
 
 {{% /column %}}
 
-{{% column border="true" %}}
+{{% column %}}
 
 #### 🤝 2. Decide what AI can do
 
@@ -141,7 +141,7 @@ What’s OK, what to ask you about, and where to stop. Loosening a rule later ne
 
 {{% /column %}}
 
-{{% column border="true" %}}
+{{% column %}}
 
 #### 🌱 3. Let them explore
 
@@ -163,7 +163,7 @@ They chat inside your rules, finish, and step away.
 
 {{% columns %}}
 
-{{% column border="true" %}}
+{{% column %}}
 
 #### 🎈 Nothing to chase
 
@@ -171,7 +171,7 @@ No streaks, no scores, no labels, and no fake AI friends. They finish their task
 
 {{% /column %}}
 
-{{% column border="true" %}}
+{{% column %}}
 
 #### 💻 Stays on your computer
 
@@ -183,7 +183,7 @@ Your child’s name, rules and notes stay on your device. ThinkFirst never recei
 
 {{% columns %}}
 
-{{% column border="true" %}}
+{{% column %}}
 
 #### 🤫 Trust, not spying
 
@@ -191,7 +191,7 @@ Chats stay unsaved unless you turn saving on and your child is told openly.
 
 {{% /column %}}
 
-{{% column border="true" %}}
+{{% column %}}
 
 #### 📖 Guidance by age
 
@@ -311,7 +311,6 @@ You can delete all your data from Settings within the app, then uninstall ThinkF
 
 {{% /faq %}}
 
----
 
 ## Two ways to begin tonight.
 

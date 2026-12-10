@@ -8,8 +8,7 @@ main article h2{font-size:clamp(28px,3.4vw,40px);line-height:1.12;letter-spacing
 main article h3,main article h4{font-size:18px;line-height:1.35}
 main article h3{letter-spacing:-.03em}
 main article>hr{margin-top:64px;margin-bottom:64px}
-main article .column.bordered{font-size:15.5px;padding:22px}
-main article .column.bordered>p:first-child>img:only-child{width:calc(100% + 44px);margin:-22px -22px 0}
+main article .column{font-size:15.5px}
 main article>details>summary{font-weight:600;cursor:pointer}
 main article>details{padding:14px 0;border-bottom:1px solid var(--brightness-86)}
 main article img{max-width:100%;height:auto}
@@ -39,4 +38,13 @@ main article .study-note{margin:18px 0 0;font-size:13.5px;color:#64748b}
 main article .study-note a{color:inherit;text-decoration:underline}
 @media(max-width:700px){main article .study li{grid-template-columns:1fr;gap:6px}main article .study-result{text-align:left}}
 main article.untitled>h3{font-size:clamp(22px,2.8vw,28px);line-height:1.3;margin:48px 0 16px;text-wrap:balance}
+/* Book covers: 300px tall and centred, as on the old ThinkFirst site */
+main article .column:has(img[alt^="Book cover"]){text-align:center}
+main article img[alt^="Book cover"]{display:block;width:auto;height:300px;margin:0 auto 12px;border-radius:14px;box-shadow:0 24px 48px -16px #0f172a57,0 6px 16px -6px #0f172a24}
+/* Main page widths: sections are 960px; the hero (everything above the screenshot tabs) is 720px.
+   Centred headings and paragraphs further down stay at 720px too, so lines don't get too long to read. */
+main article.untitled{max-width:960px}
+main article.untitled>:is(h1,h2,h3,p:not(.button-line)){max-width:720px;margin-left:auto;margin-right:auto}
+main article.untitled .faq{max-width:none}
+main article.untitled .letter{max-width:720px;margin-left:auto;margin-right:auto}
 </style>
