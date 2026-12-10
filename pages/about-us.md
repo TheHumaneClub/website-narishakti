@@ -46,14 +46,14 @@ NariShakti is where I document that conviction in its most humane form.
 
 ---
 
-### Systems thinking and Indic lens applied to family life
+## Systems thinking and Indic lens applied to family life
 
 *NariShakti is a personal field record.*
 
 *A living knowledge base built from one family's attempt to treat the household as a system. Raising children with intention. Running a home without losing the best hours of the day to invisible mental labour. Making financial decisions that hold up a decade later.* *And doing all of it through an Indic lens: not as nostalgia, but as a body of knowledge worth understanding, testing, and passing down intact.*
 
 ---
-### What lives here
+## What lives here
 
 {{% columns %}}
 
@@ -119,7 +119,7 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 
 
 
-### Who is it for
+## Who is it for
 
 Working professionals who want to bring structure and clarity in their family life. Who want to see how someone else actually thinks, not just what they concluded. Who approach family life the way they'd approach a hard professional problem, with genuine curiosity, a tolerance for being wrong in public, and a bias toward writing things down so they compound over time.
 

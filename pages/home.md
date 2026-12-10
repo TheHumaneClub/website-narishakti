@@ -24,7 +24,7 @@ build:
   render: never
   list: never
 ---
-# Life,*by design.*
+# Life, by design.
 
 Field notes on raising children, running a home, and building a life with **rigour, cultural rootedness, and intellectual honesty**. Systems thinking and the Indic lens, applied to family life.
 
@@ -32,13 +32,12 @@ Field notes on raising children, running a home, and building a life with **rig
 
 ---
 
-### Fresh off the Notebook
+## Fresh off the Notebook
 
 {{< postlist layout="list" categories="parenting,health,home-os,pregnancy,wealth" count="4" >}}
 
----
 
-### Six areas
+## Six areas
 
 {{% columns %}}
 
@@ -112,7 +111,7 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 
 ---
 
-### New here? Start with these
+## New here? Start with these
 
 {{< postlist tags="featured" count="8" >}}
 
@@ -129,7 +128,7 @@ Our older daughter
 
 {{% column width="50" %}}
 
-### *Sabi's world, in her own words.*
+## *Sabi's world, in her own words.*
 
 {{% /column %}}
 
@@ -187,7 +186,7 @@ Sabi writes her own blog, runs her own business, and has published her first boo
 
 ---
 
-### Books we've written
+## Books we've written
 
 {{% columns %}}
 
