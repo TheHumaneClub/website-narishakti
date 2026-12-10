@@ -9,7 +9,7 @@ description: "What the ThinkFirst app keeps on your computer and what it sends."
 ---
 {{< thinkfirst-style >}}
 
-[← ThinkFirst](/think-first/)
+[← ThinkFirst](/)
 
 ThinkFirst keeps your family’s details on your own computer. A few things leave it, and this page names each one.
 

@@ -9,7 +9,7 @@ description: "Download the free ThinkFirst desktop app for Mac and Windows."
 ---
 {{< thinkfirst-style >}}
 
-[← ThinkFirst](/think-first/)
+[← ThinkFirst](/)
 
 Free desktop app for Mac & Windows, using the free or paid ChatGPT account you already have.
 

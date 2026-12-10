@@ -429,14 +429,14 @@ menus:
       url: "/health/evergreen-notes/"
   header:
     - id: 90001
-      name: "ThinkFirst"
-      url: "/think-first/"
+      name: "ThinkFirst App"
+      url: "/"
     - id: 15623
-      name: "Books"
+      name: "Thinking Books"
       url: "/books/"
     - id: 15262
-      name: "Sabi's Blog"
-      url: "/sabi/"
+      name: "Blog"
+      url: "/blog/"
     - id: 15728
       name: "About"
       url: "/about-us/"
