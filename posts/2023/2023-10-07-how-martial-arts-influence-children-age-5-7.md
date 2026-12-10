@@ -165,11 +165,11 @@ A few months ago, when two new 4-5 year olds joined the Dojo, Jun Shihan allowed
 
 ### Identity
 
-**[Pinalz Cake](/pinal-patel/ "Pinal Patel Cake Seller"):** What do you want on your birthday cake? Mickey Mouse, Barbie, ...
+**Pinalz Cake:** What do you want on your birthday cake? Mickey Mouse, Barbie, ...
 
 **Sabi:** How do other children choose?
 
-**[Pinalz Cake](/pinal-patel/ "Pinal Patel Cake Seller"):** What do you most relate to?
+**Pinalz Cake:** What do you most relate to?
 
 **Sabi:** I am a builder, warrior, seller. I will choose warrior this year.
 

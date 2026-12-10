@@ -74,8 +74,6 @@ Lawyer & Public Policy Professional
 
 {{% column %}}
 
-![](/wp-content/uploads/sites/9/2020/11/prerna.jpg)
-
 **Prerna Babbar**
 
 Data Scientist

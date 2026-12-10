@@ -15,7 +15,7 @@ aliases: ["/evergreen-notes/experiment-free-cakes/"]
 evergreen_note: true
 ---
 
-We partnered with [Pinal Patel](/pinal-patel/ "Pinal Patel"), a professional baker and fellow woman entrepreneur, to whip up some mini chocolate muffins. Using these, we introduced an offer to see how customers would react.
+We partnered with Pinal Patel, a professional baker and fellow woman entrepreneur, to whip up some mini chocolate muffins. Using these, we introduced an offer to see how customers would react.
 
 The offer: buy items worth more than ₹50 and get a free muffin valued at ₹15.
 

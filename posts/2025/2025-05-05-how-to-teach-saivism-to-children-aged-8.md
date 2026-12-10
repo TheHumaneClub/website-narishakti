@@ -24,7 +24,7 @@ By age eight, her awareness had grown. So had her reading stamina. In the last y
 
 To celebrate this, and to deepen her understanding of the Indic way of life, we did two things in 2025.
 
-- First, our family friend, Srinivas Iyer, took her on a [pilgrimage to Sabarimala](/sabarimala-2025/14587/ "pilgrimage to Sabarimala").
+- First, our family friend, Srinivas Iyer, took her on a pilgrimage to Sabarimala.
 - Second, we took her to Trimbakeshwar — a jyotirliṅga temple near Nashik.
 
 {{% gallery %}}
