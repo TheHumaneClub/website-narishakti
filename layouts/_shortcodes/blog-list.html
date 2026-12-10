@@ -1,5 +1,5 @@
 {{- /* Every post by the authors in authors="a,b", newest first, with filters by topic and length.
-A post can sit under several topics. Under 80 words counts as a short note.
+A post can sit under several topics. A post marked "evergreen_note: true" is a note; everything else is an article.
 Without JavaScript every post simply shows. */ -}}
 {{- $authors := split (.Get "authors") "," -}}
 {{- /* The filters follow the footer. Each row is a group; each topic is a category. A topic with no posts is not shown. */ -}}
@@ -36,13 +36,13 @@ Without JavaScript every post simply shows. */ -}}
 </div>
 <div class="blog-filters kind" data-filter="kind" role="group" aria-label="Length" hidden>
 <button type="button" data-value="article" aria-pressed="true">Articles</button>
-<button type="button" data-value="note" aria-pressed="false">Short notes</button>
+<button type="button" data-value="note" aria-pressed="false">Notes</button>
 <button type="button" data-value="" aria-pressed="false">Everything</button>
 </div>
 <p class="blog-count" aria-live="polite"></p>
 <div class="cards">
 {{- range $posts }}
-{{- $data := printf `<a data-topic="%s" data-kind="%s" class="card-link"` (delimit (.Params.categories | default slice) " ") (cond (lt .WordCount 80) "note" "article") -}}
+{{- $data := printf `<a data-topic="%s" data-kind="%s" class="card-link"` (delimit (.Params.categories | default slice) " ") (cond (eq (printf "%v" .Params.evergreen_note) "true") "note" "article") -}}
 {{- replace (printf "%s" (partial "card.html" .)) `<a class="card-link"` $data 1 | safeHTML -}}
 {{- end }}
 </div>
