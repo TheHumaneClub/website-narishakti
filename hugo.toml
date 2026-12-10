@@ -7,6 +7,10 @@ enableRobotsTXT = true
 theme = ["hugo-supernormal"]
 themesDir = "themes"
 
+# Plausible analytics: the script name from the snippet Plausible gives you.
+[params]
+plausible = "pa-nfapYTEFzy5KDzY9avd9r"
+
 # Hugo does not take markup settings from a theme, so every site repeats these two.
 [markup.goldmark.parser.attribute]
 block = true
