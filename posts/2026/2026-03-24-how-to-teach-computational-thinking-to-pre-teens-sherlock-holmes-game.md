@@ -5,6 +5,7 @@ lastmod: "2026-06-01T15:36:31+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-sherlock-holmes-game"
 url: "/how-to-teach-computational-thinking-to-pre-teens-sherlock-holmes-game/15204/"
 wp_id: 15204
+draft: true
 type: "posts"
 author: "dhara-shah"
 categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]

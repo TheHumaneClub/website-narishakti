@@ -5,6 +5,7 @@ lastmod: "2026-06-05T15:15:29+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-abstraction"
 url: "/how-to-teach-computational-thinking-to-pre-teens-abstraction/15200/"
 wp_id: 15200
+draft: true
 type: "posts"
 author: "dhara-shah"
 categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]

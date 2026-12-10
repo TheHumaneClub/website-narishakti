@@ -5,6 +5,7 @@ lastmod: "2026-06-05T10:48:03+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-sequencing"
 url: "/how-to-teach-computational-thinking-to-pre-teens-sequencing/15135/"
 wp_id: 15135
+draft: true
 type: "posts"
 author: "dhara-shah"
 categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]

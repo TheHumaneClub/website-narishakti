@@ -1,0 +1,87 @@
+{{- /* Every post by the authors in authors="a,b", newest first, with filters by topic and length.
+A post can sit under several topics. Under 80 words counts as a short note.
+Without JavaScript every post simply shows. */ -}}
+{{- $authors := split (.Get "authors") "," -}}
+{{- /* The filters follow the footer. Each row is a group; each topic is a category. A topic with no posts is not shown. */ -}}
+{{- $groups := slice
+  (dict "name" "Parenting by Skills" "topics" (slice (slice "stem-parenting" "STEM 🔬") (slice "reading" "Reading 📚") (slice "entrepreneurship" "Entrepreneurship 👷‍♀️") (slice "problem-solving" "Problem Solving 🧩") (slice "communication" "Communication ✍️") (slice "thinking" "Thinking 🤔")))
+  (dict "name" "Parenting by Age" "topics" (slice (slice "infants" "0: Infant") (slice "toddlers" "1-2: Toddler") (slice "preschoolers" "3-4: Preschooler") (slice "early-childhood" "5-6: Early Childhood") (slice "middle-childhood" "7-9: Middle Childhood") (slice "preteens" "10-12: Preteen")))
+  (dict "name" "Health" "topics" (slice (slice "eat" "Eat 🍜") (slice "move" "Move 🏃") (slice "mind" "Mind 🧘‍♀️")))
+  (dict "name" "More" "topics" (slice (slice "sabi" "Sabi's Blog") (slice "home-os" "Home OS") (slice "pregnancy" "Pregnancy") (slice "indic" "Indic 🇮🇳")))
+-}}
+{{- $posts := where (where site.RegularPages "Type" "posts") "Params.author" "in" $authors -}}
+{{- $used := slice }}{{ range $posts }}{{ $used = $used | append (.Params.categories | default slice) }}{{ end }}{{ $used = uniq $used -}}
+<style>
+.blog-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.blog-filters button{font:inherit;font-size:13.5px;font-weight:600;cursor:pointer;padding:5px 13px;border-radius:999px;border:1px solid #0f172a24;background:none;color:inherit}
+.blog-filters button[aria-pressed="true"]{background:var(--primary-main);border-color:var(--primary-main);color:#fff}
+.blog-group{display:flex;gap:12px;align-items:baseline}
+.blog-label{flex:0 0 150px;font-size:13px;font-weight:700;color:#64748b}
+.blog-group .blog-filters{margin-bottom:8px}
+@media(max-width:600px){.blog-group{display:block}.blog-label{display:block;margin:4px 0 6px}}
+.blog-filters.kind{margin-top:12px;padding-top:12px;border-top:1px solid #0f172a14}
+.blog-filters.kind button{font-size:13px;padding:5px 12px}
+.blog .card-link[hidden],.blog-more[hidden]{display:none}
+.blog-count{font-size:14px;color:#64748b;margin:12px 0 0}
+.blog-more{display:block;margin:8px auto 32px}
+</style>
+<div class="blog">
+<div class="blog-topics" data-filter="topic" hidden>
+<div class="blog-filters"><button type="button" data-value="" aria-pressed="true">All topics</button></div>
+{{- range $groups }}
+<div class="blog-group" role="group" aria-label="{{ .name }}"><span class="blog-label">{{ .name }}</span><div class="blog-filters">
+{{- range .topics }}{{ $slug := index . 0 }}{{ if in $used $slug }}<button type="button" data-value="{{ $slug }}" aria-pressed="false">{{ index . 1 }}</button>{{ end }}{{ end -}}
+</div></div>
+{{- end }}
+</div>
+<div class="blog-filters kind" data-filter="kind" role="group" aria-label="Length" hidden>
+<button type="button" data-value="article" aria-pressed="true">Articles</button>
+<button type="button" data-value="note" aria-pressed="false">Short notes</button>
+<button type="button" data-value="" aria-pressed="false">Everything</button>
+</div>
+<p class="blog-count" aria-live="polite"></p>
+<div class="cards">
+{{- range $posts }}
+{{- $data := printf `<a data-topic="%s" data-kind="%s" class="card-link"` (delimit (.Params.categories | default slice) " ") (cond (lt .WordCount 80) "note" "article") -}}
+{{- replace (printf "%s" (partial "card.html" .)) `<a class="card-link"` $data 1 | safeHTML -}}
+{{- end }}
+</div>
+<button type="button" class="button outline blog-more" hidden>Show more</button>
+</div>
+<script>
+(function(){
+  var root=document.querySelector('.blog'), cards=[].slice.call(root.querySelectorAll('.card-link')),
+      more=root.querySelector('.blog-more'), count=root.querySelector('.blog-count'),
+      pick={topic:'',kind:'article'}, limit=24;
+  // The choice is kept in the address, so a filtered view can be shared.
+  var q=new URLSearchParams(location.search);
+  if(q.has('topic'))pick.topic=q.get('topic');
+  if(q.has('type'))pick.kind=q.get('type')==='all'?'':q.get('type');
+  function show(){
+    var found=0;
+    cards.forEach(function(c){
+      var ok=(!pick.topic||c.dataset.topic.split(' ').indexOf(pick.topic)>-1)&&(!pick.kind||c.dataset.kind===pick.kind);
+      if(ok)found++;
+      c.hidden=!ok||found>limit;
+    });
+    more.hidden=found<=limit;
+    count.textContent=found+(found===1?' post':' posts');
+    root.querySelectorAll('[data-filter] button').forEach(function(b){
+      b.setAttribute('aria-pressed',b.dataset.value===pick[b.closest('[data-filter]').dataset.filter]);
+    });
+  }
+  root.querySelectorAll('[data-filter]').forEach(function(g){
+    g.hidden=false;
+    g.addEventListener('click',function(e){
+      var b=e.target.closest('button'); if(!b)return;
+      pick[g.dataset.filter]=b.dataset.value; limit=24; show();
+      var p=new URLSearchParams();
+      if(pick.topic)p.set('topic',pick.topic);
+      if(pick.kind!=='article')p.set('type',pick.kind||'all');
+      history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));
+    });
+  });
+  more.addEventListener('click',function(){limit+=24; show();});
+  show();
+})();
+</script>

@@ -5,6 +5,7 @@ lastmod: "2026-06-05T15:05:40+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-cause-effect"
 url: "/how-to-teach-computational-thinking-to-pre-teens-cause-effect/15177/"
 wp_id: 15177
+draft: true
 type: "posts"
 author: "dhara-shah"
 categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
