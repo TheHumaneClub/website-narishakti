@@ -65,7 +65,7 @@ hide_title: true
 
 {{< button url="/books/computational-thinking-for-pre-teens/" text="See the book →" >}}
 
-{{< button url="https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/" text="Buy the book" style="outline" >}}
+{{< button url="https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/" text="Buy on Amazon" style="outline" >}}
 
 {{% /column %}}
 
@@ -95,7 +95,7 @@ A Sabarimala Travelogue by an 8-Year-Old Gujarati Girl.
 
 {{< button url="/books/how-i-met-ayyappa/" text="See the book →" >}}
 
-{{< button url="https://www.amazon.in/How-Met-Ayyappa-Other-Adventures-ebook/dp/B0FLQQF1C5/" text="Buy the book" style="outline" >}}
+{{< button url="https://www.amazon.in/How-Met-Ayyappa-Other-Adventures-ebook/dp/B0FLQQF1C5/" text="Buy on Amazon" style="outline" >}}
 
 {{% /column %}}
 
