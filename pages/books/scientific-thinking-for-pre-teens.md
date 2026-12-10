@@ -66,6 +66,8 @@ Sabi did the observing, questioning, testing and recording herself, in a paper j
 
 ### WHAT'S INSIDE
 
-Six habits of scientific thinking, among them observing, questioning, testing and recording, practised by Yami as she works out who The Gatekeeper is.
+Six habits of scientific thinking: observation, questioning, hypothesis, testing, evidence and conclusion. Yami learns one in each lesson with The Gatekeeper.
+
+{{< listing id="900001" title="Scientific Thinking for Pre-Teens" >}}
 
 {{< order-book >}}

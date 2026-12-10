@@ -211,3 +211,7 @@
   name: "How I Met Ayyappa (And Other Adventures)"
   items: [15496, 15491, 15502, 15506, 15529, 15540, 15559, 15578]
   add: "end"
+"900001":
+  name: "Scientific Thinking for Pre-Teens"
+  items: [90101, 90102, 90103, 90104, 90105, 90106, 90107, 90108, 90109, 90110, 90111, 90112]
+  add: "end"

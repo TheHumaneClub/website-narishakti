@@ -74,6 +74,8 @@ categories:
   - slug: "sabi"
     name: "Sabi's Blog"
     url: "/sabi/"
+  - slug: "scientific-thinking-for-pre-teens"
+    name: "Scientific Thinking for Pre-Teens"
   - slug: "stem-parenting"
     name: "STEM"
     parent: "parenting"
