@@ -8,7 +8,7 @@ wp_id: 90101
 type: "posts"
 author: "sabi-parrikh"
 categories: ["scientific-thinking-for-pre-teens"]
-image: "/media/2026/12/st-p04-3.webp"
+image: "/media/2026/12/st-p05-2.webp"
 hide_cover: true
 next: "/foreword-scientific-thinking/90102/"
 ---
