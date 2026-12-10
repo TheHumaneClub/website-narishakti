@@ -430,9 +430,6 @@ menus:
       name: "Notes"
       url: "/health/evergreen-notes/"
   header:
-    - id: 90001
-      name: "ThinkFirst App"
-      url: "/"
     - id: 15623
       name: "Thinking Books"
       url: "/books/"
@@ -442,6 +439,9 @@ menus:
     - id: 15728
       name: "About"
       url: "/about-us/"
+    - id: 90002
+      name: "Download free app"
+      url: "/think-first/download/"
   site-level-footer:
     - id: 8677
       name: "Experiential Parenting 👩‍🍼"
