@@ -157,6 +157,8 @@ They chat inside your rules, finish, and step away.
 
 *Part 3 · For parents, coming later.* Guides for parents are on the way.
 
+{{< button text="Coming Soon" >}}
+
 ---
 
 ## Built for the mind, not screen time.
