@@ -1,0 +1,21 @@
+{{- /* ThinkFirst download buttons. The links below are v0.1.0; the script swaps in newer ones from downloads.json,
+which the app's release workflow updates, and counts the click as the old download page did. */ -}}
+<div id="tf-downloads">
+<p class="button-line"><a class="button" data-platform="macos-arm64" href="https://github.com/dharashah410/thinkfirst-site/releases/download/v0.1.0/ThinkFirst-app-macos-arm64-0.1.0.zip">Mac (Apple chip)</a></p>
+<p class="button-line"><a class="button" data-platform="macos-x64" href="https://github.com/dharashah410/thinkfirst-site/releases/download/v0.1.0/ThinkFirst-app-macos-x64-0.1.0.zip">Mac (Intel chip)</a></p>
+<p class="button-line"><a class="button" data-platform="windows-x64" href="https://github.com/dharashah410/thinkfirst-site/releases/download/v0.1.0/ThinkFirst-app-windows-x64-0.1.0.zip">Windows</a></p>
+</div>
+<script>
+(function(){
+  var buttons=document.querySelectorAll("#tf-downloads a[data-platform]");
+  fetch("https://dharashah410.github.io/thinkfirst-site/downloads.json").then(function(r){return r.json()}).then(function(d){
+    buttons.forEach(function(a){var e=(d.app||{})[a.dataset.platform];if(e&&e.url&&e.url.indexOf("https://github.com/dharashah410/")===0)a.href=e.url});
+  }).catch(function(){});
+  // Public (publishable) values: they only allow adding a row to the download count.
+  var url="https://rzmbnvajumrbgogffiel.supabase.co",key="sb_publishable_jElpLrSjvW89KqqIPXU29Q_NtqdZfsc";
+  buttons.forEach(function(a){a.addEventListener("click",function(){
+    if(location.hostname!=="narishakti.in")return;
+    fetch(url+"/rest/v1/downloads",{method:"POST",keepalive:true,headers:{apikey:key,"content-type":"application/json",prefer:"return=minimal"},body:JSON.stringify({variant:"app",platform:a.dataset.platform})}).catch(function(){});
+  })});
+})();
+</script>

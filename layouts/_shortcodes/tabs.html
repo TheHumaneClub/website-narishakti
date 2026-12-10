@@ -1,0 +1,33 @@
+{{- /* Tabs: each "#### Label" heading inside becomes a tab, and what follows it is that tab's panel.
+Without JavaScript every panel shows under its heading, so readers and agents still get all of it. */ -}}
+{{- $id := printf "tabs-%d" .Ordinal -}}
+<div class="tabs" id="{{ $id }}">
+
+{{ .Inner }}
+
+</div>
+<script>
+(function(){
+  var box=document.getElementById("{{ $id }}"),list=document.createElement("div"),tabs=[],panels=[];
+  list.className="tab-list";list.setAttribute("role","tablist");
+  Array.prototype.slice.call(box.children).forEach(function(el){
+    if(el.tagName==="H4"){
+      var n=tabs.length,t=document.createElement("button"),p=document.createElement("div");
+      t.type="button";t.textContent=el.textContent;t.id=box.id+"-tab-"+n;t.setAttribute("role","tab");
+      p.id=box.id+"-panel-"+n;p.setAttribute("role","tabpanel");p.setAttribute("aria-labelledby",t.id);
+      t.setAttribute("aria-controls",p.id);tabs.push(t);panels.push(p);list.appendChild(t);el.remove();
+    }else if(panels.length){panels[panels.length-1].appendChild(el)}
+  });
+  if(!tabs.length)return;
+  box.appendChild(list);panels.forEach(function(p){box.appendChild(p)});
+  function show(n){tabs.forEach(function(t,i){t.setAttribute("aria-selected",i===n);t.tabIndex=i===n?0:-1;panels[i].hidden=i!==n})}
+  tabs.forEach(function(t,i){
+    t.addEventListener("click",function(){show(i)});
+    t.addEventListener("keydown",function(e){
+      var step=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(!step)return;
+      var n=(i+step+tabs.length)%tabs.length;show(n);tabs[n].focus();e.preventDefault();
+    });
+  });
+  show(0);
+})();
+</script>

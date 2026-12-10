@@ -1,0 +1,42 @@
+{{- /* Reading layout for the ThinkFirst pages only, matching the old ThinkFirst site: a narrow column,
+larger body text, large headings and a centred main page. Colours and header stay NariShakti's. */ -}}
+<style>
+main article{max-width:720px;margin-left:auto;margin-right:auto;font-size:17px;line-height:1.65}
+main article h1,main article h2,main article h3{font-weight:900;text-wrap:balance}
+main article h1{font-size:clamp(38px,5.2vw,60px);line-height:1.06;letter-spacing:-.04em;margin:0 0 20px}
+main article h2{font-size:clamp(28px,3.4vw,40px);line-height:1.12;letter-spacing:-.033em;margin-bottom:16px}
+main article h3,main article h4{font-size:18px;line-height:1.35}
+main article h3{letter-spacing:-.03em}
+main article>hr{margin-top:64px;margin-bottom:64px}
+main article .column.bordered{font-size:15.5px;padding:22px}
+main article .column.bordered>p:first-child>img:only-child{width:calc(100% + 44px);margin:-22px -22px 0}
+main article summary{font-weight:600;cursor:pointer}
+main article details{padding:14px 0;border-bottom:1px solid var(--brightness-86)}
+main article img{max-width:100%;height:auto}
+/* Main page: centred, with cards, lists, the letter and questions kept left-aligned for reading */
+main article.untitled{text-align:center}
+main article.untitled :is(.columns,ul,ol,details,.letter){text-align:left}
+main article.untitled>h1+p{font-size:19.5px;line-height:1.6;text-wrap:balance}
+main article.untitled>.button-line{display:inline-block;margin:8px 6px}
+main article.untitled>h4{margin-top:40px}
+/* Screenshot tabs */
+main article .tabs{margin-top:40px}
+main article .tab-list{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;border-bottom:1px solid var(--brightness-86);margin-bottom:20px}
+main article .tab-list button{font:inherit;font-size:15.5px;font-weight:600;color:var(--text);background:none;border:0;border-bottom:3px solid transparent;padding:10px 2px;cursor:pointer}
+main article .tab-list button[aria-selected="true"]{border-bottom-color:var(--primary-main);color:var(--primary-main)}
+/* Study bar chart */
+main article .study{text-align:left;margin:48px 0;padding-top:24px;border-top:1px solid var(--brightness-86)}
+main article .study h4{margin:0 0 20px;font-size:16px}
+main article .study ul{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+main article .study li{display:grid;grid-template-columns:220px minmax(0,1fr) 170px;align-items:center;gap:16px;margin:0;font-size:14.5px}
+main article .study-name{font-weight:600}
+main article .study-track{display:block;height:10px;border-radius:999px;background:#0f172a12;overflow:hidden}
+main article .study-fill{display:block;height:100%;border-radius:999px}
+main article .study-fill.drop{width:62%;background:linear-gradient(90deg,#f59e0b,#dc2626)}
+main article .study-fill.intact{width:92%;background:linear-gradient(90deg,#34d399,#15803d)}
+main article .study-result{font-weight:700;text-align:right}
+main article .study-note{margin:18px 0 0;font-size:13.5px;color:#64748b}
+main article .study-note a{color:inherit;text-decoration:underline}
+@media(max-width:700px){main article .study li{grid-template-columns:1fr;gap:6px}main article .study-result{text-align:left}}
+main article.untitled>h3{font-size:clamp(22px,2.8vw,28px);line-height:1.3;margin:48px 0 16px;text-wrap:balance}
+</style>

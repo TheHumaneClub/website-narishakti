@@ -428,15 +428,12 @@ menus:
       name: "Notes"
       url: "/health/evergreen-notes/"
   header:
+    - id: 90001
+      name: "ThinkFirst"
+      url: "/think-first/"
     - id: 15623
       name: "Books"
       url: "/books/"
-    - id: 15263
-      name: "Parenting"
-      url: "/parenting/"
-    - id: 15251
-      name: "Health"
-      url: "/health/"
     - id: 15262
       name: "Sabi's Blog"
       url: "/sabi/"
