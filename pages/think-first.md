@@ -231,6 +231,8 @@ I couldn’t ban AI, so I built a place where she can use it within boundaries I
 
 ## Questions parents ask first. {#faq}
 
+{{% faq %}}
+
 {{% details summary="What situations can I set rules for?" %}}
 
 Three, each with your own rules. You can change the rules later.
@@ -306,6 +308,8 @@ Yes. You can review and tighten rules at any time. Loosening rules requires your
 You can delete all your data from Settings within the app, then uninstall ThinkFirst from your computer.
 
 {{% /details %}}
+
+{{% /faq %}}
 
 ---
 
