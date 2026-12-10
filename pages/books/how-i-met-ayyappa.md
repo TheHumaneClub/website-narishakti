@@ -16,13 +16,13 @@ hide_title: true
 
 # How I Met *Ayyappa* (And Other Adventures)
 
-*A Travelogue by an 8-Year-Old Gujarati Girl: From Delhi to the Sacred Hills of Sabarimala, Kerala*.
-
 ---
 
 By **Sabi Parikh**, age 8
 
-{{< order-book explore="#about-this-book" >}}
+A Travelogue by an 8-Year-Old Gujarati Girl: From Delhi to the Sacred Hills of Sabarimala, Kerala.
+
+{{< order-book price="300" explore="#about-this-book" >}}
 
 [Also on Amazon](https://www.amazon.in/How-Met-Ayyappa-Other-Adventures-ebook/dp/B0FLQQF1C5)
 
@@ -54,6 +54,7 @@ From train forts and coconut mishaps to temple rituals, river swims, and midnigh
 |-----------------------|--------------|
 | **FORMAT**            | Travelogue   |
 | **FOR AGES**          | 5-12 years   |
+| **PRICE** | ₹300 + shipping |
 | **AVAILABLE ON**      | Amazon India |
 
 {{% /column %}}

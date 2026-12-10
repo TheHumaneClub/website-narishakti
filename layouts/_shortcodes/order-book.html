@@ -1,6 +1,15 @@
 {{- /* "Order a printed copy" goes to the contact page, with the order email in small text underneath.
-The address is params.order_email in hugo.toml. explore="#anchor" adds an "Explore the Book" button on the same line. */ -}}
+The address is params.order_email in hugo.toml. explore="#anchor" adds an "Explore the Book" button on the same line.
+price="300" turns it into a buy box, as bookshops do: price, buttons and ordering details together in one tinted panel. */ -}}
 {{- $to := site.Params.order_email -}}
 {{- if not $to }}{{ errorf "order-book: set params.order_email in hugo.toml" }}{{ end -}}
+{{- $price := .Get "price" -}}
+{{- with $price }}<div style="margin:20px 0 16px;padding:20px;border:1px solid #0f172a1f;border-radius:16px;background:#0f172a06">
+<p style="margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#64748b">Printed book</p>
+<p style="display:flex;align-items:baseline;gap:8px;margin:0 0 16px;line-height:1.1"><span style="font-family:var(--brand-header-font);font-size:40px;font-weight:800;letter-spacing:-.02em">₹{{ . }}</span><span style="font-size:15px;color:#64748b">+ shipping</span></p>
+{{ end -}}
 <p style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px"><a class="button plausible-event-name=Book+Order" href="/contact-us/">Order a printed copy →</a>{{ with .Get "explore" }}<a class="button outline" href="{{ . }}">Explore the Book ↓</a>{{ end }}</p>
-<p><small>To order, email <a href="mailto:{{ $to }}">{{ $to }}</a></small></p>
+<p style="margin-bottom:{{ if $price }}0{{ else }}16px{{ end }}"><small>To order, email <a href="mailto:{{ $to }}">{{ $to }}</a></small></p>
+{{- if $price }}
+</div>
+{{- end -}}

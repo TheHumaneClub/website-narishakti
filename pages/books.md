@@ -13,10 +13,6 @@ hide_title: true
 
 # Books
 
-# *written from experience*
-
----
-
 {{% columns %}}
 
 {{% column width="20" %}}
@@ -34,6 +30,8 @@ hide_title: true
 ### Scientific Thinking for Pre-Teens
 
 *Six Habits of Thinking, Tried and Tested by a 10-Year-Old*
+
+{{< price "500" >}}
 
 ---
 
@@ -61,9 +59,11 @@ hide_title: true
 
 *11 Short Stories on Thinking Clearly by a 9-Year-Old.*
 
+{{< price "300" >}}
+
 ---
 
-{{< button url="/books/computational-thinking-for-pre-teens/" text="Read it online →" >}}
+{{< button url="/books/computational-thinking-for-pre-teens/" text="See the book →" >}}
 
 {{< button url="https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/" text="Buy the book" style="outline" >}}
 
@@ -89,9 +89,11 @@ hide_title: true
 
 A Sabarimala Travelogue by an 8-Year-Old Gujarati Girl.
 
+{{< price "300" >}}
+
 ---
 
-{{< button url="/books/how-i-met-ayyappa/" text="Read it online →" >}}
+{{< button url="/books/how-i-met-ayyappa/" text="See the book →" >}}
 
 {{< button url="https://www.amazon.in/How-Met-Ayyappa-Other-Adventures-ebook/dp/B0FLQQF1C5/" text="Buy the book" style="outline" >}}
 

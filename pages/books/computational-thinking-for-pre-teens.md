@@ -15,17 +15,15 @@ hide_title: true
 
 {{% column width="50" %}}
 
-# Computational <br>Thinking for<br>*Pre-Teens*
-
-*Eleven short stories on growing up* *and thinking clearly.*
+# Computational Thinking for *Pre-Teens*
 
 ---
 
 By **Sabi Parikh**, age 9
 
-A child's honest account of what it means to think computationally, told through the situations she actually encountered.
+Eleven short stories on growing up and thinking clearly. A child's honest account of what it means to think computationally, told through the situations she actually encountered.
 
-{{< order-book explore="#about-this-book" >}}
+{{< order-book price="300" explore="#about-this-book" >}}
 
 [Also on Amazon](https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/)
 
@@ -57,6 +55,7 @@ Each of the eleven stories maps a specific concept: sequencing, debugging, abstr
 |----|----|
 | **FORMAT** | Short Stories |
 | **FOR AGES** | 8-12 years |
+| **PRICE** | ₹300 + shipping |
 | **COMPANION** | [**Parent's Guide**](/books/how-parents-can-teach-computational-thinking-to-pre-teens/ "Parent's Guide") |
 
 {{% /column %}}

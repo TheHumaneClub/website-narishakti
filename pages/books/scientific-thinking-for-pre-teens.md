@@ -16,17 +16,15 @@ hide_title: true
 
 {{% column width="50" %}}
 
-# Scientific <br>Thinking for<br>*Pre-Teens*
-
-*Six habits of thinking,* *tried and tested by a 10-year-old.*
+# Scientific Thinking for *Pre-Teens*
 
 ---
 
 By **Sabi Parikh**, age 10
 
-Can Yami find out who The Gatekeeper actually is? A story about observing, questioning, testing and recording, written by a child who tried it all herself.
+Six habits of thinking, tried and tested by a 10-year-old. Can Yami find out who The Gatekeeper actually is? A story about observing, questioning, testing and recording, written by a child who tried it all herself.
 
-{{< order-book explore="#about-this-book" >}}
+{{< order-book price="500" explore="#about-this-book" >}}
 
 [Also on Amazon](https://www.amazon.in/Scientific-Thinking-Pre-Teens-Habits-10-Year-Old-ebook/dp/B0HHVYTS6R/)
 
@@ -58,6 +56,7 @@ Sabi did the observing, questioning, testing and recording herself, in a paper j
 |----|----|
 | **FORMAT** | Illustrated Story |
 | **FOR AGES** | 8-12 years |
+| **PRICE** | ₹500 + shipping |
 
 {{% /column %}}
 
