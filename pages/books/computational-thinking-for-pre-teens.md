@@ -25,9 +25,9 @@ By **Sabi Parikh**, age 9
 
 A child's honest account of what it means to think computationally, told through the situations she actually encountered.
 
-{{< button url="https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/" text="Buy the Book →" >}}
+{{< order-book explore="#about-this-book" >}}
 
-{{< button url="#explore-toc" text="Explore the Book ↓" style="outline" >}}
+[Also on Amazon](https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/)
 
 {{% /column %}}
 

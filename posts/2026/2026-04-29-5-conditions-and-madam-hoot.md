@@ -5,6 +5,7 @@ lastmod: "2026-04-29T14:27:34+05:30"
 slug: "5-conditions-and-madam-hoot"
 url: "/5-conditions-and-madam-hoot/15414/"
 wp_id: 15414
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]

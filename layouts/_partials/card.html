@@ -1,0 +1,2 @@
+{{- /* Overrides the theme's card.html: a locked chapter is greyed out and marked with a padlock. */ -}}
+<a class="card-link" href="{{ .RelPermalink }}"{{ if .Params.locked }} style="opacity:.5;filter:grayscale(1)"{{ end }}>{{ with .Params.image }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}<span>{{ if .Params.locked }}🔒 {{ end }}{{ .Title }}</span>{{ if eq .Type "posts" }}<small>{{ .Date.Format "Jan 2, 2006" }}</small>{{ end }}{{ if not .Params.locked }}{{ with .Params.excerpt }}<em>{{ . | truncate 220 }}</em>{{ end }}{{ end }}</a>

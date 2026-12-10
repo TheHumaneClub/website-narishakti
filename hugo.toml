@@ -10,6 +10,8 @@ themesDir = "themes"
 # Plausible analytics: the script name from the snippet Plausible gives you.
 [params]
 plausible = "pa-nfapYTEFzy5KDzY9avd9r"
+# Printed book orders are emailed here (the "Order a printed copy" button).
+order_email = "dharashah410@humane.club"
 
 # Hugo does not take markup settings from a theme, so every site repeats these two.
 [markup.goldmark.parser.attribute]

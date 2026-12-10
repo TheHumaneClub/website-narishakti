@@ -5,6 +5,7 @@ lastmod: "2026-04-29T14:37:05+05:30"
 slug: "8-decomposition-and-lunas-treehouse"
 url: "/8-decomposition-and-lunas-treehouse/15421/"
 wp_id: 15421
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens", "uncategorized"]

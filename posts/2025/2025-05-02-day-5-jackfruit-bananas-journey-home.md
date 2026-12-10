@@ -5,6 +5,8 @@ lastmod: "2026-04-30T15:00:22+05:30"
 slug: "day-5-jackfruit-bananas-journey-home"
 url: "/day-5-jackfruit-bananas-journey-home/15578/"
 wp_id: 15578
+locked: true
+summary: "The last day of the pilgrimage. Read the rest in the printed book."
 type: "posts"
 author: "sabi-parrikh"
 categories: ["how-i-met-ayyappa"]

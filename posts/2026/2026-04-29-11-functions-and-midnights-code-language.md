@@ -5,6 +5,7 @@ lastmod: "2026-04-29T14:56:58+05:30"
 slug: "11-functions-and-midnights-code-language"
 url: "/11-functions-and-midnights-code-language/15427/"
 wp_id: 15427
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]

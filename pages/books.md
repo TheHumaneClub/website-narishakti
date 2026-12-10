@@ -37,7 +37,7 @@ hide_title: true
 
 ---
 
-{{< button url="https://www.amazon.in/dp/B0HHVYTS6R/" text="Buy the book →" >}}
+{{< button url="/books/scientific-thinking-for-pre-teens/" text="See the book →" >}}
 
 {{% /column %}}
 

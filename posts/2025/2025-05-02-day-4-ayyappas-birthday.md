@@ -5,6 +5,7 @@ lastmod: "2026-04-30T14:53:48+05:30"
 slug: "day-4-ayyappas-birthday"
 url: "/day-4-ayyappas-birthday/15559/"
 wp_id: 15559
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["how-i-met-ayyappa"]

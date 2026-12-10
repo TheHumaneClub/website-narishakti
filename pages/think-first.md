@@ -99,7 +99,7 @@ ThinkFirst works in two halves: Thinking Books for thinking on their own, and th
 
 Written at age 9. Eleven short stories on growing up and thinking clearly.
 
-[Inside this book →](https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/)
+[Inside this book →](/books/computational-thinking-for-pre-teens/)
 
 {{% /column %}}
 
@@ -111,7 +111,7 @@ Written at age 9. Eleven short stories on growing up and thinking clearly.
 
 Written at age 10. Six habits: observe, question, test and record.
 
-[Inside this book →](https://www.amazon.in/Scientific-Thinking-Pre-Teens-Habits-10-Year-Old-ebook/dp/B0HHVYTS6R/)
+[Inside this book →](/books/scientific-thinking-for-pre-teens/)
 
 {{% /column %}}
 

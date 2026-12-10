@@ -5,6 +5,7 @@ lastmod: "2026-04-29T14:33:12+05:30"
 slug: "7-debugging-and-pokeys-bridge"
 url: "/7-debugging-and-pokeys-bridge/15418/"
 wp_id: 15418
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]

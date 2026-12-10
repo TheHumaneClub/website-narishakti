@@ -1,0 +1,13 @@
+{{- /* Overrides the theme's content.html. A page's body, used by the web page and by every machine-readable copy
+(index.md, llms-full.txt, content.json), so a chapter marked "locked: true" is cut short in all of them:
+only its first two paragraphs are published, faded, followed by a box asking people to order the printed book.
+[[path|words]] links from Obsidian keep only the words, as in the theme. */ -}}
+{{- $html := .Content | replaceRE `\[\[[^\]|]*(?:\||%7[cC])([^\]]*)\]\]` "$1" | replaceRE `\[\[([^\]]*)\]\]` "$1" -}}
+{{- if .Params.locked -}}
+  {{- $opening := slice -}}
+  {{- range findRE `(?s)<p[^>]*>.*?</p>` $html -}}
+    {{- if and (lt (len $opening) 2) (strings.TrimSpace (. | plainify | htmlUnescape)) }}{{ $opening = $opening | append . }}{{ end -}}
+  {{- end -}}
+  {{- $html = printf "<div class=\"locked-preview\">%s</div>\n%s" (delimit $opening "\n") (partial "locked-box.html" .) -}}
+{{- end -}}
+{{- return ($html | safeHTML) -}}

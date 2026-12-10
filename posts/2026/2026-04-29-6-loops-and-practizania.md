@@ -5,6 +5,7 @@ lastmod: "2026-04-29T14:29:46+05:30"
 slug: "6-loops-and-practizania"
 url: "/6-loops-and-practizania/15416/"
 wp_id: 15416
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]

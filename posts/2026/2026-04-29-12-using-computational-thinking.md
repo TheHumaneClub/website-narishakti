@@ -5,6 +5,7 @@ lastmod: "2026-04-29T14:57:57+05:30"
 slug: "12-using-computational-thinking"
 url: "/12-using-computational-thinking/15429/"
 wp_id: 15429
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]

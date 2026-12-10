@@ -5,6 +5,7 @@ lastmod: "2026-04-29T14:11:43+05:30"
 slug: "3-categorisation-and-the-friend-problem"
 url: "/3-categorisation-and-the-friend-problem/15408/"
 wp_id: 15408
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]

@@ -1,0 +1,6 @@
+{{- /* "Order a printed copy" goes to the contact page, with the order email in small text underneath.
+The address is params.order_email in hugo.toml. explore="#anchor" adds an "Explore the Book" button on the same line. */ -}}
+{{- $to := site.Params.order_email -}}
+{{- if not $to }}{{ errorf "order-book: set params.order_email in hugo.toml" }}{{ end -}}
+<p style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px"><a class="button plausible-event-name=Book+Order" href="/contact-us/">Order a printed copy →</a>{{ with .Get "explore" }}<a class="button outline" href="{{ . }}">Explore the Book ↓</a>{{ end }}</p>
+<p><small>To order, email <a href="mailto:{{ $to }}">{{ $to }}</a></small></p>

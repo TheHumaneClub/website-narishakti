@@ -5,6 +5,7 @@ lastmod: "2026-04-30T14:59:06+05:30"
 slug: "day-3-tribal-dances-pamba-sabrimala-trek"
 url: "/day-3-tribal-dances-pamba-sabrimala-trek/15540/"
 wp_id: 15540
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["how-i-met-ayyappa"]

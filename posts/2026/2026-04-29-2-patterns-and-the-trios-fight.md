@@ -5,6 +5,7 @@ lastmod: "2026-04-29T14:07:38+05:30"
 slug: "2-patterns-and-the-trios-fight"
 url: "/2-patterns-and-the-trios-fight/15406/"
 wp_id: 15406
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]

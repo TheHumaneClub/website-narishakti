@@ -22,9 +22,9 @@ hide_title: true
 
 By **Sabi Parikh**, age 8
 
-{{< button url="https://www.amazon.in/How-Met-Ayyappa-Other-Adventures-ebook/dp/B0FLQQF1C5" text="Buy the Book →" >}}
+{{< order-book explore="#about-this-book" >}}
 
-{{< button url="#explore-toc" text="Explore the Book ↓" style="outline" >}}
+[Also on Amazon](https://www.amazon.in/How-Met-Ayyappa-Other-Adventures-ebook/dp/B0FLQQF1C5)
 
 {{% /column %}}
 

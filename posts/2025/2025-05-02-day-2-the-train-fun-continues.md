@@ -5,6 +5,7 @@ lastmod: "2026-04-30T15:02:45+05:30"
 slug: "day-2-the-train-fun-continues"
 url: "/day-2-the-train-fun-continues/15529/"
 wp_id: 15529
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["how-i-met-ayyappa"]

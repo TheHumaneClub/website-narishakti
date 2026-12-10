@@ -5,6 +5,7 @@ lastmod: "2026-04-29T14:52:43+05:30"
 slug: "10-variables-and-tetus-bewildering-day"
 url: "/10-variables-and-tetus-bewildering-day/15425/"
 wp_id: 15425
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]

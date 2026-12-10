@@ -5,6 +5,7 @@ lastmod: "2026-04-29T14:24:19+05:30"
 slug: "4-cause-effect-and-the-argument-with-sammy"
 url: "/4-cause-effect-and-the-argument-with-sammy/15412/"
 wp_id: 15412
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]

@@ -5,6 +5,7 @@ lastmod: "2026-04-29T14:47:25+05:30"
 slug: "9-abstraction-and-the-story-that-lost-everyone"
 url: "/9-abstraction-and-the-story-that-lost-everyone/15423/"
 wp_id: 15423
+locked: true
 type: "posts"
 author: "sabi-parrikh"
 categories: ["computational-thinking-for-pre-teens"]
