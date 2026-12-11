@@ -15,3 +15,6 @@ header.site nav a[href="/think-first/download/"]:hover{opacity:.9;color:#fff}
 /* A small grey aside, such as the note under the details table on a guide. */
 .side-note{font-size:.85rem;line-height:1.6;color:#6e6e73;margin-top:16px}
 .side-note a{color:inherit;text-decoration:underline}
+
+/* Cards side by side are all the same height. */
+.columns>.column>.box.card:only-child{height:100%;box-sizing:border-box;margin:0}

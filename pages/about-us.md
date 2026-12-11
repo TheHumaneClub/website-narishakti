@@ -20,23 +20,21 @@ hide_title: "true"
 ---
 {{% columns %}}
 
-{{% column width="45" eyebrow="true" %}}
+{{% column width="60" eyebrow="true" %}}
 
 # About Us
 
 Hi, I am Dhara Shah. I live in Delhi with my husband Ritvvij and our two daughters, Sabi and Vasuda.
 
-I've spent my career building things. First Pykih, a data visualisation agency that helped organisations find clarity in complex information. Now [Humane Club](https://humane.club/), a product company that builds elegant, self-sustaining websites for think tanks, academics, media, and businesses who want to do their life's work without agency fatigue.
+I’ve spent my career building things. First Pykih, a data visualisation agency that helped organisations find clarity in complex information. Now [Humane Club](https://humane.club/), where we build calm, self-sustaining websites for think tanks, academics, media, and businesses who want to do their life’s work without agency fatigue.
 
-Both built on the same conviction: that structure, when designed well, creates freedom rather than constraint. The companies are evidence of that belief. So is this site.
+Both were built on one conviction: structure, when designed well, creates freedom rather than constraint.
 
-That conviction followed me home. Into how we raise children, how we eat, how we run home, how we think about money. I can't help looking for the system underneath things, even when it would be easier not to.
-
-NariShakti is where I document that conviction in its most humane form.
+NariShakti is where I bring that conviction to family life: building calm, practical tools, systems and resources for families. What starts as something we test and document at home becomes something other families can actually use.
 
 {{% /column %}}
 
-{{% column width="55" %}}
+{{% column width="40" %}}
 
 ![](/media/2026/04/family-1-edited.webp)
 
@@ -46,70 +44,51 @@ NariShakti is where I document that conviction in its most humane form.
 
 ---
 
-## Systems thinking and Indic lens applied to family life
+## Starting with ThinkFirst
 
-*NariShakti is a personal field record.*
-
-*A living knowledge base built from one family's attempt to treat the household as a system. Raising children with intention. Running a home without losing the best hours of the day to invisible mental labour. Making financial decisions that hold up a decade later.* *And doing all of it through an Indic lens: not as nostalgia, but as a body of knowledge worth understanding, testing, and passing down intact.*
-
----
-## What lives here
+Right now, that work lives in one ecosystem built to help children think before they use AI.
 
 {{% columns %}}
 
 {{% column %}}
 
-#### 👫 Parenting
+{{% card %}}
 
-Documented responses to real challenges we faced while raising our children. Start with the skill or the age that's most relevant to you.
+#### ThinkFirst App
 
-{{% /column %}}
+Our first family app, holding your rules when your child uses AI, so the thinking stays theirs.
 
-{{% column %}}
-
-#### 🍜 Health
-
-How our family eats, moves, and recovers. For children and adults equally.
+{{% /card %}}
 
 {{% /column %}}
 
 {{% column %}}
 
-#### 🏠 Home OS
+{{% card %}}
 
-The operational infrastructure of family life. If it lives only in your head, it will cost you every single day.
+#### Thinking Books
+
+Short books written by kids, for kids to practise reasoning away from screens first.
+
+{{% /card %}}
+
+{{% /column %}}
+
+{{% column %}}
+
+{{% card %}}
+
+#### Parent Guides
+
+Home playbooks with screen-free activities and AI prompts to try together.
+
+{{% /card %}}
 
 {{% /column %}}
 
 {{% /columns %}}
 
-{{% columns %}}
-
-{{% column %}}
-
-#### 💰 Wealth
-
-The financial architecture of a family and long-horizon decisions for people who build wealth rather than just accumulate it.
-
-{{% /column %}}
-
-{{% column %}}
-
-#### 👩🏻‍💻 Work
-
-Building Humane Club alongside raising two daughters. The specific texture of founder life as a woman in India.
-
-{{% /column %}}
-
-{{% column %}}
-
-#### 🤰🏻Pregnancy
-
-From conception through the first year: prenatal care, postpartum recovery, breastfeeding, weaning, and how we navigated all of it.
-
-{{% /column %}}
-
-{{% /columns %}}
+*Over time, NariShakti will grow into a series of calm tools for families. You can also read my earlier notes on parenting, health, and home systems in the [Blog](/blog/).*
 
 ---
 
@@ -121,16 +100,13 @@ From conception through the first year: prenatal care, postpartum recovery, brea
 
 ## Who is it for
 
-Working professionals who want to bring structure and clarity in their family life. Who want to see how someone else actually thinks, not just what they concluded. Who approach family life the way they'd approach a hard professional problem, with genuine curiosity, a tolerance for being wrong in public, and a bias toward writing things down so they compound over time.
+Parents, who want less noise and better systems. Who don’t want fear-mongering about new technology, or productivity hype about home life, just honest tools and documented thinking from one family figuring it out in public.
 
-That reader will find this worth their time.
+Everything here is something we actually tried, questioned, got wrong in places, and refined until it held up in real life.
 
-Everything here is something we actually did, questioned, and documented.
-
-The discipline is consistent. The domains are beautifully, chaotically human.
+If you try ThinkFirst, read one of Sabi’s books, or adapt one of our home systems, I’d love to hear how it works for your family. Write to me at [dharashah410@humane.club](mailto:dharashah410@humane.club)
 
 Welcome. 🥂
-
 
 {{% /column %}}
 

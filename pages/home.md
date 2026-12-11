@@ -24,7 +24,7 @@ ThinkFirst pairs Thinking Books that build the habit offline with a calm AI app 
 
 {{< button url="#books" text="See the Thinking Books →" style="outline" >}}
 
-Free app · Works with your own ChatGPT · 10 min to set up · Ages 9–18 · Mac & Windows
+Works with your own ChatGPT · 10 min to set up · Ages 9–18 · Mac & Windows
 
 {{% tabs %}}
 
