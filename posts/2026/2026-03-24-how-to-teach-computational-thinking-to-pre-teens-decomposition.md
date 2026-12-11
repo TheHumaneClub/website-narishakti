@@ -5,7 +5,6 @@ lastmod: "2026-06-05T15:14:42+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-decomposition"
 url: "/how-to-teach-computational-thinking-to-pre-teens-decomposition/15199/"
 wp_id: 15199
-draft: true
 type: "posts"
 author: "dhara-shah"
 categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]

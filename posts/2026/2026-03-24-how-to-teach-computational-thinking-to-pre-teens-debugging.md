@@ -5,7 +5,6 @@ lastmod: "2026-06-05T15:17:22+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-debugging"
 url: "/how-to-teach-computational-thinking-to-pre-teens-debugging/15198/"
 wp_id: 15198
-draft: true
 type: "posts"
 author: "dhara-shah"
 categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]

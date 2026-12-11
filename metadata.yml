@@ -433,6 +433,9 @@ menus:
     - id: 15623
       name: "Thinking Books"
       url: "/books/"
+    - id: 90003
+      name: "Parent Guides"
+      url: "/guides/"
     - id: 15262
       name: "Blog"
       url: "/blog/"

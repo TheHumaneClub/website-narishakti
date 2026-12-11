@@ -56,7 +56,7 @@ Each of the eleven stories maps a specific concept: sequencing, debugging, abstr
 | **FORMAT** | Short Stories |
 | **FOR AGES** | 8-12 years |
 | **PRICE** | ₹300 + shipping |
-| **COMPANION** | [**Parent's Guide**](/books/how-parents-can-teach-computational-thinking-to-pre-teens/ "Parent's Guide") |
+| **COMPANION** | [**Parent's Guide**](/guides/how-parents-can-teach-computational-thinking-to-pre-teens/ "Parent's Guide") |
 
 {{% /column %}}
 
