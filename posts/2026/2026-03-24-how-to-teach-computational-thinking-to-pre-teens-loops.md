@@ -1,5 +1,5 @@
 ---
-title: "7. Loops"
+title: "6. Loops"
 date: "2026-03-24T09:30:35+05:30"
 lastmod: "2026-06-05T15:12:34+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-loops"
@@ -21,37 +21,19 @@ She was two years old the first time she understood loops. She just called it "A
 
 ## Again and again
 
-A loop is an action that repeats until something stops it. She'd known this since she was two.
+A loop is an action that repeats until something stops it.
 
-When Sabi was a toddler, her grandparents had a game with her. They would hold a blanket between them, she would stand in the middle, and they would bounce her up and down inside it. She loved it with the particular intensity that toddlers reserve for things that are exactly right. Every time it stopped, she would look at them and say: "Aa papa. Aa papa. Aa papa."
+When Sabi was a toddler, her grandparents would hold a blanket between them and bounce her up and down in it. Every time they stopped, she'd say: "Aa papa. Aa papa. Aa papa." She understood the loop: keep doing it until I tell you to stop.
 
-It meant up and down. Or at least, that was what she was trying to say. What she actually understood was the loop: do this again, do it again, keep doing it until I tell you to stop.
-
-That's a loop. An action that repeats, governed by a condition that determines when it ends. The stopping condition in the blanket game was simple: she stopped asking. The loop ran until she was done.
-
-I hadn't planned to open with the Aa papa memory. It arrived while I was thinking about how to introduce the concept and I wrote it down before I could second-guess it. There is something about watching a child design a stopping condition at nine that only makes sense if you remember her at two, insisting the loop continue. The distance between those two moments is the whole series in miniature.
-
-I also showed her a recipe. Keep stirring the cake batter: not five times, not ten times, but until the right consistency is reached. The action repeats. The stopping condition is a state, not a number. You don't count the stirs. You watch for the moment the batter tells you it's ready.
-
-That distinction: loops that run a fixed number of times versus loops that run until something becomes true. That's where the concept gets interesting. And it's exactly what she built into her game without me naming it first.
+I also showed her a recipe. You stir cake batter not five times or ten times, but until it's the right consistency. Some loops run a set number of times. Others run until something becomes true. That's where it gets interesting, and she built it into her game before I'd named it.
 
 ## How she chose what to build
 
-She came to this session with two ideas.
+She came with two ideas. The first was a game about a person getting healthy through food and exercise. She thought about it for a few minutes and put it aside: she didn't know enough about nutrition, and didn't want to guess and get it wrong. I hadn't prompted that.
 
-The first: a game about a person getting healthy. Starting at one weight, working toward another through food and exercise. Variables she could track, progress she could show, loops built around daily habits.
+So she went somewhere she knew. She'd spent hours on a [Math Playground](https://www.mathplayground.com/) game where a duck collects coins, builds strength and swims in tournaments. She decided to rebuild it.
 
-She thought about it for a few minutes and then put it aside. Designing food and nutrition accurately would require knowledge she didn't have. She didn't want to guess at the details and get them wrong.
-
-So she went somewhere she knew: [Math Playground](https://www.mathplayground.com/). She'd spent hours on a game there where a duck collects coins, builds strength, and competes in swimming tournaments. She knew the loop intimately from the player's side. She knew what made it satisfying, what made it hard, what the stopping conditions were.
-
-She decided to rebuild it.
-
-I was fine with that. Recognising a loop in something you've already experienced and being able to name it, design it, and implement it — that's the concept in action. It doesn't matter that the idea came from somewhere she'd played before. The thinking was entirely hers.
-
-I want to name something here that the post doesn't quite say. She put aside the healthy-person idea because she didn't want to guess at nutrition details and get them wrong. That instinct, I don't know enough about this to design it well, let me find something I do know, is exactly the instinct the design doc rule is trying to build. She did it without prompting.
-
-What she added was her own. Three stopping conditions for the duck's swimming loop: hitting an obstacle, getting eaten by a crocodile, or leaving the water to eat. She arrived at those herself, from her experience of playing similar games. She knew what should stop the loop because she'd felt it as a player.
+I was fine with that, because what she added was her own: three things that stop the duck swimming. It hits an obstacle, a crocodile eats it, or it gets out of the water for food.
 
 ## The design doc
 
@@ -85,17 +67,14 @@ Single HTML file. Yellow duck. Black and white river background. Mission clearly
 
 {{% /callout %}}
 
-Look at the loop she designed. The duck cannot stop swimming. There is no pause, no rest, no moment where the loop simply waits. It runs until one of three things becomes true: obstacle hit, crocodile encounter, water exit. Three distinct stopping conditions, each one emerging from her experience of playing the game from the other side.
-
-She didn't name them as stopping conditions. She just knew, from having been a player, what should end the loop. That knowledge came from thousands of repetitions of "Aa papa", from years of playing games and understanding intuitively what makes a loop feel right when it runs and satisfying when it stops.
+The duck cannot stop swimming until one of those three things happens. She didn't call them stopping conditions. She just knew, from years as a player, what should end the loop.
 
 ## Design → Build → Ship
 
-She knew exactly what she was building before she opened ChatGPT.
+She knew exactly what she was building before she opened ChatGPT, and it showed. This was the most ambitious game so far, with arrow keys, tournaments, obstacles, food and fifteen levels, and it came together without the false starts of earlier sessions.
 
-That clarity showed in the output. The build went smoothly. The most technically ambitious game in the series so far, with arrow key movement, tournament mode, obstacle generation, a food system, and level progression to fifteen. It came together without the false starts and frustration of earlier sessions.
-
-When you know the thing you're building from the inside, when you've been a player of it, when you understand why each element exists, the brief writes itself. The prompt was precise because the thinking was precise. The output reflected that directly.
+**For parents, the boundary that mattered:** she knew what she was building, including what would stop the loop, before ChatGPT was opened. If your child can't yet say what repeats and what ends it, keep the AI closed a little longer. Otherwise it will decide for them.
+{.parent-note}
 
 ![](/media/2026/03/TheDuckChampion-ezgif.com-optimize.webp)
 
@@ -103,57 +82,29 @@ When you know the thing you're building from the inside, when you've been a play
 
 ## What this is actually building
 
-The "Aa papa" detail is the one I keep coming back to.
+At two, she knew she wanted something to keep happening, and that she decided when it stopped. Seven years later she designed a duck that swims until something stops it.
 
-She was two. She didn't know what a loop was. She had no vocabulary for repetition as a computational concept. But she understood, at two years old, that the thing she wanted was the thing to keep happening and that she was the one who decided when it stopped.
-
-That instinct: I want this to continue, I will tell you when I'm done, is the same instinct she used to design the duck's swimming loop seven years later. The duck cannot stop until something stops it. The loop runs because it should run. The stopping conditions exist because every loop needs them, and she knew what they should be because she's been a player long enough to feel when a loop ends correctly and when it doesn't.
-
-Loops are everywhere once you start looking. The cake batter stirred until it's ready. The duck swimming until it isn't. A child jumping in a blanket until she decides she's done. The concept isn't new to her. The name is.
-
-What this session built was the ability to design a loop deliberately: to ask, before building: what is the action that repeats, and what is the condition that ends it? Those two questions, answered precisely, are the difference between a loop that works and a loop that runs forever or stops too soon.
-
-She's been asking those questions since she was two. She just didn't know that's what she was doing.
+What this session added was doing it on purpose, by asking two questions before building: what repeats, and what ends it? Get those right and your loop won't run forever or stop too soon.
 
 Loops is where the "Aa papa" finally had a name. ⚡️
 
-What I understand now: the Aa papa memory isn't just a charming detail. It's evidence that the instinct for loops is not taught. It's developed through years of being a player, a participant, someone who has lived inside loops and felt when they work and when they don't.
-
-## What's next
-
-She didn't wait for me to tell her.
-
-The moment the duck game was done she looked up and asked: what's next? Not in the way she'd asked after day one: curious, cautious, still finding her footing in the series. This was impatient. She'd built six games. She knew the pattern now. She wanted to keep going.
-
-I told her, debugging.
-
-She already knew what it meant. She'd been debugging since the construction game, since the pattern game's friend found two bugs, since the categorisation game's Play Again button refused to work. She'd been doing it all along.
-
-What she hadn't done was do it deliberately. As the point of the session, not a side effect of building something else.
-
-And then I reminded her: after debugging comes decomposition. And after decomposition comes abstraction. And after abstraction comes variables. And after variables comes functions.
-
-And after functions, finally comes the Sherlock Holmes game.
-
-She closed the laptop and went to get her notebook.
-
 ## Your turn
 
-Use this section as a reference before and after the session. The memoir above is our story. This is the kit is for you to try.
+Use this before and after the session.
 
-#### The concept
+#### 1. Read first
 
-A loop is an action that repeats until something stops it. At 8–12 the interesting question is not what repeats but what stops it, and whether the stopping condition is a number (do this five times) or a state (do this until something becomes true). Both are loops. They feel different to design and different to experience as a player.
+Read **Loops and Practizania** together, away from the AI. It's Story 6 of Sabi's book, [Computational Thinking for Pre-Teens](/books/computational-thinking-for-pre-teens/), in the printed and Kindle editions.
 
-Your child already lives in loops. Morning routines, daily habits, games they play: all of them have repeating actions and stopping conditions. This session gives that instinct a name and asks them to design stopping conditions deliberately rather than feel them intuitively.
+#### 2. The concept & Anchor
 
-Green flag: your child articulates the stopping condition before describing the repeated action: 'it loops until...' rather than just 'it keeps going.' That ordering shows the concept has landed.
+**The concept:** a loop is an action that repeats until something stops it. What stops it can be a number (do this five times) or a state (do this until something becomes true).
 
-#### Try this
+Your child already lives in loops, like their morning routine. This session asks them to design the stopping point on purpose.
 
-Ask them to find three loops in their day. For each one: what stops it? Is it a number or a state? Then ask: what would happen if the stopping condition was never met? Let them reason through it. A loop with no stopping condition is called an infinite loop: one of the most common bugs in programming. Understanding why it's a bug is the same as understanding what a loop actually is.
+**Try this:** ask them to find three loops in their day. What stops each one, a number or a state? What if it never stopped? That's an infinite loop, one of the most common bugs in programming.
 
-#### Before the design challenge: a screen-free activity (15 minutes)
+**Before the design challenge: a screen-free activity (15 minutes)**
 
 {{% callout style="notification" %}}
 
@@ -165,7 +116,73 @@ This makes the abstract concrete: an iteration counter, a changing stopping cond
 
 {{% /callout %}}
 
-#### Going further
+#### 3. Think first
+
+Before anything is opened, your child writes these five lines on paper or in a doc:
+
+{{% callout style="bordered" %}}
+
+1. **What am I building?** A game about ______, something they've played or done many times.
+2. **What repeats?** The one action that happens again and again.
+3. **What stops it?** At least two things. For each: is it a number (after five times) or something becoming true (until you hit something)?
+4. **What changes each time round?** Energy, score, speed, level, or something of your own.
+5. **How does it end?** You win when ______. The game is over when ______.
+
+{{% /callout %}}
+
+Line 3 is where the thinking is. Ask, "What if that never happens?" and give them time.
+
+#### 4. Prompt second
+
+**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their loop. Spotting a loop that never ends is up to them.
+
+Two lines worth adding to your **Stop** list in ThinkFirst:
+
+- Deciding when my loop should stop
+- Inventing rules or levels for my game
+
+**Then build it, with you beside them.** ThinkFirst doesn't write code, so open ChatGPT or another AI tool. Your child fills in the blanks, pastes this, and adds their design underneath:
+
+{{% callout style="bordered" %}}
+
+```text
+Build a game from my design below, as a single HTML file in black and white that works on a phone.
+
+The player keeps ______ again and again. It stops only when ______. After each round, ______ changes. The player wins when ______.
+
+Use only my rules and my stopping conditions. Don't add your own. If my loop could run forever, tell me, and let me decide how to stop it. When I report a bug, fix only that bug.
+
+My design:
+```
+
+{{% /callout %}}
+
+When they test it, ask them to try every way of stopping the loop, one at a time.
+
+#### 5. Watch for
+
+**Green flags.** Resist the urge to jump in when you see these:
+
+- They say "it loops until…", not just "it keeps going".
+- They ask what happens if it never stops.
+- They spot a loop at home without being asked.
+
+**Red flags,** and what you can say:
+
+- They say "it just keeps going" and want the AI to sort out the rest. *"When should it stop? How will the game know?"*
+- They pick a topic they know little about and let the AI fill in the details. *"What's something you know really well from the inside?"*
+
+#### 6. Remix & Teach
+
+**Remix (5–10 minutes):** swap "until you crash" for "ten laps". Does the game feel different?
+
+**Teach:** ask them to explain to someone else, "What's a loop in your day, and what makes it stop?"
+
+#### 7. Beyond games
+
+When learning spellings or tables, ask them to decide when they're done first: "I'll practise until I get all ten right twice." AI can quiz them, but that decision stays theirs.
+
+**Going further**
 
 {{% callout style="notification" %}}
 

@@ -1,5 +1,5 @@
 ---
-title: "6. Conditions"
+title: "5. Conditions"
 date: "2026-03-24T10:00:08+05:30"
 lastmod: "2026-06-05T15:11:31+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-conditions"
@@ -21,29 +21,19 @@ She spent four days trying to fix a game that couldn't be fixed. The conditions 
 
 ## If this, then that. But only then.
 
-Conditions, I told her, are the decisions a system makes based on what's true at a given moment.
+Conditions are the decisions a system makes based on what's true right now.
 
-She already knew this. She'd been living inside conditions her whole life.
+She'd been living with them all her life. If her bag is packed the night before, mornings are calm. If it isn't, they aren't. If the weather is good, they go to the park. If it rains, they don't. Every game she'd built had conditions underneath it too, like the skull that appears when a robot wins.
 
-If the bag is packed the night before, mornings are calm. If it isn't, they aren't. She's experienced that consequence more times than either of us would like to admit.
+The hard part is writing a condition clearly enough that a player, who can't see inside your head, can follow it. That took days to land, and it meant throwing away a whole quest.
 
-If it's the right time of day and the weather is good, they go to the park. If it's too sunny, they don't. If it rains, they don't. Multiple conditions, all of them have to be true at the same time. Miss one and the plan changes.
-
-Every game she'd built so far had conditions running quietly underneath it. The skull when a robot wins: that's a condition. The game ending when a wrong option lands in the wrong bucket: that's a condition
-
-The interesting question about conditions isn't whether you understand them conceptually. It's whether you can write them precisely enough that a player, someone who hasn't seen the design doc and doesn't know your intentions, can follow them through to a logical outcome. A condition that makes sense to the designer and a condition that makes sense to the player are not always the same thing.
-
-That distinction took five days to land. And it required burning a quest to the ground to get there.
-
-I want to be honest about what those five days felt like from my side. It was the hardest stretch of the series to hold. She was working hard. The thinking was serious. And I kept having to say: it's still not working. That's a difficult thing to keep saying to a child who is visibly trying. The temptation to move on i.e to call it close enough and tick the box, was real.
+It was the hardest stretch of the series for me. She was working so hard, and I kept having to say, "It's still not working." I was tempted to call it close enough and move on.
 
 ## How she chose what to build
 
-She came to this session with the theme fully formed. A quest at midnight. An owl guarding a map. Dungeons with traps. Mystical books that might contain a duplicate. Competitors who rush to the spot if you make noise. A witch. A ghost. A potion that must not touch the gem.
+She arrived with the theme fully formed: a quest at midnight, with an owl guarding a map, dungeons, mystical books, rival hunters, a witch and a ghost. She'd read years of fantasy and adventure stories, and wanted to build one where your choices decide what happens.
 
-She'd been reading fantasy and adventure stories for years and had noticed, without naming it, that good stories are built on conditions. Every branch in the narrative follows from a choice the character made. She wanted to build that.
-
-She wrote a detailed document. The structure was genuinely ambitious. Here is what she had:
+Here is what she wrote:
 
 {{% callout style="bordered" %}}
 
@@ -141,42 +131,29 @@ Consequences: Pouring might send it somewhere else. Ritual takes all your time a
 
 {{% /callout %}}
 
-I read it carefully. The imagination was vivid. The world was rich. And the conditions were almost completely disconnected from the player's experience.
+The world was rich. But a player had no way to work out the right choice.
 
-Look at Level 1, Question 1. The consequence of dancing for the owl is that competitors rush to the spot which leads to a ghost haunting you. The chain requires the player to predict not just the immediate consequence of their action but a second-order consequence involving competitors they haven't met yet. There is no information in the game that would let a player reason toward this outcome. It's not a condition but a trap dressed up as a choice.
+In Level 1, dancing for the owl brings competitors rushing over, which leads to a ghost haunting you. In Level 2, playing music means competitors take the map. How would anyone know that?
 
-Look at Level 2, Question 1. Playing music causes competitors to take the map. Why? How would a player know that? The condition exists in her imagination but not in the game's logic.
+So I asked her to read one choice as the player. You've lost the map. You can search the dungeons or flip through the mystical books. You pick the books. The game ends.
 
-There was also a witch flying around in Level 2. The constraint was already in place by this point: black and white, no animations, no confetti, logic visible on its own and it was doing exactly what it was supposed to do. The witch had nowhere to hide.
-
-I pointed at one condition: if the player clicks mystical books, the game ends and asked her to read it from the player's side. You're in a dungeon. You don't have the map. Someone tells you there are two options: dungeons, slow but safe, or mystical books, faster but riskier. You choose the books.
-
-The game ends.
-
-She saw it immediately. A real condition gives the player something that follows logically from what they did. This one just stopped the game.
-
-She went back and tried to fix it.
+She saw it immediately. Nothing about your choice told you that would happen. She went back to fix it.
 
 ## Four days on a whiteboard
 
-She didn't disengage. That's the first thing worth saying. For four days she kept coming back: thinking out loud, drawing on the whiteboard, filling pages with notes and scribbles and diagrams. She was trying to untangle a game that had become too complex to reason through.
+For four days she kept coming back, thinking aloud, filling the whiteboard and pages of notes. She even tried a method from a book, *The Back of the Napkin* by Dan Roam (See, Look, Imagine, Show), to separate what the player could see from what they had to guess.
 
-She even reached for a framework she'd encountered in a book Back of the Napkin by Dan Roam (See, Look, Imagine, SHow) trying to separate what was visible in the game from what needed to be inferred and what could be designed differently. The thinking was serious and sustained.
+By then we'd moved to black and white, with no animations or confetti, so there was nothing left to look at but the logic. And the logic didn't hold. The problem was in the original idea, and no amount of effort could fix it.
 
-But the game couldn't be rescued because the foundation had a flaw that effort alone couldn't fix. The conditions were built for the story she had in her head, not for the player trying to navigate from outside it. No amount of revision would change that because the problem was in the original design decision: consequences that made sense to the designer but were invisible to the player.
-
-The constraint did exactly what it was designed to do: made the logic the only thing left to look at. And the logic didn't hold.
-
-I asked her to let it go and start something new.\
-She didn't argue. She sat quietly for a moment. Then she turned to a new page in her notebook. That moment, choosing to let go of something you've invested four days in, is not a small thing. I didn't make it smaller by commenting on it.
+I asked her to let it go and start something new. She didn't argue. She sat quietly for a moment, then turned to a new page. Letting go of four days of work is not a small thing.
 
 ## The design doc
 
 She arrived at Baby Town.
 
-When Vasuda was three months old, Sabi had written a song: *Baby is walking in the baby town.* She'd been watching a baby being managed, scheduled, soothed, fed, and kept calm for months. She knew the logic of it: the trade-offs, the timing, the sequence of decisions that determined whether a day went well or fell apart.
+When her baby sister Vasuda was three months old, Sabi wrote a song, *Baby is walking in the baby town.* She'd spent months watching a baby being fed, soothed and scheduled, so she knew what made a day go well or fall apart.
 
-She sat down and wrote it all out.
+She wrote it all out:
 
 {{% callout style="bordered" %}}
 
@@ -247,25 +224,16 @@ Consequences: Lullaby — lose 30 minutes and 10 pts. Massage — lose 10 minute
 
 {{% /callout %}}
 
-Look at the conditions in Baby Town compared to the quest. Every consequence is something a player could reason toward: bath before park means the baby gets dirty again, which costs more time. Massage is faster than a lullaby, which is faster than a bath so the most efficient choice to calm the baby is clear once you think it through. The conditions are grounded in logic the player already has access to, drawn from the real experience of managing a baby's day.
-
-The quest's conditions required the player to know things they couldn't know Eg: that dancing would alert competitors, that competitors would summon a ghost, that the ghost would haunt you. Baby Town's conditions require the player to think. That's the difference.
-
-And she built it from a song she wrote when Vasuda was three months old.
+Here, a player can reason it out. Give a bath before the park and the baby gets dirty again. The quest asked you to know things you couldn't. Baby Town asks you to think.
 
 ## Design → Build → Ship
 
-With the design doc done, she opened ChatGPT.
+Her instructions were precise and had no decoration: black and white, no robots, no confetti.
 
-The instructions were precise, minimal, and completely without decoration. Black background, White font, consequences written underneath each situation, no robots, confetti or animations. Just the logic of the game, visible on its own.
+She tested it herself and found one problem: time and energy weren't being taken away correctly after some choices. She described it, sent one correction, and it was fixed. Two prompts, no tears.
 
-She got the output she wanted cleanly.
-
-Then she tested it herself. One issue: the penalty system wasn't calculating correctly. Time and energy weren't being deducted in the right amounts after certain choices. She described the problem precisely, sent a single correction prompt, and it was fixed.
-
-Two prompts. Clean output. No tears, no blank screens, no twelve-attempt debugging sessions.
-
-The build reflected the thinking. When there is nothing decorating the logic, the logic has to hold on its own and hers did.
+**For parents, the boundary that mattered:** no decoration until the logic worked. With the witch, the confetti and the animations gone, neither of us could mistake a good-looking game for a well-thought-out one. Set that rule before your child starts, not four days in.
+{.parent-note}
 
 ![](/media/2026/03/BabyTown-ezgif.com-video-to-gif-converter.webp)
 
@@ -273,9 +241,7 @@ The build reflected the thinking. When there is nothing decorating the logic, th
 
 ## What this is actually building
 
-After Baby Town was done, I asked Sabi to write down what she thought had gone wrong with the midnight quest and what had gone differently with Baby Town.
-
-This is what she wrote:
+Afterwards, I asked Sabi to write down what had gone wrong with the Midnight Quest and what was different with Baby Town:
 
 {{% callout style="notification" %}}
 
@@ -287,37 +253,27 @@ This is what she wrote:
 
 {{% /callout %}}
 
-I don't have anything to add to it.
+I don't have anything to add. I couldn't have taught her that by explaining it. She had to build it, try to fix it, and run out of fixes.
 
-Conditions is where she learned that clarity is a design choice. Baby Town proved it. ⚡️
-
-What I understand now: I couldn't have told her what was wrong with the Midnight Quest by describing it. She had to build it, look at it under the constraint, try to fix it, and run out of fixes. That process (building something, discovering the flaw is foundational, letting it go) is one of the most valuable things in the series. It can't be taught. It has to be experienced. The four days were the lesson.
-
-## What's next
-
-Baby Town is sitting on her laptop. The Sherlock Holmes game is very close now. She has sequences, patterns, categorisation, cause and effect, and conditions. One more concept and the mystery is within reach.
-
-Next up is loops: doing something until it's done, and the precise question of what done actually means. And the moment she realised that searching for something you might not find is a loop with a very uncomfortable stopping condition.
+Conditions is where she learned that clarity is a design choice. ⚡️
 
 ## Your turn
 
-Use this section as a reference before and after the session. This is the kit for you to try.
+Use this before and after the session.
 
-#### The concept
+#### 1. Read first
 
-A condition is a decision a system makes based on what's true at a given moment. At 8–12 the interesting challenge is not whether your child understands conditions conceptually. It's whether they can write conditions that make sense to a player who hasn't seen their design doc. A condition clear to the designer is not always clear to the player.
+Read **Conditions and Madam Hoot** together, away from the AI. It's Story 5 of Sabi's book, [Computational Thinking for Pre-Teens](/books/computational-thinking-for-pre-teens/), in the printed and Kindle editions.
 
-This session may take more than one sitting. The four days in this post are not a failure. They are the process working as intended. A game whose conditions only make sense to the designer is doing exactly what it needs to do: showing the gap between what was imagined and what was built.
+#### 2. The concept & Anchor
 
-Green flag: your child reads their own conditions from the player's side without being asked. That's the hardest instinct in this session and the most valuable.
+**The concept:** a condition is a decision based on what's true right now: IF this, THEN that. The challenge is writing conditions that make sense to someone who hasn't seen your design.
 
-#### Try this
+This may take more than one sitting, and that's fine.
 
-Find a rule in the house that has a condition and ask them to find the loophole. The situation where the condition is technically met but the intended outcome is wrong. Finding the loophole is not misbehaviour. It is exactly the right kind of thinking. A child who can identify a loophole has understood that conditions need to be precise, not just present.
+**Try this:** pick a house rule and ask them to find the loophole, where the rule is followed but the point of it is missed. Then rewrite the rule together to close it.
 
-Then try to close the loophole together. Rewrite the rule so it cannot be gamed. This is harder than it sounds. Every fix tends to introduce a new edge case. That difficulty is the concept.
-
-#### Before the design challenge: a screen-free activity (15–20 minutes)
+**Before the design challenge: a screen-free activity (15–20 minutes)**
 
 {{% callout style="notification" %}}
 
@@ -329,7 +285,73 @@ This produces exactly the instinct the session needs: precision before building.
 
 {{% /callout %}}
 
-#### Going forward
+#### 3. Think first
+
+Before anything is opened, your child writes these five lines on paper or in a doc:
+
+{{% callout style="bordered" %}}
+
+1. **What am I building?** A game of choices about ______, something they know well from real life.
+2. **What are the situations?** At least four, each with two or three choices.
+3. **What follows from each choice?** Write it as IF ______, THEN ______.
+4. **Could the player have guessed it?** For each one, write what the player already knows that points to the answer.
+5. **How does it end?** You win when ______. The game is over when ______.
+
+{{% /callout %}}
+
+Line 4 is where the thinking is. Read each situation aloud and answer as the player. If you can't reason your way to it, the condition isn't ready.
+
+#### 4. Prompt second
+
+**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their conditions. Closing a loophole is still their job.
+
+Two lines worth adding to your **Stop** list in ThinkFirst:
+
+- Inventing what happens after a choice in my game
+- Writing or fixing my conditions for me
+
+**Then build it, with you beside them.** ThinkFirst doesn't write code, so open ChatGPT or another AI tool. Your child fills in the blanks, pastes this, and adds their design underneath:
+
+{{% callout style="bordered" %}}
+
+```text
+Build a game of choices from my design below, as a single HTML file in black and white that works on a phone. No animations, confetti or decorations.
+
+The player reads a situation, picks a choice and sees what follows. They win when ______. The game is over when ______.
+
+Use my situations, choices and consequences exactly as I wrote them. Don't add or shorten any. If a consequence is missing or two rules clash, ask me instead of deciding.
+
+My design:
+```
+
+{{% /callout %}}
+
+Then ask someone who hasn't seen the design to play. Each "how was I supposed to know that?" is a condition to rewrite.
+
+#### 5. Watch for
+
+**Green flags.** Resist the urge to jump in when you see these:
+
+- They read their own conditions from the player's side.
+- They find a loophole in their own rule.
+- They're willing to drop an idea that doesn't hold up.
+
+**Red flags,** and what you can say:
+
+- They ask the AI to "make it more fun" with animations. *"Let's get the choices working first. The colour can come after."*
+- They ask the AI to decide what happens after a choice. *"It's your world. What would really happen, and how would the player know?"*
+
+#### 6. Remix & Teach
+
+**Remix (5–10 minutes):** add an "unless" to one rule. IF it's park time, THEN go out, UNLESS ______. What else has to change?
+
+**Teach:** ask them to explain to someone else, "What makes a rule fair to a player who can't read your mind?"
+
+#### 7. Beyond games
+
+Before asking AI for homework help, ask them to say exactly what they want: "If I'm wrong, give me a hint, but only after I've tried." That's a condition, and writing it well is the same skill.
+
+**Going further**
 
 {{% callout style="notification" %}}
 

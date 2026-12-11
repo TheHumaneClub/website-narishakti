@@ -1,5 +1,5 @@
 ---
-title: "12. Functions"
+title: "11. Functions"
 date: "2026-03-24T07:00:42+05:30"
 lastmod: "2026-06-05T15:00:56+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-functions"
@@ -21,45 +21,23 @@ Eleven sessions. Eleven games. One game waiting in the backlog since day one. Sh
 
 ## A set of steps with a name
 
-A function is a set of steps bundled together and given a name. Instead of writing or saying the same sequence of instructions every time, you write it once, name it, and call the name whenever you need it.
+A function is a set of steps bundled together and given a name. You write it once, then just call the name.
 
-I started with her skin routine. Every morning, same steps, same order. She doesn't think through each step individually. She runs the routine. The routine is the function.
+Her morning skin routine is one. So is "clean the kitchen" in our house: fifteen tasks, but nobody needs to hear all fifteen. And so is Bu Yum, a dessert we invented with hung curd and chopped fruit. Say "Bu Yum" and the whole recipe is implied. She realised she was the one who'd named it.
 
-Then I told her about the house cleaning checklist I'd made. Clean kitchen doesn't mean one thing. It means wipe the counters, clean the stove, empty the bin, wash the dishes, mop the floor, put things back in their places. Fifteen tasks. But I don't recite all fifteen every time. I say clean kitchen and everyone knows what that means.
-
-And then the dessert we'd invented together. Hung curd, chopped fruit, a specific way of mixing it. We'd named it Bu Yum. Now when anyone in the house says Bu Yum, the whole recipe is implied. The name carries the function.
-
-She understood it immediately. But understanding a concept and knowing how to build a game around it are different things. And this was the session where that gap showed up first.
-
-Bu Yum arrived in this session as an example and it worked better than I expected. She didn't just recognise it as a function. She recognised that she was the one who'd named it. The naming had been hers. The concept gave a structure to something she'd done instinctively. This session had more of that moment than any other.
+She understood the idea immediately. Building a game around it was another matter.
 
 ## How she chose what to build
 
-Her first attempt was a game called Name the Game.
+Her first attempt was called Name the Game. A stick figure picks up a teapot, pours tea, sips it and dances, and you guess what it's doing.
 
-She'd understood that functions bundle steps and give them a name, so she designed a game where the player names what a stick figure is doing based on its actions.
+But the game was only describing functions. You never called one and watched it run. She saw the difference, but didn't know how to build the other kind.
 
-A stick figure turns around, waves, wriggles, and sits down. Is it in dance class? Trying to make a baby laugh? Signalling for help?
+So I gave her an example. Take four moves: jump, wave, spin, cartwheel. Put them in different orders and name each one. Silly Dance is wave, spin, wave. Athletic Dance is jump, cartwheel, jump. Say the name, and the dance happens.
 
-A stick figure picks up a teapot, pours tea, sips it, then dances happily. Did it get a caffeine rush? Is it teaching someone to dance? Trying to make a baby laugh?
+She sat with that. Then she mentioned Joy.
 
-The idea was there. The stick figure's actions were the steps. The player had to name the function — identify what bundle of actions added up to.
-
-But the game wasn't performing any functions. It was describing them. The player was recognising named actions, not calling a function and watching it execute.
-
-I told her. She understood the difference but got stuck on how to build a game where a function actually ran — where you called a name and something happened as a result.
-
-I gave her the dance example. Imagine four moves: jump, wave, spin, cartwheel. Those are the steps. Now bundle them in different orders and name each combination. Silly Dance: wave, spin, wave. Athletic Dance: jump, cartwheel, jump. Party Dance: spin, wave, cartwheel, spin. Each name calls a specific sequence. Each sequence produces a different performance.
-
-She sat with that for a moment.
-
-Then she mentioned Joy.
-
-She and her best friend Joy have a game they play: they reverse each other's names as a kind of code language. YOJ and IBUS. They've been playing scrabble together for a few years. A reversal is a function. Input goes in. The reversal rule is applied. Output comes out. Every time.
-
-The Secret Spy game arrived fully formed almost immediately after that.
-
-I want to name something about this session that the post doesn't quite say. The maths question i.e is a function in maths the same as a function in computational thinking, wasn't just a smart question. It was evidence that eleven sessions of naming things had built a habit: check whether something is actually new before treating it as new. She'd been doing that instinctively since session one. By session eleven she was doing it consciously. That's the series working.
+She and her best friend Joy have a secret code where they reverse names: Joy is YOJ, and she's IBUS. That's a function: a word goes in, the rule is applied, a new word comes out. The Secret Spy game arrived almost fully formed.
 
 ## The design doc
 
@@ -111,20 +89,16 @@ Answer: It takes the first letter, puts it at the last and the rest stays the sa
 
 {{% /callout %}}
 
-\
-Each instance uses a different cipher, a different function. Same input format, a coded message, but a different transformation rule applied each time. The player's job is to identify the function from its output. Work backwards from what came out to understand the rule that produced it.
+Each message uses a different code, and the player has to work backwards to find the rule. She's not asking you to use a function. She's asking you to figure one out.
 
-That's a sophisticated game design decision. She's not asking the player to apply a function. She's asking the player to reverse-engineer one.
-
-And the password in Instance 2:WEE WILLY WONKA: is pure nine-year-old. Some things don't need explaining.
+And the password in the second one, WEE WILLY WONKA, is pure nine-year-old.
 
 ## Design → Build → Ship
 
-Clean build. The concept was clear, the game idea was precise, and the design doc reflected both.
+A clean build, with no big bugs and no tears. Once Joy had unlocked the idea, everything moved quickly.
 
-She'd been building under the constraint for six sessions now. The brief was tight. The output matched.
-
-No significant bugs. No tears. No twelve-prompt debugging sessions. A session that moved as quickly as the concept had landed — which was quickly, once Joy and the reversed names unlocked it.
+**For parents, the boundary that mattered:** when she got stuck, I gave her one example and stopped there. The game she built came from her own code language with Joy, not from my dances and not from ChatGPT. When your child is stuck, offer an example to think with, then wait.
+{.parent-note}
 
 ![](/media/2026/04/TheSecretSpy-ezgif.com-video-to-gif-converter.webp)
 
@@ -132,46 +106,27 @@ No significant bugs. No tears. No twelve-prompt debugging sessions. A session th
 
 ## What this is actually building
 
-The maths question is the thing I keep coming back to.
+Before building anything, she asked whether a function in maths is the same thing as this one. Mostly yes, only bigger. After eleven sessions, she checks whether something is really new before treating it as new.
 
-She asked it before building anything. Before the stick figure attempt, before the Name the Game confusion, before Joy and the spy game arrived. She sat with the concept for a few minutes and asked: is this the same as what I already know?
+The stick figure game mattered too. Understanding an idea and building with it are different, and that first attempt showed her exactly where the gap was.
 
-That's the instinct of someone who has learned to look for connections before accepting that something is entirely new. Eleven sessions of naming concepts that were already present in her experience had built a habit: when you encounter something new, ask first whether it's actually new or whether it's something familiar seen from a different angle.
-
-The answer, in this case, was mostly the same thing but bigger. She accepted that and moved on.
-
-The stick figure attempt matters. Not because it worked but because it showed exactly where the gap was. She understood the concept. She couldn't yet translate it into a game mechanic. That gap, between understanding and building, is real. It's different from not understanding. The dance example closed it. Joy closed the rest.
-
-Functions is where she learned that the best designs come from problems you've already lived, and that a childhood code language with a best friend is a function you've been calling for years without knowing the name.
-
-Functions is where she knew it was almost over. And she was ready. ⚡️
-
-What I understand now: the Name the Game attempt, the stick figure game that described functions without performing them, was not a wrong turn. It was the exact gap that needed to be visible. She understood the concept. She couldn't translate it into a mechanic. That gap, between conceptual understanding and design execution, is real and specific, and it's different from not understanding. If she hadn't hit it here, she might have hit it in the final free build.
-
-## What's next
-
-She knew this was the last concept before the free build.
-
-Eleven sessions. Eleven games. And one game that had been waiting in the backlog since day one.
-
-She didn't ask about the Sherlock Holmes game at the end of this session. She didn't need to. She was already there.
+Functions is where she learned that a secret code with a best friend is a function she'd been using for years without knowing its name. ⚡️
 
 ## Your turn
 
-Use this section as a reference before and after the session. The memoir above is our story. This is the kit is for you to try.
+Use this before and after the session.
 
-#### The concept
+#### 1. Read first
 
-A function is a set of steps bundled together and given a name. Instead of repeating the same sequence every time, you write it once, name it, and call the name whenever you need it. At 8–12 the interesting question is not what a function is but what makes a good name for one: a name that communicates the whole bundle without explaining every step. For example: a recipe, clean kitchen, morning routine. Naming a function well requires knowing what the steps are for, not just what they are.
+Read **Functions and Midnight’s Code language** together, away from the AI. It's Story 11 of Sabi's book, [Computational Thinking for Pre-Teens](/books/computational-thinking-for-pre-teens/), in the printed and Kindle editions.
 
-\
-Green flag: your child invents a name for something they do repeatedly and the name immediately communicates what happens, without further explanation needed.
+#### 2. The concept & Anchor
 
-#### Try this
+**The concept:** a function is a set of steps with a name, like a recipe or a morning routine. The interesting part is choosing a name that says what the steps are for.
 
-Ask them to list three things they do every day that have multiple steps. Then ask: if you had to name each one so that someone else could call it by name and know exactly what to do, what would you call it? Then ask: what's the difference between a good name for a function and a bad one? A good name communicates the whole bundle. A bad name requires explanation.
+**Try this:** ask them to list three daily things that take several steps, and name each one so someone else would know what to do.
 
-#### Before the design challenge: a screen-free activity (15 minutes)
+**Before the design challenge: a screen-free activity (15 minutes)**
 
 {{% callout style="notification" %}}
 
@@ -183,7 +138,73 @@ Where the names diverged is where the concept lives: a function's name reflects 
 
 {{% /callout %}}
 
-#### Going further
+#### 3. Think first
+
+Before anything is opened, your child writes these five lines on paper or in a doc:
+
+{{% callout style="bordered" %}}
+
+1. **What am I building?** A game about ______, such as secret codes or dance moves.
+2. **What are my functions called?** At least three names that say what they do.
+3. **What are the steps inside each one?** Write them in order. What goes in, and what comes out?
+4. **Can you run it by hand?** Try one on a new word or move, on paper, and write the result.
+5. **How does it end?** You win when ______. The game is over when ______.
+
+{{% /callout %}}
+
+Line 4 is where the thinking is. Follow their steps exactly as written. If you get a different result from theirs, a step is missing.
+
+#### 4. Prompt second
+
+**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their functions. Inventing the rules stays with them.
+
+Two lines worth adding to your **Stop** list in ThinkFirst:
+
+- Inventing the steps inside my functions
+- Solving my codes for me
+
+**Then build it, with you beside them.** ThinkFirst doesn't write code, so open ChatGPT or another AI tool. Your child fills in the blanks, pastes this, and adds their design underneath:
+
+{{% callout style="bordered" %}}
+
+```text
+Build a game from my design below, as a single HTML file in black and white that works on a phone.
+
+The game has these functions: ______. Each one does exactly the steps I wrote. The player has to ______. They win when ______. The game is over when ______.
+
+Use my names, steps and examples exactly as I wrote them. Don't add any. If one of my examples doesn't match its steps, tell me which one and let me fix it.
+
+My design:
+```
+
+{{% /callout %}}
+
+AI can slip up on codes and letter puzzles, so have them check every example by hand before anyone else plays.
+
+#### 5. Watch for
+
+**Green flags.** Resist the urge to jump in when you see these:
+
+- They name something they do often, and the name explains itself.
+- They use one function inside something bigger.
+- They ask whether this is like something they already know.
+
+**Red flags,** and what you can say:
+
+- They ask the AI to make up the code or the moves. *"What's a secret rule only you and your friend would think of?"*
+- They trust the AI's answers without trying them. *"Run it yourself. Do you get the same thing?"*
+
+#### 6. Remix & Teach
+
+**Remix (5–10 minutes):** combine two of their functions into a new one and name it. Does the order matter?
+
+**Teach:** ask them to tell someone just the name of a function. What does that person guess it does?
+
+#### 7. Beyond games
+
+Ask them to name their own routine for checking homework, say "Check it", and write its three steps. They can run it before showing anyone, including AI.
+
+**Going further**
 
 {{% callout style="notification" %}}
 

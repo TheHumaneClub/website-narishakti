@@ -1,5 +1,5 @@
 ---
-title: "5. Constraints Vs Freedom"
+title: "Interlude: Constraints Vs Freedom"
 date: "2026-03-24T10:30:00+05:30"
 lastmod: "2026-05-30T18:02:28+05:30"
 slug: "constraints-vs-freedom"
@@ -176,6 +176,16 @@ And I want her to understand that the time AI saves on execution is not time to 
 The constraint will stay. The logic will have to hold on its own before anything is added on top of it.
 
 When the thinking earns the colour, the colour will come back.
+
+## From the Wireframe Principle to ThinkFirst
+
+Looking back, black and white was a boundary. I took away everything that let AI dazzle us or quietly fill a gap, so that what was left was her own reasoning, where we could both see whether it held.
+
+That is the job of the boundaries in ThinkFirst too. When your child brings it an idea, it asks about the idea instead of finishing it for them.
+
+Sabi didn't have that. She used ChatGPT directly, and I set the boundaries I could, mostly out loud, often after something had already gone sideways. Today ThinkFirst can hold them from the start while your child thinks an idea through. When it's time to build, you still sit beside them.
+
+[Get the free ThinkFirst app →](/think-first/download/)
 
 ---
 

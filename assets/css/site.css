@@ -3,3 +3,11 @@
 header.site nav{align-items:center}
 header.site nav a[href="/think-first/download/"]{background:var(--primary-main);color:#fff;padding:8px 18px;border-radius:999px;text-decoration:none;white-space:nowrap}
 header.site nav a[href="/think-first/download/"]:hover{opacity:.9;color:#fff}
+/* Boxes: a light grey background instead of a border. */
+.box.callout{border:0;background:#f5f5f7;border-radius:12px;padding:8px 24px}
+.box.callout .box{border:0;padding:0;margin:0}
+/* The takeaway for parents inside a story: a soft purple panel with a bar on the left. */
+.parent-note{background:#f5eff9;border-left:4px solid var(--primary-main);border-radius:0 10px 10px 0;padding:16px 20px;margin:28px 0}
+
+/* A book cover shown inside a chapter: smaller than a full-width picture. */
+.book-cover img{display:block;width:100%;max-width:260px;height:auto;margin:0 auto}

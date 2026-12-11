@@ -1,5 +1,5 @@
 ---
-title: "13. Capstone: Sherlock Holmes Game"
+title: "12. Capstone: Sherlock Holmes Game"
 date: "2026-03-24T06:30:16+05:30"
 lastmod: "2026-06-01T15:36:31+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-sherlock-holmes-game"
@@ -20,13 +20,13 @@ Twelve sessions. Twelve games. One that had been waiting since day one. When it 
 
 I didn't teach anything in session twelve. That was the point.
 
-The free build is the test. Not of what she remembered, but of what had become instinct. Sequences, patterns, categorisation, cause and effect, conditions, loops, debugging, decomposition, abstraction, variables, functions all 11 concepts across 11 sessions. Here, she could use any combination of concepts to make a game work.
+The free build is the test, not of what she remembered, but of what had become instinct. She could use any of the eleven ideas to make her game work.
 
 ## How she chose what to build
 
-She came to the session with a clear idea, theme, and a clear sense of what the game needed to do. She wrote the design doc diligently and without overcomplicating it: a deliberate choice after eleven sessions of learning what happens when a design has too many moving parts.
+She'd been reading Sherlock Holmes, and she'd been thinking about this game for eleven sessions. But she called it The Detective Case, because that's what a player needs to know. Her uncle works at Apple, so Apple became the setting.
 
-The inspiration was Sherlock Holmes. She'd been reading the books. She'd been thinking about the game for eleven sessions. But she named it The Detective Case because that's what a player needs to understand, not which fictional detective inspired it. Her uncle works at Apple. So Apple became the setting.
+She kept the design simple on purpose. She'd learned what happens when there are too many moving parts.
 
 ## The design doc
 
@@ -100,31 +100,18 @@ Answer - Is Rita Mory
 
 {{% /callout %}}
 
-Look at the suspects: Mira Troy. Rita Mory. Amit Royer.
+Look at the suspects: Mira Troy. Rita Mory. Amit Royer. All three names are anagrams of each other, a hidden clue for the player who looks carefully.
 
-She'd been reading Sherlock Holmes. She knew that Holmes stories use anagrams as clues (names that contain hidden information for the careful reader). She designed all three suspect names as anagrams of each other. The same letters, rearranged. The person who notices that has already found something the game doesn't tell them to look for.
-
-That's a hidden layer of design. Built in deliberately. For the player who looks carefully.
-
-And the cipher on the cards(the coded messages the robber left behind) is a direct callback to the Secret Spy game from session eleven. She used the function she'd built in the previous session as a mechanic in this one. The cipher is a function. Input goes in, transformation is applied, output comes out. She knew that when she designed it.
-
-The design constraint is also gone. Dark blue background with yellow font. After seven sessions of black and white, she made a deliberate visual choice for the game she'd been waiting to build. That choice belongs to this game specifically. It earned the colour back.
+The coded cards come straight from her Secret Spy game. And after all that black and white, she chose dark blue and yellow. This game had earned its colour back.
 
 ## Design → Build → Ship
 
-She built it the way someone builds something they've been thinking about for eleven sessions.
+No confusion, no wrong turns, no features added just to impress. She'd been designing it in her head since day one.
 
-No confusion about the mechanic. No wrong turn to navigate. No feature built because it seemed impressive rather than because it served the player. The design doc was precise because the thinking behind it had been running quietly in the background since day one.
+She was completely happy. What I hadn't expected was how calm she was. She was ready.
 
-The brief was tight. The output reflected that.
-
-She was happy building it. Genuinely, completely happy — the kind of happiness that comes from finally doing the thing you've been working toward. But there was something else alongside the happiness that I hadn't expected.
-
-Calmness.
-
-She'd arrived at the moment. And she was ready for it.
-
-I'd been braced for the excitement — she'd been waiting eleven sessions. The calmness was what I hadn't prepared for. It told me something the excitement couldn't: she hadn't been waiting to arrive. She'd already been here.
+**For parents, the boundary that mattered:** I didn't coach this one. She wrote the whole design herself, and the colour she'd given up for black and white came back only now that her logic could stand without it. In the last session, your job is mostly to stay quiet.
+{.parent-note}
 
 ![](/media/2026/03/TheDetectiveCase-ezgif.com-video-to-gif-converter-1.webp)
 
@@ -132,25 +119,13 @@ I'd been braced for the excitement — she'd been waiting eleven sessions. The c
 
 ## What this is actually building
 
-Eleven sessions ago she slumped back in her chair because I told her she couldn't build the Sherlock Holmes game yet. She needed more tools. She didn't have them.
+Eleven sessions ago, she slumped in her chair because I said she couldn't build this yet. Now she could.
 
-Now she did.
-
-The anagram names — she got that from reading the books and thought carefully enough about it to build it into the design. The cipher mechanic — she recognised it as a function and connected it deliberately to what she'd built in session eleven. The Apple setting — personal, specific, grounded in someone she knows. The clear clue structure, the three suspects, the four coded cards — decomposed cleanly into a game a player can follow without the designer holding their hand.
-
-She used everything. Not because she was asked to. Because she was ready.
-
-That's what eleven sessions actually built. Not the games. The readiness. The instinct to reach for the right tool at the right moment without having to think about whether she has it.
-
-Sequencing is in the order the clues are revealed. Patterns are in the cipher the player has to decode. Categorisation is in sorting suspects by what they could and couldn't have done. Cause and effect is in the chain of deduction from clue to conclusion. Conditions govern which suspect is possible given each clue. Loops run through the evidence until the picture is complete. Debugging happens when a deduction turns out to be wrong. Decomposition breaks a theft investigation into manageable pieces. Abstraction filters the relevant clues from the irrelevant details. Variables track what the detective knows and doesn't know. Functions encode the cipher that the robber used.
-
-She didn't plan all of that. She just built the game she'd been imagining. And all of it was there.
+And all of it was in there. The clues come in sequence. The cipher is a pattern and a function. Each suspect is possible only under certain conditions. The player has to sort what matters from what doesn't. She didn't plan to include every idea. She just built the game she'd been imagining.
 
 The Detective Case is where the backlog finally emptied. ⚡️
 
-What I understand now is that the backlog was never really about the game. It was a way of keeping the horizon visible. Every session had somewhere to aim. When she finally built it, the game was almost beside the point. What mattered was that she'd arrived with everything she needed. The tools were hers. She'd built them herself.
-
-## What's next
+## Then she wrote a book
 
 Twelve sessions. Twelve games. One that had been waiting since day one.
 
@@ -165,6 +140,120 @@ The result is *Computational Thinking for Pre-Teens*: eleven short stories on gr
 You can read it here: [narishakti.in/books/computational-thinking-for-pre-teens](/books/computational-thinking-for-pre-teens)
 
 ![](/media/2026/03/COMPUTATIONA-THINKING-PRETEENS-FINAL-COVER-scaled.webp)
+{.book-cover}
+
+## Your turn
+
+This is the one session where you don't teach anything. Set it up, then step back.
+
+#### 1. Read first
+
+Read **Using Computational Thinking** together, away from the AI. It's Chapter 12 of Sabi's book, [Computational Thinking for Pre-Teens](/books/computational-thinking-for-pre-teens/), in the printed and Kindle editions.
+
+#### 2. The concept & Anchor
+
+**The concept:** nothing new. Your child builds the idea they've been waiting to build. Watch which tools they reach for without being asked.
+
+**Before the design challenge: a screen-free activity (15–20 minutes)**
+
+{{% callout style="notification" %}}
+
+Ask your child to set up a small mystery at home. They hide an object, invent three suspects and leave three clues. You are the detective.
+
+Solve it out loud. When you get stuck or reach an answer they didn't intend, let them work out why. Was a clue missing? Did two suspects fit?
+
+{{% /callout %}}
+
+#### 3. Think first
+
+Your child writes the whole design alone. No hints, no corrections. These five lines are enough:
+
+{{% callout style="bordered" %}}
+
+1. **What am I building, and who is it for?** The game I've most wanted to make.
+2. **What are the rules?** What the player can do, and what happens when they do it.
+3. **What can change?** Anything the game has to keep track of.
+4. **How does it end?** You win when ______. The game is over when ______.
+5. **What are the steps, in order?** From the first screen to the last.
+
+{{% /callout %}}
+
+When they say it's ready, read it as a player. Ask questions only where you couldn't follow.
+
+#### 4. Prompt second
+
+**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through the design. Any gap is theirs to find and fill.
+
+Two lines worth adding to your **Stop** list in ThinkFirst:
+
+- Writing or improving my story, clues or rules
+- Giving me ideas for what my game should be
+
+**Then build it, with you beside them.** ThinkFirst doesn't write code, so open ChatGPT or another AI tool. Your child fills in the blanks, pastes this, and adds their design underneath:
+
+{{% callout style="bordered" %}}
+
+```text
+Build a game from my design below, as a single HTML file in black and white that works on a phone.
+
+The player has to ______. They win when ______. The game is over when ______.
+
+Use only what's in my design. Don't add characters, clues, rules or decorations. If something is missing or unclear, ask me instead of guessing. When I report a bug, fix only that bug.
+
+My design:
+```
+
+{{% /callout %}}
+
+**Then let them earn the colour.** Once someone who hasn't seen the design can finish the game without help, your child can add colours, pictures and sounds.
+
+#### 5. Watch for
+
+**Green flags:**
+
+- They use an earlier idea without being reminded.
+- They leave something out because the game doesn't need it.
+- They test it as a player before showing you.
+
+**Red flags,** and what you can say:
+
+- They ask the AI to come up with the story or clues. *"This is the one you've been waiting for. What did you imagine?"*
+- They want colour and effects before the game works. *"Nearly. Let's see if someone can finish it first."*
+
+#### 6. Remix & Teach
+
+**Remix:** add a hidden clue for the player who looks carefully, like Sabi's anagram names.
+
+**Teach:** ask them to walk someone through their game and point out where each idea is hiding.
+
+#### 7. Beyond games
+
+Ask them to plan something real, like a birthday or a school project, the same way: what they're making, the rules, what can change and the steps, before asking anyone for help.
+
+**Going further**
+
+{{% callout style="notification" %}}
+
+**If your child races through this:**
+
+Ask them to teach one concept to a younger child using a story they make up themselves. That's how Sabi's book began.
+
+**If your child needs more time:**
+
+Let them rebuild an earlier game with one concept added. A smaller game they finish is worth more than a big one they abandon.
+
+{{% /callout %}}
+
+## What comes next: everyday AI use
+
+The habit your child practised here, thinking first and prompting second, is the one they need when there's no game in sight. [ThinkFirst](/ "ThinkFirst") has rules for two more situations:
+
+- **Homework & schoolwork:** AI can help them understand, while the thinking and the final work stay theirs.
+- **Curiosity & research:** they explore a question, check what they find and make up their own mind.
+
+For the next habit away from screens, there's Sabi's second book, [Scientific Thinking for Pre-Teens](/books/scientific-thinking-for-pre-teens/), written when she was ten: observe, question, form a hypothesis, test, look at the evidence and conclude.
+
+{{< button url="/think-first/download/" text="Get the free ThinkFirst app →" >}}
 
 ---
 

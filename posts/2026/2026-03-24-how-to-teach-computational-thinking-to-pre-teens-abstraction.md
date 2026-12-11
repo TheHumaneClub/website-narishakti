@@ -1,5 +1,5 @@
 ---
-title: "10. Abstraction"
+title: "9. Abstraction"
 date: "2026-03-24T08:00:55+05:30"
 lastmod: "2026-06-05T15:15:29+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-abstraction"
@@ -23,39 +23,21 @@ Abstraction isn't about what's true. Everything on the list was true. It's about
 
 Abstraction is ignoring the details that don't matter right now and focusing on what does.
 
-I started with my own work. When I send a proposal to a client, I don't include everything I know about the project. I include what they need to make a decision. The technical depth, the methodology, the edge cases: those go in supporting links, available if they want to dig further. The proposal itself is the abstraction. It contains exactly what's needed and nothing more.
+I started with my work. When I send a client a proposal, I don't include everything I know, only what they need to make a decision.
 
-She connected to it immediately. Then I brought it closer.
-
-We have a daily ritual. When she comes back from school, she tells me about her day. She tells it in detail, and I am genuinely interested. But not in everything equally. I care about what affected her. What she learned. What went wrong. What made her happy or upset.
-
-I don't particularly need to know what the kid three rows back had in their lunchbox, or what colour shoes someone was wearing.
-
-She laughed. She knew exactly what I meant. We'd had versions of this conversation before. Not everyone has the time or attention for the full story. Communicating with fewer words and more insight is a skill. Knowing what to leave out is as important as knowing what to include
-
-Then I pushed it further.
+Then I brought it closer. When she comes home from school, she tells me about her day in detail. I want to hear what she learned, what went wrong, what made her happy or upset. I don't need to know what the kid three rows back had in their lunchbox. She laughed. She knew exactly what I meant.
 
 "Has there ever been a time you explained something to a friend and lost them halfway through?"
 
-She thought about it. "In the park. I was trying to explain a game. I kept adding rules and they just... stopped listening."
+"In the park. I was trying to explain a game. I kept adding rules and they just... stopped listening."
 
-That's abstraction failing in real time. Too much detail, too early, for an audience that needed the essential idea first. The game was good. The explanation buried it.
-
-That moment: her friends in the park, eyes glazing over became the anchor for the whole session.
-
-The park story landed differently than I expected. She didn't tell it as an embarrassing memory. She told it analytically. She could see exactly where the explanation had gone wrong: too many rules too early, no sense of the audience's attention. She'd processed it. The session gave her a name for what she'd already understood. That's been the pattern across all nine concepts: not teaching her something new but naming what was already there.
+The game was good, but the explanation buried it. That moment became the anchor for the whole session.
 
 ## How she chose what to build
 
-The concept arrived clearly and she knew what she wanted to build almost immediately.
+She knew almost immediately: a sorting game, but for thoughts. You get a situation and a list of things on your mind, and decide what to include and what to ignore.
 
-A sorting game, not sorting animals into categories or numbers into groups. Sorting thoughts. Given a situation and a list of things that popped into your head, the player decides: include this or ignore it. Keep what serves the communication. Filter what doesn't.
-
-The situations she chose were all her own. Coming home from school and telling her parents what happened. Explaining photosynthesis to a class one student. Convincing friends that her game is the best.
-
-Each one drawn from something she'd actually experienced. Each one with a real answer about what matters. Not an arbitrary rule, but a genuine judgment about audience and purpose.
-
-She sat down and wrote the design doc in one go.
+All the situations came from her own life: telling her parents about school, explaining photosynthesis to a class one student, and convincing friends that her game is the best. She wrote the design doc in one go.
 
 ## The design doc
 
@@ -108,29 +90,20 @@ Ignore: I want you to listen to me / Why are you not listening to me?
 
 {{% /callout %}}
 
-Look at Situation 2. She's asking a nine-year-old player to decide what a class one student needs to know about photosynthesis. Epicuticular wax and chlorophyll processes (ignore). The process makes food for plants and happens inside a plant (include). The abstraction is not about what's true. Everything on the list is true. It's about what serves the audience.
-
-That judgment, not what's accurate but what's useful for this person in this moment, is the sophisticated version of abstraction. And she built a game that makes the player practise it.
+Look at Situation 2. Everything on the list is true, but a class one student doesn't need to hear about epicuticular wax. The player has to decide what serves the listener.
 
 ## Design → Build → Ship
 
-She wrote the design doc in one sitting. When the output came back, something was wrong.
+When the first version came back, something was wrong. Her design had the situations and options, but not the correct answers. So ChatGPT made up its own, and penalised answers that were perfectly reasonable.
 
-She hadn't specified the correct answers in the design doc: just the situations, the options, and the buckets. ChatGPT made its own interpretation of what should go in each bucket. And it penalised answers that were reasonable, things that could genuinely be argued either way depending on context.
+I pointed it out and she saw it immediately. She added the answers to the design doc, marked as for ChatGPT only, so the player still had to think. One correction, and it worked.
 
-I pointed it out. She saw it immediately.
+**For parents, the boundary that mattered:** where her design left a gap, ChatGPT made up the answers, and sounded sure about them. The judgment about what matters had to be hers, written down. Before your child prompts, ask: "Is there anything here the AI would have to guess?"
+{.parent-note}
 
-The fix was precise: add the answers explicitly to the design doc, labelled clearly as reference for ChatGPT. Not for the player, the player still has to think. For the AI, so it knows what to check against.
-
-She updated the design doc, sent a correction prompt, and the second version was clean.
-
-One issue. One fix. Done.
-
-What she wrote in her own reflection afterwards:
+What she wrote afterwards:
 
 *"All of these situations are my own experiences, from school or at home. This game is basically daily life but in game format. I have made many mistakes like this while explaining things to my parents or friends. If you don't follow this, your audience will lose their excitement in what you're trying to say."*
-
-She wasn't describing a concept. She was describing something she'd lived and built a game around so other children could practise it before they lost their audience in a park.
 
 ![](/media/2026/04/IgnoreandInclude-ezgif.com-video-to-gif-converter.webp)
 
@@ -138,55 +111,29 @@ She wasn't describing a concept. She was describing something she'd lived and bu
 
 ## What this is actually building
 
-The park moment is what I keep coming back to.
+She'd felt what happens when you don't leave things out: her friends in the park stopped listening. Then she built a game so other children could practise before it happened to them.
 
-She'd been mid-explanation, adding rule after rule to a game her friends hadn't agreed to play yet, watching their attention drift away in real time. She'd felt the cost of failing to abstract: the audience disengaging not because the idea was bad but because the communication buried it.
-
-She built a game that trains the skill she'd needed in that moment. Not from a textbook definition of abstraction. From her own experience of what happens when you don't do it.
-
-That's the thread running through all nine sessions. The concepts aren't abstract to her. They're named versions of things she's already lived. Sequencing was the construction site she'd watched being built. Patterns were the feeding data she'd seen on my laptop. Conditions were the daily decisions around Vasuda. Debugging was the maths problem we traced line by line.
-
-Abstraction is the friends in the park and the proposal that doesn't include everything.
-
-Each concept found its way to a game not because she was given a topic and told to design something. Because she had experiences, the concept gave those experiences a name, and the name gave her somewhere to put the design.
-
-That's what nine sessions of this builds. Not games. A habit of seeing the world as something designable.
+That's been true all along. The ideas aren't abstract to her. They're names for things she's already lived, like the construction site, the feeding charts and the maths mistake we traced line by line.
 
 Abstraction is where she learned that less, said precisely, lands harder than everything, said completely. ⚡️
 
-What I understand now: She knew sequencing from the construction site. She knew patterns from the feeding data. She knew debugging from the maths problem. The series didn't teach her to think this way. It gave her vocabulary for thinking she was already doing. That's the most important thing I learned from building it with her.
-
-## What's next
-
-She was jumping by the end of the session, not because abstraction was exciting because she could count. Nine done, three left. And she told me something I hadn't known: she'd been quietly thinking about the Sherlock Holmes game the whole time. Not waiting for permission to start planning. Already working through how it would need to use everything she'd built across the series.
-
-Nine sessions in, she told me she'd been quietly planning the Sherlock Holmes game the whole time. I hadn't known because she hadn't said anything and she hadn't said anything because she understood, at some point in the series, that the planning was hers to do. The moment she described the logic she'd worked out: conditions for clues, loops for investigation, decomposition for the case structure, I realised the series had already done what I hoped it would. She was thinking like a designer without being told to.
-
-Conditions for the clue logic. Loops for the investigation. Debugging to find the missing piece. Decomposition to structure the case. Variables to track what the detective knows and doesn't know.
-
-She hadn't said any of this out loud until now. She'd just been thinking.
-
-Next up is variables: the things that change, and the systems that track them. And then functions. And then she builds whatever she's been designing in her head for nine sessions.
-
-The backlog is almost empty.
-
 ## Your turn
 
-Use this section as a reference before and after the session. The memoir above is our story. This is the kit for you to try.
+Use this before and after the session.
 
-#### The concept
+#### 1. Read first
 
-Abstraction is ignoring the details that don't matter right now and focusing on what does. At 8–12 the interesting version is audience-dependent abstraction. The same information abstracted differently for different people. What a class one student needs to know about photosynthesis is different from what a scientist needs to know. Both are correct abstractions. The skill is knowing which version serves this audience in this moment.
+Read **Abstraction and the story that lost everyone** together, away from the AI. It's Story 9 of Sabi's book, [Computational Thinking for Pre-Teens](/books/computational-thinking-for-pre-teens/), in the printed and Kindle editions.
 
-This session tends to move quickly because children already practise abstraction constantly. Every time they summarise, explain, or choose what to tell someone. The concept isn't new. The deliberate version of it is.
+#### 2. The concept & Anchor
 
-Green flag: your child asks 'who is this for?' before deciding what to include. That question: audience first, content second is the instinct you're building.
+**The concept:** abstraction is leaving out what doesn't matter right now. What matters depends on who's listening: a young child and a scientist need different things about photosynthesis.
 
-#### Try this
+Children do this every time they summarise or explain. This session makes them do it on purpose.
 
-Ask them to explain the same thing to two different people. A concept from school, a game they like, anything they know well. First explanation is for a five-year-old. The second is for an expert. What stays in both? What changes? What disappears entirely? The thing that stays in both is the essential abstraction. What changes tells you something about audience. What disappears tells you something about what was never necessary in the first place.
+**Try this:** ask them to explain something they know well to a five-year-old, then to an expert. What stays in both? What changes?
 
-#### Before the design challenge: a screen-free activity (15 minutes)
+**Before the design challenge: a screen-free activity (15 minutes)**
 
 {{% callout style="notification" %}}
 
@@ -198,7 +145,73 @@ This makes abstraction feel like a choice rather than a reduction. The one-sente
 
 {{% /callout %}}
 
-#### Going further
+#### 3. Think first
+
+Before anything is opened, your child writes these five lines on paper or in a doc:
+
+{{% callout style="bordered" %}}
+
+1. **What am I building?** An "include or ignore" game about explaining ______.
+2. **Who is listening?** For each situation, say who it's for and what they need.
+3. **What are the situations?** At least three from their own life, each with four or more things they could say.
+4. **What's the answer, and why?** Mark each thing "include" or "ignore", with a reason.
+5. **How does it end?** You win when ______. The game is over when ______.
+
+{{% /callout %}}
+
+Line 4 is where the thinking is. If they leave an answer out, the AI will invent one.
+
+#### 4. Prompt second
+
+**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their situations. Deciding what a listener needs stays with them.
+
+Two lines worth adding to your **Stop** list in ThinkFirst:
+
+- Deciding what to include or ignore for me
+- Summarising or shortening my ideas for me
+
+**Then build it, with you beside them.** ThinkFirst doesn't write code, so open ChatGPT or another AI tool. Your child fills in the blanks, pastes this, and adds their design underneath:
+
+{{% callout style="bordered" %}}
+
+```text
+Build an "include or ignore" game from my design below, as a single HTML file in black and white that works on a phone.
+
+The player reads a situation and drags each thought into "Include" or "Ignore". They win when ______. The game is over when ______.
+
+The answers in my design are for checking the player. Don't show them, and don't change them. If any answer is missing, ask me. Don't guess.
+
+My design:
+```
+
+{{% /callout %}}
+
+When they test it, ask them to argue with one answer. Could it go the other way for a different listener?
+
+#### 5. Watch for
+
+**Green flags.** Resist the urge to jump in when you see these:
+
+- They ask "who is this for?" before deciding what to include.
+- They cut something that's true because the listener doesn't need it.
+- They notice when they're losing someone's attention.
+
+**Red flags,** and what you can say:
+
+- They ask the AI to summarise something before reading it. *"Tell me the one thing you think matters most. Then we'll check."*
+- They accept the AI's version of what's important. *"Important to whom? Would you have picked that?"*
+
+#### 6. Remix & Teach
+
+**Remix (5–10 minutes):** keep one situation and change the listener, say from parents to a best friend. Which answers flip?
+
+**Teach:** ask them to explain to someone else, in three sentences, what abstraction is. Then in one.
+
+#### 7. Beyond games
+
+Before writing a school report, ask them to say the main point in one sentence and who will read it. AI can help check that sentence, not write the summary.
+
+**Going further**
 
 {{% callout style="notification" %}}
 

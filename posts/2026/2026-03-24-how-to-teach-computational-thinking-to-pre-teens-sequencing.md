@@ -19,56 +19,29 @@ She wanted to build a Sherlock Holmes mystery. We built a construction site inst
 
 ---
 
-My nine-year-old daughter Sabi was sitting across from me at her study table, genuinely annoyed.
-
 "But WHY can't I just build the Sherlock Holmes game?"
 
-She had an entire mystery mapped out in her head( clues, suspects, a big reveal) and I was asking her to build something simpler first. The disappointment was real. She slumped back in her chair and stared at the ceiling.
-
-I didn't blame her. It was a great idea. It was just the wrong idea for day one.\
-I sat with that for a second. I'd planned this session carefully but I hadn't planned for quite this level of resistance, this early. There was a version of me that would have just let her build the Sherlock Holmes game and redirected later. I'm glad I didn't. But in the moment, I wasn't certain.
+My nine-year-old daughter Sabi was genuinely annoyed. She had the whole mystery in her head (clues, suspects, a big reveal) and I was asking her to build something simpler first. It was a great idea, just the wrong one for day one. In the moment, I wasn't certain I should hold her back. I'm glad I did.
 
 ## Start with life, not logic
 
-I opened with her morning routine, not theory.
-
-Sequencing, I told her, is just the idea that *order matters*. Can you brush your teeth before you put toothpaste on the brush? Can you wear your shoes before your socks?
+I opened with her morning routine, not theory. "Can you wear your shoes before your socks?"
 
 She laughed. Obviously not.
 
-That's sequencing. Order matters. Do things in the wrong order and the whole thing falls apart. Not because you did the wrong thing, but because you did the right thing at the wrong time.
-
-That's the thing about sequencing: kids already know it. They just don't have the vocabulary. Once you name it, it clicks.
-
-We went through a few more examples together. A recipe: you don't put the cake in the oven before you've mixed the batter. A building: you don't paint the walls before you've put them up. Getting dressed: you don't put a jumper on before your shirt.
+That's sequencing: *order matters*. You can do the right thing at the wrong time and the whole thing falls apart. Like putting a cake in the oven before you've mixed the batter. Kids already know this. They just don't have the word for it.
 
 ## How she chose what to build
 
-Once she understood the concept, I gave her the challenge: design a game that uses sequencing. Your rules, your theme, your design.
+I gave her the challenge: design a game that uses sequencing. Your rules, your theme. One condition: write it down before we build anything.
 
-One condition: think it through first. Write it down before we build anything. The Google Doc is the algorithm.
+Her first idea was the Sherlock Holmes mystery. But a mystery needs tools she didn't have yet, like conditions and branching stories. So I told her: we are going to build this game, just not today. We put it in the backlog.
 
-Her first idea arrived immediately. A Sherlock Holmes mystery. She was off: mapping clues, sketching suspects, planning a dramatic reveal. The energy was great. The ambition was real.
-
-And it was entirely wrong for day one.
-
-Building a mystery game well requires things she didn't have yet: conditional logic, narrative branching, deductive structure. She'd be trying to build a roof before the walls were up, which, as it turned out, was rather on theme for what came next.
-
-I didn't shut it down. I told her: this is a great game. We are going to build this game. But not today. You need more tools first and we're going to get them one at a time. We put it in the backlog.
-
-Then I asked her: think of something from real life. Something with steps that genuinely have to happen in a fixed order. Something where if you get the sequence wrong, it's visibly, obviously broken.
-
-She didn't have to think long. We'd recently finished a house renovation.
+Then I asked for something from real life, where getting the steps in the wrong order visibly breaks things. We'd just finished renovating our house. She didn't have to think long.
 
 ## The design doc
 
-She decided to build a construction game. You're building a house. Complete each phase in the right order or the whole thing falls apart. She started writing down steps, foundation, walls, roof, but quickly got stuck. 
-
-She didn't know the nuances: what actually happens between laying the foundation and putting up the walls? What comes before the roof and what comes after? The sequence had gaps and she knew it.
-
-So she stopped. She opened a tab, read about how buildings are actually constructed and then came back 20 minutes later with a refined list.
-
-It wasn't just a list of steps but a complete game design.
+She started listing steps (foundation, walls, roof) and got stuck. What happens in between? So she stopped, read up on how buildings are actually constructed, and came back 20 minutes later with a complete game design.
 
 {{% callout style="bordered" %}}
 
@@ -113,27 +86,13 @@ It wasn't just a list of steps but a complete game design.
 
 {{% /callout %}}
 
-Look at that. She invented unexpected variables. She gave the penalty system three dimensions (money, energy, and time) without me suggesting it. She included real-world disruptions she'd observed during our actual renovation: GRAP restrictions (Delhi's pollution-based construction bans), MCD (Municipal Corporation of Delhi, the body that issues construction approvals) approvals, monsoon problems.
+She invented the surprises herself, and gave the penalty three costs: money, energy and time. GRAP (Delhi's pollution-related construction ban), MCD approvals (our municipal body) and rain were all things she'd watched us worry about.
 
-The design doc wasn't an exercise. It was a nine-year-old telling a complete story about how construction actually works, with all the variables she'd seen her parents worry about.
-
----
-
-Watch for these green flags with your own child. They tell you it's landing:
-
-- They catch their own mistake before you do.
-- They ask "but what if…?" unprompted.
-- They want to add a step you didn't suggest.
-
-When you see these, resist the urge to jump in. The productive struggle is the point.
+**Green flags to watch for:** your child catches their own mistake, asks "but what if…?", or adds a step you didn't suggest.
 
 ## Design → Build → Ship
 
-With a solid design doc in hand, we opened ChatGPT.
-
-I want to be precise about what happened here, because it's easy to misread. She wasn't watching me build something. She wasn't following a tutorial. She was the designer handing a brief to an implementer.
-
-What she typed (roughly)
+Then we opened ChatGPT. She wasn't watching me build or following a tutorial. She was the designer handing over a brief. She typed roughly this, and pasted her design doc under it:
 
 {{% callout style="bordered" %}}
 
@@ -145,31 +104,14 @@ Use only black and white color. The game is built only for mobile screens but ne
 
 {{% /callout %}}
 
-Then she copy pasted what she had written in Google Doc.
+The first version showed the roof step too early. She caught it, told the AI, and it fixed it. That took twenty minutes.
 
-That prompt worked because the thinking behind it was solid. The AI had something real to implement. Garbage in, garbage out: it applies here exactly as it does in any professional design process.
+The next two hours were harder. She wanted the steps to shuffle on every replay, so players couldn't memorise them. ChatGPT kept getting it wrong, fixing one thing and breaking another. At one point the screen went blank because it had sent JavaScript without the HTML around it. "HTML is missing," I said, and she fixed it.
 
-The game came back. We tested it together. The roof step was appearing before it should. A sequencing error in the output, caught by the person who designed the sequence. She told the AI what was wrong. It fixed it.
+She was close to tears. I didn't fix it for her. I asked her to tell me exactly what wasn't working, and when. It took twelve prompts, but she got the game she had designed.
 
-That took twenty minutes. The next two hours were harder.
-
-She wanted the steps to shuffle every time a player hits Play Again, so the game wouldn't be memorisable. Reasonable design instinct. Completely correct thinking. And ChatGPT kept getting it wrong. The shuffle wasn't working. The steps were coming back in the same order every time, or scrambling in ways that broke the game logic.
-
-She prompted. Fixed one thing, broke another. Prompted again. By the twelfth attempt she was on the verge of tears, genuinely frustrated. The kind of frustration that comes from knowing exactly what you want and not being able to get there.
-
-I didn't fix it for her. I asked her to describe the problem out loud, precisely. Not 'it's not working': what specifically is not working, and when? She took a breath and tried again.
-
-It took twelve prompts in total before the final version worked the way she'd designed it. Somewhere in the middle of all this, she copy-pasted an output and the screen went blank. She stared at it. "Mum, it stopped working."
-
-I glanced over. ChatGPT had returned JavaScript only, no HTML wrapper. She'd pasted raw JavaScript into the browser and it had nothing to run inside.
-
-"HTML is missing," I said.
-
-She went very quiet for a second. Then fixed it.
-
-The final game had a working shuffle, penalty logic for wrong-order attempts, three resource variables, and real disruptions built into the unexpected events. It took twelve prompts to get there. She built it.
-
-I watched her close the laptop and I didn't say anything for a moment. I wanted to say: look what you just did. But I didn't. The thing about this kind of learning is that naming it too loudly can shrink it. She knew. I could see it in how she sat.
+**For parents, the boundary that mattered:** nobody debugged it for her, not me and not the AI on its own guess, until she had said exactly what was wrong and when it happened. Hold that line, even when it would be quicker to step in.
+{.parent-note}
 
 ![](/media/2026/03/BuildAHouse1-ezgif.com-video-to-gif-converter.webp)
 
@@ -177,49 +119,27 @@ I watched her close the laptop and I didn't say anything for a moment. I wanted 
 
 ## What this is actually building
 
-It wasn't the finished game that surprised me. The game was good, but the game was expected.
+What surprised me wasn't the game. It was the research. When she hit a gap, she didn't ask me to fill it or guess. She went and found out.
 
-It was the research.
+So I praised that, not the result: "You found a gap in your own thinking and you went and fixed it. That's the skill."
 
-The moment she hit the knowledge gap in her construction sequence, she didn't ask me to fill it in. She didn't guess. She stopped, found a source, read it, and came back with better thinking.
-
-I praised the research, not the result. "You found a gap in your own thinking and you went and fixed it. That's the skill." She seemed mildly pleased and immediately wanted to know when we could make it harder.
-
-That moment is what I keep coming back to when people ask what I'm actually teaching her. Because I keep saying it's not coding, and people nod, and then ask which programming language she's learning.
-
-So let me be specific.
-
-The research rabbit hole was the point. The Sherlock Holmes backlog was the point. The design doc she had to fill in before touching any tool, that was the point. Every constraint in the session was designed to put her in a situation where the quality of her thinking visibly mattered. Where a gap wasn't just an abstraction. It was something broken in her own work that she could see and fix.
-
-That instinct: to close the gap yourself rather than work around it, to care about the thinking before the output, isn't a coding skill. It's not even a tech skill. It will be just as useful if she becomes a lawyer, a doctor, or something that doesn't exist yet.
-
-The sequencing was just where we started. ⚡️
-
-What I didn't understand on day one was that the Sherlock Holmes resistance was the whole session. Not an obstacle to get past. It was the point itself. A child who wants something badly enough to be genuinely annoyed when told to wait is a child who will work for it. That's what I was looking for, and I almost redirected it away.
-
-## What's next
-
-The Sherlock Holmes game is still in the backlog. She asks about it occasionally.
-
-Next up is patterns: spotting what repeats, predicting what comes next. She's been watching cricket scores for years without knowing she was already doing it. That's post two.
+People ask which programming language she's learning. None. She's learning to think before she builds, and to close the gaps herself. That's useful whether she becomes a lawyer, a doctor or something that doesn't exist yet.
 
 ## Your turn
 
-Use this section as a reference before and after the session. The memoir above is our story. This is the kit that you can follow.
+Use this before and after the session.
 
-#### The concept
+#### 1. Read first
 
-A sequence is steps in order. That's the whole concept. What makes it interesting at age 8–12 is the next question: which steps are fixed and which are flexible? A recipe has both. So does getting dressed. So does every program ever written.
+Read [Sequencing and the Antfarm](/1-sequencing-and-the-antfarm/15403/) together, away from the AI. It's Story 1 of Sabi's book, free online.
 
-Your child already knows this. They just don't have the word for it. Your job in this session is to give them the vocabulary, then give them a situation where the gaps in a sequence become visible.
+#### 2. The concept & Anchor
 
-Green flag to watch for: your child catches a sequence error before you point it out. When that happens, the concept has landed.
+**The concept:** a sequence is steps in order. The interesting question is which steps are fixed and which can move.
 
-#### Try this
+**Try this:** ask your child to explain how to make a sandwich to someone who's never seen one. Point out every skipped step.
 
-Ask your child to explain how to make a sandwich to someone who has never heard of one. Every time they skip a step, point it out. Gaps in a sequence are bugs. That one exercise makes it completely concrete.
-
-#### Before the design challenge: a screen-free activity (15 minutes)
+**Screen-free activity (15 minutes):**
 
 {{% callout style="notification" %}}
 
@@ -229,7 +149,67 @@ Once they've ordered them: deliberately swap two steps. Ask: which steps have to
 
 {{% /callout %}}
 
-#### Going further
+#### 3. Think first
+
+Before opening anything, your child writes five lines:
+
+{{% callout style="bordered" %}}
+
+1. **What am I building?** A game where the player has to ______ in the right order.
+2. **What are the steps, in order?** At least six. Circle the ones that can't be swapped.
+3. **What are the rules?** What happens when a step is done too early?
+4. **What can change?** Time, money, energy, or something of your own.
+5. **How does it end?** You win when ______. The game is over when ______.
+
+{{% /callout %}}
+
+#### 4. Prompt second
+
+**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk the design through. For real facts, switch to **Curiosity & research**. Add these to your **Stop** list:
+
+- Choosing the steps or their order for me
+- Adding rules or features to my game
+
+**Then build it together** in ChatGPT or another AI tool, since ThinkFirst doesn't write code. Your child pastes this, with their design underneath:
+
+{{% callout style="bordered" %}}
+
+```text
+Build a game from my design below, as a single HTML file in black and white that works on a phone.
+
+The player has to ______ in the right order. If they pick a step too early, show a message explaining why. They win when ______. The game is over when ______.
+
+Use only my steps and my rules. Don't add any of your own. If something in my design is unclear, ask me instead of guessing. When I report a bug, fix only that bug.
+
+My design:
+```
+
+{{% /callout %}}
+
+#### 5. Watch for
+
+**Green flags** (stay out of the way):
+
+- They catch a wrong step before you do.
+- They ask "but what if…?"
+- They add a step you didn't suggest.
+
+**Red flags,** and what to say:
+
+- They ask the AI what the steps should be. *"What do you think comes first?"*
+- They type "it's not working, fix it". *"What did you expect? What happened instead?"*
+
+#### 6. Remix & Teach
+
+**Remix:** make the game about their morning routine. Which steps can move now?
+
+**Teach:** ask them to explain to someone else why order matters.
+
+#### 7. Beyond games
+
+Before a school project, ask them to list the steps first. Then they can ask AI about the one step they're stuck on, not hand over the whole task.
+
+**Going further**
 
 {{% callout style="notification" %}}
 

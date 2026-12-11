@@ -8,13 +8,13 @@ wp_id: 15138
 type: "posts"
 author: "dhara-shah"
 categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
-excerpt: "Hands-On Parent's Guide to STEM Projects, Coding Concepts and AI-Powered Games for Ages 8–10"
+excerpt: "How to teach your child to think before they prompt. Part memoir, part guide, for ages 8–12."
 image: "/media/2026/03/computationa-think-series-intro.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-introduction/15138/", "/how-to-teach-computational-thinking-to-pre-teens-introduction/"]
 next: "/how-to-teach-computational-thinking-to-pre-teens-sequencing/15135/"
 ---
 
-Part Memoir, Part Guide with Hands-On STEM Projects, Coding Concepts and AI-Powered Games for Ages 8–12
+Part memoir, part guide: how to teach your child to think before they prompt.
 
 ---
 
@@ -42,13 +42,13 @@ This is the sweet spot. Old enough to do real design work. Young enough that the
 
 ---
 
-## Why this summer, why 12 days
+## Why this summer, why 12 sessions
 
-She was about to start a new academic year. We had 12 days and I wanted to do something deliberate with that time. Something that would give her a foundation she'd carry into the year and beyond.
+She was about to start a new academic year, and I wanted to do something deliberate with the time before it. Something that would give her a foundation she'd carry into the year and beyond.
 
-So we made a plan. Twelve concepts from computational thinking, one per day, in whatever order felt right. No curriculum, workbooks or expensive kits. Just the two of us, a device with an AI chatbot, and a Google Doc she had to fill in before we built anything.
+So we made a plan. Twelve sessions, one idea from computational thinking in each, in whatever order felt right. No curriculum, workbooks or expensive kits. Just the two of us, ChatGPT, and a Google Doc she had to fill in before we built anything.
 
-Some days were breakthroughs. Some were wrong turns that became the most useful sessions of the series. All twelve produced a game she designed, built using AI, and could show to anyone.
+Some sessions were breakthroughs. Some were wrong turns that became the most useful ones of the series. All twelve produced a game she designed, built using AI, and could show to anyone.
 
 ---
 
@@ -58,9 +58,11 @@ I want to be precise about this because people hear "computational thinking" and
 
 That's not what this is.
 
-This isn't a coding series. She didn't write a single line of code across twelve sessions. I didn't either. What she did was learn to think about problems in a particular way — systematically, precisely, with attention to what breaks and why. The coding, when it happened, was the AI's job. The thinking was entirely hers.
+This isn't a coding series. The games were simply the vehicle: a way to practise thinking something through, clearly enough to test it, before AI did anything with it. She didn't write a single line of code across twelve sessions. I didn't either. What she did was learn to think about problems in a particular way — systematically, precisely, with attention to what breaks and why. The coding, when it happened, was the AI's job. The thinking was entirely hers.
 
 This distinction matters more than it used to.
+
+When children lean on AI for direct answers, the essay looks better and the thinking behind it gets thinner. A [Wharton study of nearly 1,000 high school maths students](https://doi.org/10.1073/pnas.2422633122) found that those who used an AI that simply gave answers did 17% worse once it was taken away. An AI built with learning safeguards largely avoided that harm.
 
 Execution is getting faster and cheaper every year. The ability to turn a clear brief into working software is already nearly free. What doesn't get cheaper is knowing what to build in the first place. Thinking it through. Expressing it precisely. Catching the gaps before they become expensive mistakes.
 
@@ -71,6 +73,8 @@ The proof was in the design documents she produced before every build. A nine-ye
 ---
 
 ## The design rule that governs the whole series
+
+I call it **Think first. Prompt second.**
 
 Every single session starts the same way. Before we touch any AI tool, before any game exists, she fills in a design document. Five things minimum:
 
@@ -88,12 +92,17 @@ This discipline, design before build, is exactly how professional developers thi
 
 It's the single most transferable habit in the whole series. Worth establishing on day one and never relaxing.
 
+It matters even if your child never wants to code. A child who is used to saying what they think before they prompt is less likely to let AI do their homework thinking for them. The design doc for a game and the first attempt at an essay are the same habit.
+
+When we did this, Sabi used ChatGPT directly. I set some boundaries myself, mostly by saying them out loud while sitting next to her, and they didn't always hold. That experience is why I built [ThinkFirst](/ "ThinkFirst"), which can hold them while your child thinks an idea through.
+
 ---
 
 ## What you actually need
 
 - A child who likes to argue about rules. Genuinely, this is ideal raw material.
-- A device with an AI chatbot. Claude, ChatGPT, Gemini. It doesn't matter which.
+- The free [ThinkFirst app](/think-first/download/) for Mac or Windows, using your own ChatGPT account, so your boundaries are set before your child prompts. It asks questions and doesn't write code.
+- ChatGPT or another AI tool for building the game, with you beside them holding the same rules.
 - 15–45 minutes per session. We did it daily because we had a deadline. You don't.
 - A Google Doc or notebook for design/ writing work. This is essential, not optional.
 - Zero coding experience. None required.
@@ -109,17 +118,15 @@ It's the single most transferable habit in the whole series. Worth establishing 
 
 ## How each session works
 
-Each concept follows the same structure across. You can run them across a day, week, or spread them over a month. The structure is what matters, not the pace.
+Every chapter ends with **Your turn**, and it follows the same seven steps. You can run them in an afternoon or spread them over a week. The order matters, not the pace.
 
-**Anchor:** A real-world activity that grounds the concept in something tangible before anything abstract. No screens. The concept has to live in the physical world first.
-
-**Explore:** Deeper engagement with the same concept. Discussion, experiment, a problem to analyse. The goal is to extend the instinct, not introduce new vocabulary.
-
-**Design and Build:** Design document first. The build doesn't start until it's complete. Then the child directs, the AI implements, you assist with execution if needed. This is the session most parents are nervous about. It's consistently the one children look forward to most.
-
-**Remix:** Take what was built and change it. Extend it, break it deliberately, improve it. Iteration is not optional polish, it's where the deepest understanding happens.
-
-**Teach:** The child explains the concept to someone else. A sibling, a grandparent on a video call or a friend. Teaching is the deepest test of understanding. If they can explain it, they have it.
+1. **Read first.** The matching story in Sabi's book, away from screens.
+2. **The concept & Anchor.** A 10–15 minute screen-free activity, so the idea lives in the physical world first.
+3. **Think first.** Your child fills in the design doc. Nothing gets opened until it's done.
+4. **Prompt second.** They take the design to ThinkFirst to find the gaps, then you build it together with AI.
+5. **Watch for.** The signs it's landing, and the signs AI is starting to do the thinking.
+6. **Remix & Teach.** Change one thing, then explain the idea to someone else. If they can explain it, they have it.
+7. **Beyond games.** Where the same habit shows up in homework and daily life, with ideas for going further.
 
 ---
 
@@ -161,7 +168,7 @@ Every output has an input, and effects become new causes. *Deeper: tracing probl
 
 {{% callout style="bordered" %}}
 
-#### [5. Conditions](/how-to-teach-computational-thinking-to-pre-teens-conditions/15181/ "6. Conditions")
+#### [5. Conditions](/how-to-teach-computational-thinking-to-pre-teens-conditions/15181/ "5. Conditions")
 
 When this, and only when this, then that. *Deeper: precision in rule-making, and noticing when rules have gaps or loopholes.*
 
@@ -169,7 +176,7 @@ When this, and only when this, then that. *Deeper: precision in rule-making, and
 
 {{% callout style="bordered" %}}
 
-#### [6. Loops](/how-to-teach-computational-thinking-to-pre-teens-loops/15182/ "7. Loops")
+#### [6. Loops](/how-to-teach-computational-thinking-to-pre-teens-loops/15182/ "6. Loops")
 
 Doing something until it's actually done — and the crucial question of what done means. *Deeper: the discipline of defining stopping conditions before starting.*
 
@@ -177,7 +184,7 @@ Doing something until it's actually done — and the crucial question of what do
 
 {{% callout style="bordered" %}}
 
-#### 7. Debugging
+#### [7. Debugging](/how-to-teach-computational-thinking-to-pre-teens-debugging/15198/ "7. Debugging")
 
 Finding what's broken, understanding why, then fixing it. In that order. *Deeper: systematic investigation rather than frustrated guessing.*
 
@@ -185,7 +192,7 @@ Finding what's broken, understanding why, then fixing it. In that order. *Deeper
 
 {{% callout style="bordered" %}}
 
-#### [8. Decomposition](/how-to-teach-computational-thinking-to-pre-teens-decomposition/15199/ "9. Decomposition")
+#### [8. Decomposition](/how-to-teach-computational-thinking-to-pre-teens-decomposition/15199/ "8. Decomposition")
 
 Every big problem is small problems stacked. *Deeper: the confidence that nothing is too large to start, once you've broken it down.*
 
@@ -193,7 +200,7 @@ Every big problem is small problems stacked. *Deeper: the confidence that nothin
 
 {{% callout style="bordered" %}}
 
-#### [9. Abstraction](/how-to-teach-computational-thinking-to-pre-teens-abstraction/15200/ "10. Abstraction")
+#### [9. Abstraction](/how-to-teach-computational-thinking-to-pre-teens-abstraction/15200/ "9. Abstraction")
 
 Knowing what to ignore is as important as knowing what to attend to. *Deeper: the ability to work at the right level of detail for the problem at hand.*
 
@@ -201,7 +208,7 @@ Knowing what to ignore is as important as knowing what to attend to. *Deeper: th
 
 {{% callout style="bordered" %}}
 
-#### [10. Variables](/how-to-teach-computational-thinking-to-pre-teens-variables/15201/ "11. Variables")
+#### [10. Variables](/how-to-teach-computational-thinking-to-pre-teens-variables/15201/ "10. Variables")
 
 The things that change, and the systems that track them. *Deeper: thinking about state — what a system needs to remember to know what happens next.*
 
@@ -209,7 +216,7 @@ The things that change, and the systems that track them. *Deeper: thinking about
 
 {{% callout style="bordered" %}}
 
-#### [11. Functions](/how-to-teach-computational-thinking-to-pre-teens-functions/15202/ "12. Functions")
+#### [11. Functions](/how-to-teach-computational-thinking-to-pre-teens-functions/15202/ "11. Functions")
 
 Write it once, use it everywhere. *Deeper: the instinct to look for reuse rather than repeat effort.*
 
@@ -217,7 +224,7 @@ Write it once, use it everywhere. *Deeper: the instinct to look for reuse rather
 
 {{% callout style="bordered" %}}
 
-#### [12. Your Own System](/how-to-teach-computational-thinking-to-pre-teens-sherlock-holmes-game/15204/ "13. Sherlock Holmes Game")
+#### [12. Capstone: Sherlock Holmes Game](/how-to-teach-computational-thinking-to-pre-teens-sherlock-holmes-game/15204/ "12. Capstone: Sherlock Holmes Game")
 
 Build something entirely from scratch using all eleven concepts. *Deeper: the experience of taking an idea from brief to finished product, with no template to follow.*
 
@@ -227,7 +234,7 @@ Build something entirely from scratch using all eleven concepts. *Deeper: the ex
 
 ## How to use this series
 
-We did it in 12 days. You might do it in 12 weeks. Some of you will do three concepts and stop and if those three concepts stick, that's a win. The pace is yours. What matters is the direction, not the speed.
+We did it in 12 sessions, close together. You might spread yours over 12 weeks. Some of you will do three concepts and stop and if those three concepts stick, that's a win. The pace is yours. What matters is the direction, not the speed.
 
 **One suggestion:** don't skip the design document. Every session, every concept, every build. It will feel unnecessary the first time. By the third session your child will reach for it automatically. That automatic reach is the habit forming.
 

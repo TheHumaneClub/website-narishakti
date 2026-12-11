@@ -26,7 +26,7 @@ hide_title: true
 
 {{< button text="2026" >}}
 
-### A Parent's Guide: Computational Thinking for Pre-Teens
+### [Parent Guide] Computational Thinking for Pre-Teens
 
 *Part memoir, part guide: building AI-powered games with a nine-year-old, with hands-on activities for ages 8–12.*
 

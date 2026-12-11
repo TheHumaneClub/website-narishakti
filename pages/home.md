@@ -216,17 +216,13 @@ Hi, fellow parent
 
 ThinkFirst began with my 9-year-old daughter, wanting her to use the tools already shaping the world without handing over the joy of discovering what she can figure out herself.
 
-So in April 2026, I started two small projects with her to practise computational and scientific thinking.
+So over the spring of 2026, we ran two small projects together: one in computational thinking, and one in scientific thinking. In both, AI came in only after she had done the thinking. Both became books she designed and wrote.
 
-AI came in only after she had done the thinking.
+In March 2026, we started the computational thinking project. She wanted to build a Sherlock Holmes mystery game. To do that properly, she first had to learn how to design the rules, clues, and logic herself. So we put the finished game on hold and worked through the building blocks one by one. Only after she could think through those pieces on paper did we bring AI in to help build the games.
 
-Both became books she designed and wrote.
+In May 2026, we started the scientific thinking project. She did all the observing, questioning, testing, and recording in a paper journal. AI came in only at the very end, for illustrations.
 
-In the computational thinking project, she wanted to build a Sherlock Holmes mystery game. But to do that properly she first needed to understand how to design the rules, clues and logic herself. So we put the finished game on hold and worked through the building blocks. Only after she could think through those pieces did we bring AI in to help with the building.
-
-In the scientific thinking project she did the observing, questioning, testing and recording entirely in a paper journal. AI came in only at the end, for illustrations.
-
-I couldn’t ban AI, so I built a place where she can use it within boundaries I set. That’s ThinkFirst.
+I couldn’t ban AI, and sitting beside her to hold those lines every single day wasn’t realistic either. So I built a place where she can use AI within boundaries I set. That’s ThinkFirst.
 
 — Dhara
 

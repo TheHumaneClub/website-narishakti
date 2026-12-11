@@ -19,103 +19,55 @@ Three days on one concept changed everything: from a flashy but pointless featur
 
 ---
 
-We spent three days on this one.
-
-Not three sessions but three full days: coming back to the same concept, rebuilding the same game, until it was actually good enough to move on. I'd made a decision at the start of this series: I wasn't going to let us jump topics superficially. If something hadn't landed properly, we weren't moving forward just to keep pace.
-
-Categorisation nearly broke that rule. And then it produced the most sophisticated game she'd built so far.
-
-Three days is a long time when you've set a daily pace and a deadline. I felt the pressure of it more than she did. She was frustrated with the game. I was quietly uncertain about whether holding the line was right. It was. But I want to be honest that in the moment, I didn't know that yet.
+We spent three days on this one. I'd decided early on that we wouldn't move to a new idea just to keep pace. Three days is a long time when you have a daily schedule and a deadline, and in the moment I wasn't sure holding the line was right. It was.
 
 ## Same things. Different groups. Both are correct.
 
-Categorisation, I told her, is the act of grouping things based on a shared attribute or trait. It sounds simple. It is, at the surface. But the interesting question is this: who decided the categories, and why those ones?
+Categorisation is grouping things by something they share. The interesting question is who decided the groups, and why.
 
-I started with something immediate. Vasuda's toys scattered across the living room floor.
+I started with Vasuda's toys, scattered across the living room floor.
 
 "How would you sort these?"
 
-She looked at them. "By type. Soft toys there, rattles there, books there."
+"By type. Soft toys there, rattles there, books there."
 
 "Could you sort them a different way?"
 
-She thought about it. "By colour. Or by which ones she actually plays with versus which ones are just there."
+"By colour. Or by which ones she actually plays with versus which ones are just there."
 
 "Right. Same toys. Completely different groupings. Which one is correct?"
 
 She paused. "All of them?"
 
-"All of them. The category you choose depends on what you're trying to find out. That's the whole point of categorisation."
+"All of them. The category you choose depends on what you're trying to find out."
 
-We talked about libraries next: how the same book could be filed under the author's name, or the subject, or the reading level, or the year it was published. Each system serves a different person trying to find a different thing. There is no neutral way to categorise. Every system reflects a decision about what matters.
-
-She'd been reading an animal encyclopaedia recently, deep into reptiles and amphibians, the kind of reading she does when something catches her interest and she can't put it down. The categories were already there, waiting to become a game.
+A library works the same way. You can file a book by author, subject or reading level, and each system helps a different person find a different thing.
 
 ## How she chose what to build
 
-She knew immediately what she wanted to build. A sorting game around animals: reptiles, amphibians, the creatures she'd just spent a week reading about. 
+She'd just spent a week deep in an animal encyclopaedia, so she knew immediately: a game that sorts reptiles and amphibians.
 
-The first version came back on day one with something I hadn't asked for: a customisation button. The player could add their own categories to the game.
+The first version came with something I hadn't asked for: a button that let players add their own categories. It looked impressive. So I asked her three questions: What does it do? Who is it for? What happens when someone clicks it?
 
-It looked impressive. It felt like a feature.I asked her three questions.
+She got defensive. She'd worked hard on it. I didn't argue, I just kept asking. When she ran out of answers, she decided herself that the button didn't belong, and took it out.
 
-"What does the button do, exactly?" She explained, the player could add a new category name.
-
-"What kind of category would someone add?" She paused. "Why would someone add it?" She didn't have an answer. 
-
-She'd built it because it seemed like a cool thing to offer, without thinking through whether anyone would actually use it, or what they would do with it if they did. It was a feature built for the builder, not the player.
-
-She got defensive when I pushed. She'd worked hard on it. It looked good. She wanted it to be there.
-
-I didn't argue with her. I just kept asking the questions. What does it do? Who is it for? What happens when someone clicks it?
-
-The answers weren't coming. And slowly, without me saying it directly, she arrived at the conclusion herself: the button didn't belong there. She removed it.
-
-I've thought about that moment a lot since. The three questions I kept asking weren't a technique I'd planned. I was genuinely curious whether she had an answer. She didn't. And the absence of an answer did the work I couldn't have done by telling her directly. Some things can only be learned by running out of justification.
-
-But there was a second problem. The game started immediately: before a player who might want to add a category could even make that choice. The flow was broken before the feature could have worked, even in theory.
-
-Flawed thinking had produced flawed software. She could see it now that she was looking.
-
-She rebuilt it with two categories, clean options and no customisation button.
-
-I looked at what she had and felt something was still missing. The game worked. But categorisation is one of the richest concepts in the series. It sits at the foundation of every database, every filing system, every way humans have ever organised knowledge. A simple two-bucket sorting game didn't do justice to that.
-
-I asked her to think more.
+What she had now was a simple two-bucket game. It worked, but I felt there was much more in this idea. I asked her to think more.
 
 ## Staying with the problem for 3 days
 
-Day two, she came back with the same game but with more complex creature names like Gharials. Axolotls, Caecilians. The categories were still the same. The thinking was still the same. She'd made it harder without making it deeper.
+On day two, she came back with the same game and harder creatures: gharials, axolotls, caecilians. It was harder to play, but no more interesting to think about.
 
-This was the gap I was struggling to name. She was adding complexity (more pieces, harder words, more to manage) but not sophistication. The game was more difficult to play. It wasn't more interesting to think about.
+On day three, she came back with Venn diagrams. I asked if she'd want to play a whole game of them. "It might be too boring," she said. But she was confused. Simple wasn't enough, harder wasn't it either, so what was I looking for?
 
-Day three, she came back with Venn diagrams.
+So I explained. Something **complex** has so many parts and rules that it's hard to understand, like a toy with too many pieces and a ten-page manual. Something **sophisticated** uses a clever idea, like a simple toy you understand at once and keep discovering things in. We didn't want a game that was hard to play. We wanted one that made you think harder.
 
-I hesitated. I asked her: would she want to play a game in Venn diagram format?
+She was quiet for a moment. Then she looked at her Venn diagrams. "That's complex. Not sophisticated."
 
-She thought about it for a moment. "It might be too boring," she said.
-
-She'd felt it herself but she was confused about why I'd pushed back, and what exactly I was looking for. She'd tried simple, I'd said go deeper. She'd tried complex, I'd said not quite. She'd tried Venn diagrams and instinctively rejected them herself. She didn't have the language for what the difference was.
-
-So I sat down and explained it.
-
-Complexity, I told her, is how confusing or messy something is because it has many parts and rules that make it harder to understand or fix. Like a toy with too many pieces and a ten-page instruction manual. It's hard to play with. It breaks easily. When something goes wrong, you can't find where.
-
-Sophistication is how clever or smart something is because it uses good ideas to work better or do more. Like a simple toy that does something really cool. You understand it immediately. But the more you play with it, the more you discover.
-
-We don't want to make a game that is hard to play. We want to make a game that makes you think harder.
-
-She was quiet for a moment.
-
-Then she looked at the Venn diagram idea and shook her head. "That's complex. Not sophisticated."
-
-And then she rebuilt the game from scratch.
+And she rebuilt the game from scratch.
 
 ## The design doc
 
-What came back was the Sort-a-thon.
-
-Three levels. Robots competing in real time. A Venn diagram question embedded inside Level 2, not as the whole game, but as one question among many, where it made sense. Edge cases handled: if an option belongs in more than one bucket, a pop-up appears asking the player to think again. Items that could go in multiple places. A "baby sister" filed under Living Things in Level 3 because of course she put Vasuda in the game.
+What came back was the Sort-a-thon: three levels, robots to race, and a pop-up asking you to think again when something belongs in two places.
 
 Here is exactly what she wrote:
 
@@ -182,25 +134,18 @@ There are three levels: Easy, Medium, Hard. If you succeed in all of them you be
 
 {{% /callout %}}
 
-Look at Question 2, Level 2. She took the concept she'd rejected as a standalone game (Venn diagrams) and placed it exactly where it belonged: as one question inside a larger game, where the overlap mechanic added genuine thinking without dominating the experience. That's the sophistication vs complexity distinction applied in practice. She didn't explain it that way. She just built it that way.
+Look at Question 2 in Level 2. A whole game of Venn diagrams was boring, but one question inside a bigger game was just right.
 
-And "baby sister" under Living Things in Level 3. She put Vasuda in the game. Of course she did.
+And in Level 3, "baby sister" is filed under Living Things. Of course she put Vasuda in the game.
 
 ## Design → Build → Ship
 
-With the design doc done, she opened ChatGPT.
+Her design had more than thirty specific instructions, and she got the game she wanted in one attempt. In her words: *"This time, I was better at prompt writing. I didn't have to send 12 whole messages to ChatGPT at one go. I thought, wrote and then got the output I had wanted at once."*
 
-Her prompt this time runs to more than thirty specific instructions: interaction details, edge cases, visual specifications, robot behaviour, level transitions, pop-up logic for items that belong in multiple buckets. And she got the output she wanted in one attempt.
+Then she played it herself and fixed what bothered her as a player. The Play Again button now cleared the Game Over screen. The robots' timing was fixed. And the options moved above the buckets, where your eye goes first.
 
-She put it in her own words afterwards: *"This time, I was better at prompt writing. I didn't have to send 12 whole messages to ChatGPT at one go. I thought, wrote and then got the output I had wanted at once."*
-
-Then she tested it herself before anyone else could. Five fixes in the second commit:
-
-The customisation button was gone. The Play Again button was actually working this time, with the Game Over screen clearing properly when clicked. The robots, starting immediately instead of waiting. The options, moved above the buckets where a player's eye naturally goes before deciding where to drop something. Small change. Obvious once you see it.
-
-Each fix came from her playing her own game as a player, not as the person who built it. That shift in perspective is what produced five clean changes in a single pass.
-
-Three sessions in, the thinking was clean enough that the build almost took care of itself.
+**For parents, the boundary that mattered:** nothing stayed in the game unless she could say what it did and who it was for. AI will build any feature you ask for, however pointless, so that check has to come from your child, with you asking the questions.
+{.parent-note}
 
 ![](/media/2026/04/Sort-a-thon1-ezgif.com-video-to-gif-converter.webp)
 
@@ -208,49 +153,29 @@ Three sessions in, the thinking was clean enough that the build almost took care
 
 ## What this is actually building
 
-The customisation button is what I keep coming back to.
+The button is what I keep coming back to. She removed it not because I said it was wrong, but because she couldn't explain who it was for. Many adults take years to learn that.
 
-She built it because it seemed cool. She defended it when I questioned it. And then, without me telling her to remove it, she arrived at the conclusion herself through three questions she couldn't answer: what does it do, who is it for, why would someone use it.
-
-That moment, a feature removed not because someone said it was wrong but because she couldn't justify its existence, is one of the most professional instincts in product design. Features get built because they seem impressive. They get removed when no one can explain who they serve. Most people spend years in professional environments before they internalise that discipline. She encountered it on day one of a three-day struggle with a concept that refused to be rushed.
-
-The three days matter too. I could have let her move on after the simple two-bucket game. It worked. It demonstrated categorisation. We could have ticked the box and gone to concept four.
-
-But the box wasn't the point. The depth was the point. And depth took three days of her coming back, rebuilding, getting pushed back on, getting confused, getting a new framework to think with, and then arriving at a game that was genuinely more sophisticated than anything she'd built before.
-
-The Sort-a-thon has a Venn diagram in Level 2. She understood, after the complexity vs sophistication conversation, that a Venn diagram as one question inside a larger game is sophisticated. A Venn diagram as the whole game is just complex.
-
-She made that call herself. On day three, after two days of not quite getting there.
+And she needed to build it to see the problem. The three days weren't wasted. They were how she learned it.
 
 Categorisation is where she learned that good thinking takes time. ⚡️
 
-What I understand now that I didn't then: the customisation button wasn't a mistake she made. It was a prototype she needed to build in order to see the problem. You can't show someone a feature doesn't serve the player by describing it. You have to build it, look at it, and ask the three questions. The three days weren't wasted. They were the method.
-
-## What's next
-
-The Sort-a-thon is sitting on her laptop. She hasn't asked a friend to test it yet which means the bugs are still hiding, waiting for someone who doesn't know the rules to find them.
-
-The Sherlock Holmes game is still in the backlog. She stopped asking about it after day two of this concept. I think she understood, somewhere in the three days, that the tools she's building are real and the backlog is not just a way of saying no.
-
-Next up is cause and effect: if this happens, then that follows, and the moment she traced a chain of consequences so far forward that she surprised herself with where it ended.
-
 ## Your turn
 
-Use this section as a reference before and after the session. The memoir above is our story. This is the kit that you can follow.
+Use this before and after the session.
 
-#### The concept
+#### 1. Read first
 
-Categorisation is grouping things by a shared attribute. At 8–12 the interesting question is not how to sort but who decided the categories and why those ones. The same objects sorted differently are both correct. Your child already categorises instinctively. This session makes that instinct deliberate and asks: what are you trying to find?
+Read **Categorisation and the Friend Problem** together, away from the AI. It's Story 3 of Sabi's book, [Computational Thinking for Pre-Teens](/books/computational-thinking-for-pre-teens/), in the printed and Kindle editions.
 
-This session may take more than one sitting. Categorisation is richer than it first appears and a game that does it justice takes time to design well. If the first version feels too simple, stay with it. The three days in this post are not a cautionary tale. They are the process working as intended.
+#### 2. The concept & Anchor
 
-Green flag: your child questions a category choice unprompted: 'but what about this one, it could go in either group.' That's the concept at its most sophisticated.
+**The concept:** categorisation is grouping things by something they share. The same things can be sorted in different ways and all be correct, so the real question is: what are you trying to find?
 
-#### Try this
+This may take more than one sitting. If the first game feels too simple, stay with it.
 
-Pick anything in the room and sort it three different ways. Then ask which sorting system is most useful, and for whom. A librarian sorts differently from a child looking for something to read on a rainy afternoon. Both systems are correct. Neither is neutral. That observation , that sorting is always in service of a purpose, is the whole concept in one conversation.
+**Try this:** pick anything in the room and sort it three ways. Which way is most useful, and for whom?
 
-#### Before the design challenge: a screen-free activity (15 minutes)
+**Before the design challenge: a screen-free activity (15 minutes)**
 
 {{% callout style="notification" %}}
 
@@ -262,7 +187,73 @@ No screens. Just objects, rules, and the discovery that the same things can be o
 
 {{% /callout %}}
 
-#### Going further
+#### 3. Think first
+
+Before anything is opened, your child writes these five lines on paper or in a doc:
+
+{{% callout style="bordered" %}}
+
+1. **What am I building?** A sorting game about ______.
+2. **What are my buckets, and why those?** One sentence on what each grouping helps you find.
+3. **What goes where?** At least eight items, each with its bucket.
+4. **Which items could go in two places?** Pick at least one, and decide what the game does with it.
+5. **How does it end?** You win when ______. The game is over when ______.
+
+{{% /callout %}}
+
+Line 4 is where the thinking is. Don't rush it, even if it takes another day.
+
+#### 4. Prompt second
+
+**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their buckets and trickiest items. For facts, like whether a newt is a reptile or an amphibian, switch to **Curiosity & research** and check a book too.
+
+Two lines worth adding to your **Stop** list in ThinkFirst:
+
+- Choosing my categories or sorting my items
+- Suggesting new features for my game
+
+**Then build it, with you beside them.** ThinkFirst doesn't write code, so open ChatGPT or another AI tool. Your child fills in the blanks, pastes this, and adds their design underneath:
+
+{{% callout style="bordered" %}}
+
+```text
+Build a sorting game from my design below, as a single HTML file in black and white that works on a phone.
+
+The player drags each item into a bucket. If an item can go in more than one bucket, show a message that says ______. The player wins when ______. The game is over when ______.
+
+Use my buckets and my items exactly as I wrote them. Don't add items, buckets or features. If you think something is in the wrong bucket, tell me and let me decide.
+
+My design:
+```
+
+{{% /callout %}}
+
+When it's built, have them play it as a player and write down what feels wrong.
+
+#### 5. Watch for
+
+**Green flags.** Resist the urge to jump in when you see these:
+
+- They question a choice on their own: "but this one could go in either group."
+- They find another way to sort the same things.
+- They remove something because it doesn't help the player.
+
+**Red flags,** and what you can say:
+
+- They ask the AI which bucket something goes in. *"What are you trying to find out? Which bucket helps with that?"*
+- They keep adding features because they look cool. *"What does it do? Who is it for? What happens when someone clicks it?"*
+
+#### 6. Remix & Teach
+
+**Remix (5–10 minutes):** keep the same items and invent new buckets. Which items are now hard to place?
+
+**Teach:** ask them to explain to someone else, "How can the same toy belong in two different groups, and both be right?"
+
+#### 7. Beyond games
+
+When revising for a test, ask them to sort their notes into groups they name themselves, and say why. If AI sorts the notes, they skip the part that makes it stick.
+
+**Going further**
 
 {{% callout style="notification" %}}
 

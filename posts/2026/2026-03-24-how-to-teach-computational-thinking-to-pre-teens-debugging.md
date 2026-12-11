@@ -1,5 +1,5 @@
 ---
-title: "8. Debugging"
+title: "7. Debugging"
 date: "2026-03-24T09:00:05+05:30"
 lastmod: "2026-06-05T15:17:22+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-debugging"
@@ -19,33 +19,25 @@ Every session had produced something broken. This is where we stopped treating t
 
 ---
 
-The construction game's sequencing error. The pattern game's two bugs her friend found. The categorisation game's Play Again button. The midnight quest's conditions that only made sense in her head. Every session had produced something broken that needed finding and fixing.
+The construction game's roof step. The two bugs her friend found in the pattern game. The Play Again button. The quest that only made sense in her head. Something had broken in every session.
 
 ## That's not right. Let's fix it.
 
-She'd watched Project Hail Mary recently. One of the film's central mysteries is what is happening to the sun. Scientists have noticed it dimming slightly each year. That's the symptom. The cause is unknown.
+She'd recently watched *Project Hail Mary*, where the sun is slowly dimming and nobody knows why. The hero doesn't panic or guess. He collects data, forms an idea about the cause, tests it, and finds the culprit: a tiny organism feeding on the sun. The debugging is the plot.
 
-The character doesn't panic. He doesn't guess. He collects data, examines patterns, forms a hypothesis about what organism could be consuming enough solar energy to cause measurable dimming across an entire star. He tests it. He finds the Astrophage, a microscopic organism that feeds on stars. Every step follows from evidence. Nothing is assumed. The debugging process is the plot.
+A few weeks earlier, she'd brought me a maths answer that was wrong. Instead of redoing the whole sum, we went line by line until we found it: a multiplication mistake on the third line that had thrown off everything after it.
 
-A few weeks earlier she'd come to me with a maths problem. Her answer was wrong and she didn't know why. We didn't start by redoing the whole sum. We went line by line: which step introduced the error? Was the method correct but the arithmetic wrong? We isolated the mistake to the third line. A multiplication error that had propagated through every subsequent step. Fix the step, the rest follows.
-
-That's the instinct debugging requires. Not starting over. Finding the exact point where things went wrong.
-
-What I didn't say to her during the maths problem, but thought, was that this was the moment I'd been waiting for across seven sessions. Not the game. Not the design doc. The moment she stopped wanting to start over and started wanting to find it. That shift, from 'let me redo this' to 'let me find where it went wrong,' is the debugging instinct. It showed up in a maths problem before it showed up in a game.
+That shift, from "let me redo this" to "let me find where it went wrong", was the moment I'd been waiting for. It showed up in maths before it showed up in a game.
 
 ## How she chose what to build
 
-She came to this session with the concept already mapped.
+She arrived knowing what she wanted: a game where the player is the debugger. Find the odd one out, the wrong step, or the difference between two pictures.
 
-A game that tests the player's ability to spot the mistake: the odd one out, the wrong step in a sequence, the difference hiding between two apparently identical images. The player is the debugger. The game presents broken things and asks: what's wrong here?
+She wrote the puzzles herself. A pinch of salt slipped into the steps for building a house. "Pour the batter out of the window" hidden in a cake recipe. An owl with two claws instead of three.
 
-She worked through the questions independently. The construction steps with a pinch of salt inserted between laying the foundation and building the walls. The cake recipe with "pour the batter out of the window" sitting between legitimate steps. The owl with two claws instead of three. The cat with two whiskers on each side instead of three.
+A good bug hides among things that look right. You only catch it if you're really reading.
 
-A good bug is hidden but findable. Obvious once you see it, invisible until you look carefully. The wrong step in the cake recipe works because every other step is plausible. The absurdity of pouring batter out of a window only lands after you've read through the legitimate steps and your guard is down.
-
-Her first version asked players to not only identify the wrong step but reorder the remaining steps correctly. She built it, tested it, and stepped back.
-
-Too complex. The game was asking the player to do two things at once: spot the bug and fix the sequence, when the concept was about spotting the bug. She simplified to identification only. One task, done well, rather than two tasks done partially.
+Her first version also asked players to put the remaining steps back in order. She tried it and decided that was too much. The game was about spotting the bug, so she cut the rest.
 
 ## The design doc
 
@@ -95,17 +87,16 @@ Options: Line the baking cup with oil / Gather the ingredients / Pour the batter
 
 {{% /callout %}}
 
-Look at Question 3 and Question 6. The construction steps and the cake recipe. The construction sequence was the very first game she built in this series. She knew exactly how it should look, which made the wrong step easy to design. The mistakes are absurd only if you're paying attention. If you're skimming, they slide past.
-
-That's what a well-designed bug does. It hides in plain sight.
+Look at Question 3. It's the construction sequence from the very first game she built, now with a bug hidden inside it.
 
 ## Design → Build → Ship
 
-One version came back with the wrong step questions asking the player to reorder the remaining steps after identifying the error. She recognised immediately it was too complex and sent a single correction prompt: identification only, not reordering.
+The first version still asked players to reorder the steps. One correction prompt, identification only, and the second version was the final one.
 
-The second version was the final version.
+Then she played it herself before closing the laptop. The testing habit that once needed a friend was starting to arrive on its own.
 
-She tested it herself before closing the laptop. It was the first session where she actively played her own game as a player before declaring it done. The testing instinct that had needed a friend to find bugs in the pattern game was starting to arrive on its own.
+**For parents, the boundary that mattered:** she played the game herself and said exactly what was wrong before asking ChatGPT to change anything. "It's broken, fix it" hands the debugging to the AI. "This part does that, and it should do this" keeps it with your child.
+{.parent-note}
 
 ![](/media/2026/03/TheBugTest-ezgif.com-video-to-gif-converter.webp)
 
@@ -113,53 +104,29 @@ She tested it herself before closing the laptop. It was the first session where 
 
 ## What this is actually building
 
-The scope reduction is what I keep coming back to.
+What I keep coming back to is that she cut something that worked. Reordering the steps wasn't broken. It just didn't belong. Many adults can't bring themselves to remove something they've built. She did it at nine, without being asked.
 
-She built the more complex version first: spot the bug and fix the sequence. It worked technically. She looked at it and decided it was wrong. Not broken. Wrong. It was asking the player to do two things when the concept required only one.
-
-That decision to simplify is harder than it sounds. She'd built something. It functioned. Removing a feature from something that works requires a clearer sense of purpose than building the feature in the first place. You have to know what the thing is for well enough to know what doesn't belong in it.
-
-She knew. She cut it.
-
-I've seen this moment in professional contexts. The decision to remove something that works because it doesn't serve the purpose. It is genuinely hard. Most people don't make it. They keep the feature because they built it, because removing it feels like going backwards. She made it at nine, on her seventh game, with no prompting. I wrote it down that evening.
-
-The maths problem is the other image that stays with me. She'd wanted to redo the whole sum. Going line by line felt slower, more effortful, less satisfying than starting fresh. But starting fresh would have hidden the error rather than found it. The error would have come back.
-
-She knows the satisfaction of finding a bug now, really finding it, at its source, understanding why it happened. She designed a game that produces that feeling on purpose. The questions are good because she wrote them from that place.
+And the maths problem. Starting fresh would have felt easier, but the mistake would have come back.
 
 Debugging is where she learned that fixing things properly is slower than starting over, and worth it. ⚡️
 
-What I understand now: the construction sequence question in The Bug Test is a callback to session one. She used the first game she ever built as the material for a debugging question in session seven. She'd held that sequence in her head for seven sessions, accurate enough to hide a bug inside it. That's not coincidence. That's the series accumulating.
-
-## What's next
-
-She asked immediately.
-
-I told her: decomposition. Breaking big problems into small ones.
-
-She thought about it. "Isn't that what we've been doing the whole time?"
-
-Almost. Doing it instinctively and doing it deliberately are different things. Next session we name it, define it, and build around it.
-
 ## Your turn
 
-Use this section as a reference before and after the session. The memoir above is our story. This is the kit for you to try.
+Use this before and after the session.
 
-#### The concept
+#### 1. Read first
 
-That one habit, precise description before any action, transfers to every kind of problem solving your child will ever do. It works for maths errors, broken plans, relationship misunderstandings, and software bugs. The domain doesn't matter. The process is the same.
+Read **Debugging and Pokey’s Bridge** together, away from the AI. It's Story 7 of Sabi's book, [Computational Thinking for Pre-Teens](/books/computational-thinking-for-pre-teens/), in the printed and Kindle editions.
 
-Debugging is finding and fixing mistakes, but that description undersells it. Debugging is structured problem-solving. The discipline of moving from symptom to hypothesis to test to fix, without skipping steps or guessing randomly.
+#### 2. The concept & Anchor
 
-Green flag: your child says 'I think the problem is in this step because...' rather than 'it's broken.' That because is what you're listening for.
+**The concept:** debugging is finding and fixing mistakes without guessing. The habit to build is: describe before you fix. Not "it's broken" but "what exactly is wrong, and where did it first go wrong?"
 
-#### Try this
+That habit works for maths, broken plans and misunderstandings too.
 
-Next time something goes wrong, anything, not just in a game, ask them to describe what happened before touching anything. Not to fix it. Just to describe it. What is the symptom? When did it first appear? What was different about the moment it went wrong? That discipline, describe before fix, is the whole concept in one habit.
+**Try this:** next time something goes wrong, ask them to describe it before touching anything. What happened? When did it start?
 
-Debugging is finding and fixing mistakes. The discipline is more specific than that. It is moving from symptom to hypothesis to test to fix, without skipping steps or guessing. At 8–12 the key instinct to build is: describe before fixing. Not 'it's broken' but 'what exactly is wrong, and where did it first go wrong?'
-
-#### Before the design challenge: a screen-free activity (15–20 minutes)
+**Before the design challenge: a screen-free activity (15–20 minutes)**
 
 {{% callout style="notification" %}}
 
@@ -167,11 +134,77 @@ Prepare a set of instructions for a simple task like getting dressed, making a s
 
 Ask your child to follow the instructions exactly, even when something seems wrong. After they hit the errors: don't fix anything yet. Ask them to describe each problem precisely: what is wrong, and where did it first appear? Then fix one at a time, testing after each fix.
 
-This is the full debugging process in a physical context: symptom, hypothesis, test, fix. All three bug types:wrong step, wrong order, missing step are also the three question types in The Bug Test. The physical version primes the concept before the game introduces the vocabulary.
+This is the full debugging process in a physical context: symptom, hypothesis, test, fix. All three bug types: wrong step, wrong order, missing step are also the three question types in The Bug Test. The physical version primes the concept before the game introduces the vocabulary.
 
 {{% /callout %}}
 
-#### Going further
+#### 3. Think first
+
+Before anything is opened, your child writes these five lines on paper or in a doc:
+
+{{% callout style="bordered" %}}
+
+1. **What am I building?** A spot-the-mistake game about ______.
+2. **What are my broken things?** At least five: an odd one out, a wrong step, or a missing one.
+3. **What's the bug in each, and why is it wrong?** One sentence each.
+4. **How is it hidden?** A good bug is hard to see at first and obvious once you find it.
+5. **How does it end?** You win when ______. The game is over when ______.
+
+{{% /callout %}}
+
+Line 4 is where the thinking is. Try each puzzle yourself. If you spot it instantly, ask them to hide it better.
+
+#### 4. Prompt second
+
+**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their puzzles. Working out what makes a bug tricky is their job.
+
+Two lines worth adding to your **Stop** list in ThinkFirst:
+
+- Making up the mistakes in my puzzles
+- Finding or fixing the bug for me
+
+**Then build it, with you beside them.** ThinkFirst doesn't write code, so open ChatGPT or another AI tool. Your child fills in the blanks, pastes this, and adds their design underneath:
+
+{{% callout style="bordered" %}}
+
+```text
+Build a spot-the-mistake game from my design below, as a single HTML file in black and white that works on a phone.
+
+The player sees each puzzle and picks what's wrong. They win when ______. The game is over when ______.
+
+Use my puzzles and answers exactly as I wrote them. Don't add any, and don't make the mistakes easier to spot. When I report a bug, fix only that bug and tell me what had caused it.
+
+My design:
+```
+
+{{% /callout %}}
+
+When something goes wrong, have them say three things before typing: what I did, what I expected, what happened instead.
+
+#### 5. Watch for
+
+**Green flags.** Resist the urge to jump in when you see these:
+
+- They say "I think the problem is here because…", not just "it's broken".
+- They look for the exact step instead of starting over.
+- They test their own game before calling it done.
+
+**Red flags,** and what you can say:
+
+- They paste something broken into the AI and type "fix it". *"What did you expect to happen? What happened instead?"*
+- They want to scrap everything. *"Where did it first go wrong? Let's go one step at a time."*
+
+#### 6. Remix & Teach
+
+**Remix (5–10 minutes):** hide two mistakes in one puzzle. Can the player find both?
+
+**Teach:** ask them to explain to someone else, "Why should you describe a problem before you try to fix it?"
+
+#### 7. Beyond games
+
+When a maths answer is wrong, ask them to find the first mistake line by line. Then they can ask AI, "I think I went wrong at line three. Can you ask me a question about it?" instead of asking for the answer.
+
+**Going further**
 
 {{% callout style="notification" %}}
 

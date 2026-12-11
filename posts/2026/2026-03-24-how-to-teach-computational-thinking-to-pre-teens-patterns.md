@@ -19,41 +19,29 @@ She said she already knew patterns. She was right. But knowing a pattern and exp
 
 ---
 
-She'd barely closed the construction game before she asked what was next.
+She'd barely closed the construction game before she asked what was next. I told her: patterns.
 
-What was coming after sequencing? What would the next game be about? She'd gone from reluctant participant on day one to someone already thinking about the series as a series.
+"I already know patterns," she said. "We do them in math all the time."
 
-I told her: patterns.
-
-She didn't even pause. "I already know patterns," she said. "We do them in math all the time."
-
-She was right. So instead of explaining what a pattern is, I started somewhere else entirely with what she hadn't yet asked.
-
-The moment she said that, I felt the specific challenge of this session. Teaching something to someone who thinks they already know it is harder than teaching something new. I needed to find the question she hadn't asked yet, not the answer she already had. That's a different kind of preparation.
+She was right. Teaching something to someone who thinks they already know it is harder than teaching something new. So instead of explaining what a pattern is, I had to find the question she hadn't asked yet.
 
 ## Spotting a pattern is easy. Explaining one is harder.
 
-Sabi had been recognising patterns long before this session. In leaves on our walks: Gulmohar leaves pair evenly along the stem while Jacaranda leaves have one extra at the tip, making them 2n and 2n+1. In barcodes at the supermarket, where the width and spacing of black bars encode numbers into a visual pattern any scanner can read. In music, where a melody repeats with small variations and your brain recognises it as the same song even when the key changes. In the Olympiad problems she'd been working through since she was 6 years. The kind that ask: what comes next? What's the rule?
+Sabi had been spotting patterns for years: in Olympiad problems, in music, in supermarket barcodes, and in leaves on our walks (Gulmohar leaves pair evenly along the stem, while Jacaranda leaves have one extra at the tip).
 
-What she hadn't done was ask the next question: why does this pattern exist, what causes it, and when does it break?
+What she hadn't asked was why a pattern exists, and when it breaks.
 
-Spotting a pattern is the entry point. Understanding its structure is the thing.
+So I asked her: what's the difference between a pattern you can predict and a pattern you can explain?
 
-I asked her: what's the difference between a pattern you can predict and a pattern you can explain?
+"Predicting is just... seeing what comes next. Explaining is knowing why."
 
-She thought about it. "Predicting is just... seeing what comes next. Explaining is knowing why."
+Exactly. If your child gets there quickly, ask for a pattern they can predict but can't yet explain. Nature is full of them. That gap is where the session lives.
 
-That's exactly it. And explaining is harder.
+Then I used one from home. When her baby sister Vasuda was born, I tracked her feeds, sleep and diapers for twelve weeks, more than 3,000 rows of data. Sabi had seen the charts on my laptop. In them I'd found that on evenings when Vasuda had two back-to-back feeds between 8pm and 10:30pm, her first stretch of sleep was consistently 90 minutes longer.
 
-If your child lands on that answer quickly, push one level further: can they give you an example of a pattern they can predict but not yet explain? The patterns in nature tend to produce this. They can see the Gulmohar pairs but they can't yet tell you why the leaf arrangement follows a mathematical rule. That gap is exactly where the session lives.
+I asked Sabi if she'd noticed.
 
-We didn't start with abstract number sequences. I didn't have to look far for an example she already knew. When her baby sister Vasuda was born earlier this year, I did what I always do. I tracked everything. Feeds, sleep, diapers, tummy time, across twelve weeks and more than 3,000 rows of data. Sabi had watched me do this. She'd seen the charts on my laptop at the kitchen table, asked questions about the colours, noticed the lines going up and down.
-
-What I'd found in that data was this: on evenings when Vasuda had two back-to-back feeds between 8pm and 10:30pm, her first sleep stretch that night was consistently 90 minutes longer. Every time. The pattern was so reliable that once I saw it in the data, I could predict a good night before it happened.
-
-I asked Sabi: had she noticed that pattern?
-
-She thought about it. "I remember you saying she'd had a good evening. And then she slept well."
+"I remember you saying she'd had a good evening. And then she slept well."
 
 "Right. So you noticed it too. You just hadn't looked at why."
 
@@ -61,15 +49,9 @@ She thought about it. "I remember you saying she'd had a good evening. And then 
 
 "Exactly."
 
-That conversation opened something. A pattern isn't just something that repeats. It's a signal hiding inside noise. The data doesn't create the pattern. The pattern was always there. The data just makes it visible.
+Some patterns are perfectly regular, like a number sequence. Others, like a baby's feeding, are a real signal hidden in noise. Learning to tell them apart, and to ask why, is how experts see what beginners miss. It's also how computers learn to recognise faces and filter spam.
 
-This matters for computational thinking because computers deal with both kinds of patterns: the perfectly regular ones, like a number sequence with a strict mathematical rule, and the messier ones, like a baby's feeding behaviour, where the signal is real but the noise is loud. Learning to distinguish between them, and to ask why a pattern exists rather than just noticing that it does, is where the real thinking begins.
-
-Pattern recognition, I told her, is how intelligence gets efficient. It's why an experienced analyst can look at a chart and immediately know where to investigate when a beginner just sees lines. It's why a chess grandmaster sees the board differently from a beginner. And it's how computers learn to recognise faces, filter spam, and generate music.
-
-"So we're going to build a game around it," I said.
-
-She didn't need much convincing.
+"So we're going to build a game around it," I said. She didn't need much convincing.
 
 ## How she chose what to build
 
@@ -77,23 +59,15 @@ Day two, she sat down with her notebook already open.
 
 "I want to do number patterns," she said. "Like the Olympiad questions."
 
-She'd been doing mathematical pattern problems in competitions for a 3 years now (triangular numbers, letter sequences, skip patterns) and she knew exactly what made them interesting: the moment when you think you've found the rule, and then the sequence throws something unexpected at you.
+She'd been solving them in competitions for three years, and knew what made them hard: sequences that look simple but aren't, where you have to find the rule behind the gaps. She wanted to challenge other kids the same way.
 
-More importantly she already knew what made them hard. The sequences that looked simple but weren't. The ones where the gap between numbers wasn't constant but where you had to find the rule governing the gaps themselves.
-
-She wanted to build something that would challenge other kids the same way.
-
-I didn't redirect this one. I just asked her to write it down before we touched anything.
+I didn't redirect this one. I just asked her to write it down first.
 
 ## The design doc
 
-She sat with her notebook for twenty minutes. What came back was more sophisticated than day one in every dimension.
+Twenty minutes later she had three levels, each with five questions she'd written herself, a timer and shuffled questions.
 
-Three levels (Easy, Medium, Hard), each with five questions she had written herself from her Olympiad preparation. A fifteen-minute timer per level. Multiple choice with four options. Shuffled questions on every new game.
-
-And then, buried in the instructions at the bottom: two robots competing against the player. Progress bars for the robots and the user. If either robot finished first, the game was over. The player lost.
-
-She'd invented an opponent. Nobody told her to. It wasn't in any brief I'd given her.
+She also wanted two robots racing the player, with progress bars. If a robot finished first, you lost. Nobody had suggested an opponent.
 
 Here is exactly what she wrote:
 
@@ -150,15 +124,11 @@ There are three levels. Level 1 — Easy. Level 2 — Medium. Level 3 — Hard.
 
 {{% /callout %}}
 
-Look at the Level 3 questions. Triangular numbers, Pascal's triangle, sequences where the rule governs the gaps between gaps. She wrote these from years of competition preparation. She knew exactly how hard to make them because she'd been stumped by them herself.
-
-And she added robots as actual opponents with progress bars moving in real time, racing her to the finish.
+Look at the Level 3 questions. She knew exactly how hard to make them, because she'd been stumped by questions like these herself.
 
 ## Design → Build → Ship
 
-With the design doc done, she opened ChatGPT. She was deliberate this time. She typed everything out carefully: every rule, visual requirement and constraint.
-
-Here is roughly what she typed:
+On day one, her long, tangled instructions took twelve attempts to get right. This time she'd put all the thinking into the design doc, so the prompt could be one line, with the doc pasted under it:
 
 {{% callout style="bordered" %}}
 
@@ -168,23 +138,16 @@ Make a pattern quiz game as a single HTML file
 
 {{% /callout %}}
 
-That's it. Then she pasted the full design doc because all instructions were mentioned in the document itself.
+The first version was good. Then she asked for emojis, a small change.
 
-The first output was good. Better than day one's first attempt and the reason was visible in the prompt itself. On day one she'd written a paragraph of tangled instructions that took twelve attempts to untangle. This time the prompt was one sentence. She'd moved all the thinking into the design doc and kept the prompt clean. She'd realised, somewhere between day one and day two, that the prompt isn't where the thinking happens. The design doc is. The prompt is just the instruction to start.
+The AI changed the questions. It swapped her carefully built sequences for simpler ones, and broke the confetti too.
 
-Then she wanted to add emojis to the questions. Small change, she thought. One prompt.
+She was frustrated, then curious. She pulled the prompt apart, separated how the game should look from what it should say, and added: *"Do not touch the questions. Only add emoji decorations around them."* It worked.
 
-The AI changed the questions.
+Afterwards she told me you can't jumble your words with a computer. Instructions for the computer and rules for the player have to be kept clearly apart, or it gets confused.
 
-Not the emojis, the questions themselves. It rewrote her carefully constructed Olympiad sequences, replacing them with simpler versions that bore no resemblance to what she'd written. The confetti also broke. Two things went wrong when she'd only asked to change one.
-
-She was frustrated. Then she was curious.
-
-She pulled the prompt apart. Separated the visual instructions from the content instructions. Specified explicitly: *"Do not touch the questions. Only add emoji decorations around them."*
-
-It worked.
-
-This is what she told me afterwards: when you ask a computer to do something, you can't jumble your words. There has to be a clear set of instructions for the computer and a clear set of rules for the user. If they're mixed up, the computer gets confused. She'd figured this out herself, through the frustration of watching an AI misinterpret her own unclear thinking. She'll carry this lesson into every build from here.
+**For parents, the boundary that mattered:** the questions were hers, and the AI was not allowed to change them. It took one broken build for us to say that out loud. Say it before you start: decorate around my work, but don't rewrite it.
+{.parent-note}
 
 ![](/media/2026/04/NumberPatterns-ezgif.com-video-to-gif-converter.webp)
 
@@ -192,60 +155,29 @@ This is what she told me afterwards: when you ask a computer to do something, yo
 
 ## What this is actually building
 
-The moment that stayed with me wasn't the game.
+What stayed with me wasn't the game. It was that she didn't ask me what had gone wrong. She worked it out, then wrote the rule that would stop it happening again: *"Keep emojis only in the celebration screen, not inside the questions."* The tool taught her something I couldn't have.
 
-It was what the emoji incident taught her.
-
-She didn't ask me what had happened. She pulled the prompt apart herself, separated the two, and added one line that hadn't existed before: *"Keep emojis only in the celebration screen, not inside the questions."*
-
-That line came entirely from understanding, in that moment, exactly what had gone wrong and why. She didn't just fix the problem. She wrote the rule that would prevent it happening again. The frustration was the lesson. The tool taught her something I couldn't have taught directly.
-
-The robots tell the same story from a different angle. Nobody suggested opponents with progress bars. She added them because she knew, from years of playing games, that losing to something feels different from running out of time. That's empathy in design and it came from the same place as the separated instructions. Her own experience, turned into a deliberate decision.
+The robots showed the same thing. From years of playing games, she knew that losing to someone feels different from running out of time. She was designing from her own experience as a player.
 
 Patterns is where she started surprising me. ⚡️
 
-I didn't tell her that at the time. I wrote it down that evening. There's a specific feeling when your child does something you didn't prompt and couldn't have predicted. It's different from pride. It's more like relief. Like something you were hoping for but hadn't dared to expect actually arrived.
-
-What I understand now that I didn't then: the robots were the tell. Not the game, not the Olympiad questions, not even the emoji incident. The robots were the moment she stopped executing a format and started designing from her own experience as a player.
-
-## What's next
-
-The number puzzle game is sitting on her laptop, complete through all three levels. She made her friend play it over the weekend and watched carefully.
-
-Two bugs surfaced immediately.
-
-- The first: even when a wrong answer triggered "Game Over" on screen, the player could keep clicking options until they stumbled onto the right one. The game over screen was showing but the game wasn't actually over.
-- The second: even when a robot crossed the finish line first, the game didn't stop. The player could keep going, finish all the questions, and effectively pretend the loss hadn't happened.
-
-She hadn't caught either of these herself. They only appeared when someone else played, someone who hadn't designed the game and didn't feel bound by how it was supposed to work.
-
-She wants to fix both.
-
-That's a lesson we'll come back to properly in week seven, when we get to debugging. But she's already discovered the most important thing about bugs: they hide in the gap between how you intended something to work and how someone else actually uses it. You can't find that gap by yourself. You need someone who doesn't know the rules.
-
-The Sherlock Holmes game is still in the backlog. Every session she asks and every session I say: not yet, one more tool first.
-
-Next up is categorisation: how you group things changes what you can find, and what stays invisible. And the afternoon she spent reorganising her entire bookshelf by a system nobody else could understand, which turned out to be exactly the right place to start.
-
 ## Your turn
 
-Use this section as a reference before and after the session. The memoir above is our story. This is the kit is for you to try.
+Use this before and after the session.
 
-#### The concept
+#### 1. Read first
 
-A pattern is a repeating structure. At age 8–12 the interesting question is not what repeats but why it repeats and when it breaks. Your child already spots patterns. They've been doing it since they were a toddler. This session shifts them from spotting to explaining. Those are different skills and the gap between them is where the thinking actually happens.
+Read **Patterns and the Trio’s Fight** together, away from the AI. It's Story 2 of Sabi's book, [Computational Thinking for Pre-Teens](/books/computational-thinking-for-pre-teens/), in the printed and Kindle editions.
 
-The baby's feeding data example in this post is the best way to open the concept if you have any data from your own life. If not, sports results, weather across a week, or a child's reading log all work. The point is a real-world signal with noise, not a clean mathematical sequence.
+#### 2. The concept & Anchor
 
-Green flag to watch for: your child makes a prediction before seeing the answer and can tell you the rule behind it, not just what comes next but why.
+**The concept:** a pattern is a repeating structure. Your child already spots them. This session moves them from spotting to explaining: why does it repeat, and when does it break?
 
-#### Try this
+A real, slightly messy example works best: sports results, a week of weather or their reading log.
 
-Ask them to find a pattern in something from your own life this week. Not a textbook sequence but something real and slightly messy. Then ask: can you predict what comes next? And can you explain why the pattern exists? The second question is harder. A child who gets stuck on the second question has found exactly the gap the session is trying to close.
+**Try this:** ask them to find a pattern from your own week. Can they predict what comes next? Can they explain why? If they get quick at it, show them something that might just be coincidence, and ask what they'd need to see to be sure.
 
-If they land on an answer quickly, push one level further: give them an example of something that looks like a pattern but might be coincidence. Ask what they would need to see to be certain. That question, how much evidence would make you sure, is the scientific version of pattern thinking.
-
-#### Before the design challenge: a screen-free activity (15 minutes)
+**Before the design challenge: a screen-free activity (15 minutes)**
 
 {{% callout style="notification" %}}
 
@@ -257,7 +189,73 @@ This is the predicting vs explaining distinction made physical before it becomes
 
 {{% /callout %}}
 
-#### Going further
+#### 3. Think first
+
+Before anything is opened, your child writes these five lines on paper or in a doc:
+
+{{% callout style="bordered" %}}
+
+1. **What am I building?** A quiz where the player finds what comes next in ______.
+2. **What are my questions?** At least five, written by them, each with its answer.
+3. **What's the rule behind each one?** One sentence each. If they can't say it, the question isn't ready.
+4. **What can change?** The level, the timer, the order of the questions, or something of your own.
+5. **How does it end?** You win when ______. The game is over when ______.
+
+{{% /callout %}}
+
+Line 3 is where the thinking is. Predicting the next number is easy. Explaining why is the point.
+
+#### 4. Prompt second
+
+**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their questions and rules. To check facts about a real pattern, like leaves or cricket scores, switch to **Curiosity & research**.
+
+Two lines worth adding to your **Stop** list in ThinkFirst:
+
+- Writing or changing my quiz questions
+- Telling me the rule behind my pattern
+
+**Then build it, with you beside them.** ThinkFirst doesn't write code, so open ChatGPT or another AI tool. Your child fills in the blanks, pastes this, and adds their design underneath:
+
+{{% callout style="bordered" %}}
+
+```text
+Build a pattern quiz from my design below, as a single HTML file in black and white that works on a phone.
+
+Each question has four options. The player wins when ______. The game is over when ______.
+
+Use my questions and answers exactly as I wrote them. Don't add, change or simplify any of them. If you think an answer is wrong, tell me and let me check it. When I ask for a change, change only that.
+
+My design:
+```
+
+{{% /callout %}}
+
+Afterwards, ask someone else to play it and watch quietly. When Sabi's friend played hers, two bugs showed up that she'd missed.
+
+#### 5. Watch for
+
+**Green flags.** Resist the urge to jump in when you see these:
+
+- They can tell you why something comes next, not just what.
+- They invent a harder question on their own.
+- They test their question on you to see if you get stuck.
+
+**Red flags,** and what you can say:
+
+- They ask the AI to write the questions. *"I want to try your questions, not the computer's. Make one that would stump me."*
+- They accept the AI's answer without checking. *"Can you show me the rule? Does it work for every number in the row?"*
+
+#### 6. Remix & Teach
+
+**Remix (5–10 minutes):** make a question that looks like it follows one rule but really follows another.
+
+**Teach:** ask them to explain to someone else, "What's the difference between guessing what comes next and knowing why?"
+
+#### 7. Beyond games
+
+In maths homework, ask them to write down what they think the rule is first. Then they can ask, "Here's my rule. Where does it break?" instead of "What's the answer?"
+
+**Going further**
 
 {{% callout style="notification" %}}
 

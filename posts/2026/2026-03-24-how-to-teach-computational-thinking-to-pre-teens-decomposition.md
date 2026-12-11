@@ -1,5 +1,5 @@
 ---
-title: "9. Decomposition"
+title: "8. Decomposition"
 date: "2026-03-24T08:30:43+05:30"
 lastmod: "2026-06-05T15:14:42+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-decomposition"
@@ -21,58 +21,31 @@ She set aside three complete game ideas and started again. Not because they were
 
 ## The big problem and the small pieces
 
-I started with the house renovation we'd done the previous year. We hadn't hired an architect. We hadn't started with a design board and a mood palette. We'd started with the structure: what was broken, what was unsafe, what had to be fixed before anything else could happen. Then layout. Then design.
+I started with our house renovation. We didn't begin with colours and mood boards. We fixed what was broken or unsafe first, then sorted the layout, then the design. One big problem, made manageable as three smaller ones.
 
-Three phases. Each one had to be substantially complete before the next could begin. The renovation was one big problem made manageable by being broken into three smaller ones.
+A messy room works the same way. You don't clean "the room". You pick up the clothes, make the bed, clear the surfaces, sweep. So does a hard word problem in maths: you solve it one stage at a time.
 
-Then I gave her a closer example. A messy room. Not one task: pick up clothes, put them in the right place, make the bed, clear the surfaces, sweep, mop. Each one is small. Each one is completable. The room gets clean not because you tackle it as a whole but because you work through the parts.
-
-And then maths. A complex word problem doesn't get solved in one step. You identify what's being asked. You extract the relevant information. You break the calculation into stages. You work through each stage. The answer comes at the end, not from seeing the whole, but from working through the pieces.
-
-Same instinct across three completely different contexts. That's decomposition.
-
-I've used decomposition professionally for ten years. Every client project starts the same way, breaking a vague brief into phases, each phase into tasks, each task into decisions. I didn't explain this to her during the session. But it's why the house renovation came to mind immediately. The renovation was genuinely how I think about large problems. She'd watched it happen.
+That's decomposition. It's how I've approached client projects for ten years, and she'd watched me do it with our house.
 
 ## How she chose what to build
 
-She came to the session with three game ideas already mapped out.
+She arrived with three game ideas: building a mall, building a house and making a sandwich. In each, she'd listed the pieces and the player put them in order.
 
-A mall construction game: break the project into floors, shops, infrastructure. A house building game: foundation, walls, roof, interiors. A sandwich assembly game: ingredients in the right order.
+I asked: is this decomposition or sequencing?
 
-She'd done the decomposition herself. Listed the pieces, arranged them in sequence, designed a game around completing them in order.
+"I'm... breaking it into pieces."
 
-I read through her notes. Then I asked: is this decomposition or sequencing?
+"You are. But who's doing the breaking? You've already done it. The player just follows your sequence."
 
-She looked at it. "I'm... breaking it into pieces."
+She went quiet for a moment. "So the player has to take a big thing and figure out how to split it up themselves."
 
-"You are. But who's doing the breaking? You've already broken it into pieces. The player just follows your sequence."
-
-She saw it. The player wasn't decomposing anything. They were being handed a pre-decomposed problem and asked to execute it in order. That's sequencing. Session one.
-
-For this to be a decomposition game the player had to do the breaking.
-
-She went quiet for a moment. Then: "So the player has to take a big thing and figure out how to split it up themselves."
-
-Exactly.
-
-She thought about it. Then she picked up her pencil and started writing something completely different.\
-What struck me about that moment was the speed of it. She didn't argue, didn't try to salvage the ideas, didn't ask for more time. She sat quietly for a moment, understood the distinction, and started writing something different. Three complete game ideas, set aside in one conversation. That kind of intellectual flexibility, the ability to let go of work when the frame changes, is rare. I don't take it for granted
+Exactly. She didn't argue or try to rescue her three ideas. She picked up her pencil and started something completely different.
 
 ## The design doc
 
-She landed on numbers.
+She landed on numbers. You're given a number and have to break it into parts, with no hint how. Level 1 uses only addition, Level 2 adds multiplication, and Level 3 adds division.
 
-Given a number, break it into smaller numbers that add up to it. Not told how. Not given the pieces. Just given the whole, and asked to decompose it.
-
-Level one: addition only. Take 6. Break it into parts using addition. There are multiple valid answers. The player decides.
-
-Level two: addition and multiplication. Now the decomposition can use both operators. More ways to break it. More thinking required.
-
-Level three: addition, multiplication, and division. The most complex decompositions. Thirteen. Twenty-eight. Numbers that require thought before the first block is moved.
-
-And the mechanic she designed to make it visual: coloured blocks. Blue blocks and yellow blocks, each representing a number. The player drags and groups them to form the equation. The decomposition becomes physical: you can see the pieces, move them, rearrange them until the equation is valid
-
-That's a clever design decision. Decomposition is an abstract concept. Blocks you can drag make it concrete.
+To make it visible, she added blue and yellow blocks you drag into groups until the equation works.
 
 Here is exactly what she wrote:
 
@@ -125,26 +98,21 @@ Operators: +, ×, ÷
 
 {{% /callout %}}
 
-\
-The three-level operator progression was entirely her design decision. Addition only, then multiplication, then division. Same mechanic at every level, progressively more complex decomposition required. A player who understands level one can reason their way through level three. They just have more tools and harder numbers.
+The way the levels build was entirely her idea: the same game each time, with more tools and harder numbers.
 
 ## Design → Build → Ship
 
-The first output came back and I gave her four pieces of feedback.
+When the first version came back, I gave her four pieces of feedback:
 
-The number being decomposed wasn't prominent enough. It needed to be larger — the thing the player is working toward should be the most visible element on screen.
+- Make the number you're breaking up much bigger. It's the most important thing on screen.
+- Level 1 only has addition, so don't make the player drag in a plus sign. Just show it.
+- Put all the blue blocks on the left and all the yellow on the right. Alternating colours are hard to group.
+- Remove the word "variables" from the screen. The player doesn't need it.
 
-The operator drag-and-drop was unnecessary work. Level one uses only addition. If there is no other option, why make the player drag an operator into place? Remove it. Show the plus sign by default. Only introduce operator choice when the level actually offers a choice.
+She put all four into one prompt, and the second version was the final one.
 
-The blocks were alternating, blue-yellow-blue-yellow, which made it harder to group them mentally. All blue blocks together on the left. All yellow blocks together on the right. The visual grouping should support the mathematical grouping.
-
-The word "variables" appeared as a label on screen. A player doesn't need to know it's called a variable. Remove the label. Just show the level name and the timer.
-
-She took all four pieces of feedback, updated the prompt, and sent it.
-
-The second version was the final version.
-
-Four specific pieces of feedback. One correction prompt. Clean output.
+**For parents, the boundary that mattered:** I asked who was doing the breaking down, and then left her to answer. I didn't hand her a better idea, and ChatGPT didn't get the chance to. Ask AI to "break this down for me" and it will, instantly, and your child will have skipped the whole skill.
+{.parent-note}
 
 ![](/media/2026/04/CracktheNutshell-ezgif.com-video-to-gif-converter.webp)
 
@@ -152,46 +120,27 @@ Four specific pieces of feedback. One correction prompt. Clean output.
 
 ## What this is actually building
 
-The feedback session is what stayed with me.
+All four comments were about what the player would experience, and she understood each one straight away, without defending her choices.
 
-Four observations. Each one framed as a question the player would ask: not a design preference, not an aesthetic choice. The operator drag is unnecessary work for the player. The alternating blocks create friction. The number being decomposed should be impossible to miss.
+But the bigger moment came earlier, when she saw that the player had to do the breaking, and let three finished ideas go.
 
-She took each one and immediately understood why. She didn't defend the original choices. She could see, once it was pointed out, that each issue was a gap between her intention and the player's experience.
-
-That's the player perspective test from session five now applied to a build that was technically working but experientially wrong in four places.
-
-The more interesting moment was earlier though. The shift from "I'll break it down for the player" to "the player has to do the breaking."
-
-She'd arrived at session eight with three complete game ideas. All of them wrong in the same way. And when it was pointed out, she didn't try to defend them or adapt them. She set them aside entirely and thought differently. She understood that the concept required the player to decompose, not the designer.
-
-That clarity, knowing which job belongs to the designer and which belongs to the player, is one of the sharpest instincts she's shown in the series.
-
-Decomposition is where she learned that breaking a problem down is only useful if you're the one doing the breaking. ⚡️\
-What I understand now: the feedback session, the four observations about the player's experience, was the decomposition session working at its highest level. She'd decomposed the design problem correctly. She'd missed the decomposition of the player experience. When I named each gap, she could see it immediately. That's what decomposition enables: once the parts are visible, the problems in each part become visible too.
-
-## What's next
-
-Crack the Nutshell is on her laptop. She hasn't had anyone test it yet. Seven down and five to go. The Sherlock Holmes game is one concept away.
-
-Next up is abstraction: knowing what to ignore is as important as knowing what to pay attention to. And the moment she had to explain something complex in ten words, chose carefully, and discovered that what she left out told her more than what she kept.
+Decomposition is where she learned that breaking a problem down is only useful if you're the one doing the breaking. ⚡️
 
 ## Your turn
 
-Use this section as a reference before and after the session. The memoir above is our story. This is the kit for you to try.
+Use this before and after the session.
 
-#### The concept
+#### 1. Read first
 
-Decomposition is taking something overwhelming and breaking it into parts you can actually work on. At 8–12 the interesting extension is knowing which job belongs to the designer and which belongs to the player: who does the breaking matters as much as how things are broken.
+Read **Decomposition and Luna’s Treehouse** together, away from the AI. It's Story 8 of Sabi's book, [Computational Thinking for Pre-Teens](/books/computational-thinking-for-pre-teens/), in the printed and Kindle editions.
 
-Your child already decomposes instinctively. They break big tasks into smaller ones, large problems into manageable pieces. This session makes that instinct deliberate and asks a harder question: am I breaking this for myself or for someone else?
+#### 2. The concept & Anchor
 
-Green flag: your child's first response to a new challenge is to list the parts before starting. That ordering, decompose first then act, is the habit taking shape.
+**The concept:** decomposition is breaking something overwhelming into parts you can actually work on. Your child already does it a little. This session makes it deliberate, and asks who is doing the breaking.
 
-#### Try this
+**Try this:** pick the most overwhelming thing they have to do this week. Ask them to break it into parts, and keep going until one part is small enough to start now.
 
-Pick the most overwhelming thing they have to do this week. Ask them to break it into parts. Then ask: what's the smallest part? Can you break it further? At some point the parts become small enough to start. That point, where the overwhelming thing becomes a list of things you can actually do, is what decomposition produces. Finding that point is the skill.
-
-#### Before the design challenge: a screen-free activity (15 minutes)
+**Before the design challenge: a screen-free activity (15 minutes)**
 
 {{% callout style="notification" %}}
 
@@ -203,13 +152,79 @@ This produces the same structure a professional project manager uses. It takes f
 
 {{% /callout %}}
 
-#### Going further
+#### 3. Think first
+
+Before anything is opened, your child writes these five lines on paper or in a doc:
+
+{{% callout style="bordered" %}}
+
+1. **What am I building?** A game where the player has to break ______ into smaller parts.
+2. **Who does the breaking?** Write what the player is given, and what they have to work out themselves.
+3. **What counts as a right answer?** Give two different ways of breaking one example, if there are two.
+4. **How do the levels get harder?** Bigger things, more kinds of parts, or something of your own.
+5. **How does it end?** You win when ______. The game is over when ______.
+
+{{% /callout %}}
+
+Line 2 is where the thinking is. If the player only has to put ready-made pieces in order, that's sequencing, not decomposition.
+
+#### 4. Prompt second
+
+**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their idea. Working out how to split things up stays with them.
+
+Two lines worth adding to your **Stop** list in ThinkFirst:
+
+- Breaking the problem into parts for me
+- Giving me game ideas to copy
+
+**Then build it, with you beside them.** ThinkFirst doesn't write code, so open ChatGPT or another AI tool. Your child fills in the blanks, pastes this, and adds their design underneath:
+
+{{% callout style="bordered" %}}
+
+```text
+Build a game from my design below, as a single HTML file in black and white that works on a phone.
+
+The player is given ______ and has to break it into parts by ______. Accept every answer that follows my rules, not just one. They win when ______. The game is over when ______.
+
+Use my examples and my levels exactly as I wrote them. Don't solve any of them for the player or add hints I didn't ask for. If something is unclear, ask me.
+
+My design:
+```
+
+{{% /callout %}}
+
+When it's built, have them list everything that's confusing first. One clear list, then one prompt.
+
+#### 5. Watch for
+
+**Green flags.** Resist the urge to jump in when you see these:
+
+- They list the parts before they start.
+- They break one part down even further.
+- They find a second way to split the same thing.
+
+**Red flags,** and what you can say:
+
+- They ask the AI to make the plan for them. *"You have a go first. What's one part you can already see?"*
+- They say "it's too big" and stop. *"What's the smallest piece you could do in five minutes?"*
+
+#### 6. Remix & Teach
+
+**Remix (5–10 minutes):** take one number from their game and break it up three different ways. Which is most useful?
+
+**Teach:** ask them to explain to someone else, "How do you start something that feels too big?"
+
+#### 7. Beyond games
+
+With a school project, ask them to write the parts on slips of paper and put them in order. Then they can ask AI about the one slip they're stuck on, and the plan stays theirs.
+
+**Going further**
 
 {{% callout style="notification" %}}
 
 **If your child races through this:**
 
-Give them something complex from real life: a sports team's season schedule, a school project brief, a recipe for a multi-course meal and ask them to decompose it fully. What are the major components? What are the sub-components? What has to happen before what? Then ask: which component, if it went wrong, would cause the most downstream damage? That last question is the advanced version of decomposition thinking i.e identifying the critical path.
+Give them something complex from real life: a sports team's season schedule, a school project brief, a recipe for a multi-course meal and ask them to decompose it fully. What are the major components? What are the sub-components? What has to happen before what? Then ask: which component, if it went wrong, would cause the most downstream damage? That last question is the advanced version of decomposition thinking, i.e. identifying the critical path.
 
 **If your child needs more time:**
 

@@ -1,5 +1,5 @@
 ---
-title: "11. Variables"
+title: "10. Variables"
 date: "2026-03-24T07:30:46+05:30"
 lastmod: "2026-06-05T15:16:35+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-variables"
@@ -21,37 +21,21 @@ Ten sessions in, she stopped waiting for feedback and started giving it to herse
 
 ## The container and what it holds
 
-A variable is a container that holds something and the something can change.
+A variable is a container that holds something, and the something can change.
 
-I used a glass. Right now it holds water. Pour it out, fill it with juice. Same glass. Different contents. The container stays. The value changes.
+I used a glass. Right now it holds water. Pour it out and fill it with juice. Same glass, different contents.
 
-She nodded immediately. "Like score in my games."
+"Like score in my games," she said.
 
-Exactly like score. And time. And energy. And excitement level. She'd been using variables since the construction game. Every game in the series had variables running through it. She'd designed them, named them, tracked them, built penalty systems around them.
+Exactly like score, and time, and energy. She'd been using variables since the construction game. She just hadn't had the name.
 
-What she hadn't done was name the concept itself.
-
-I asked her to think of examples outside her games. She thought for a moment. "Temperature. The weather changes every day but it's always temperature."
-
-Same container. Different value. Every day.
-
-That's a variable.
-
-She already knew variables. It felt satisfying. The particular pleasure of discovering that what you've been doing instinctively has a name. She had that look: not surprise. Recognition
-
-The session's job was to name it, then build around it.
+I asked for an example outside her games. "Temperature. The weather changes every day but it's always temperature."
 
 ## How she chose what to build
 
-She came to this session differently from any previous one.
+This time there was no notebook full of ideas and no false start. She understood it in about five minutes and said: let's just build something.
 
-No notebook already open with ideas mapped out. No immediate pivot from a wrong first attempt. She sat down, understood the concept in about five minutes, and said: let's just build something.
-
-The idea came quickly. A penguin catching snowballs. Score goes up with each catch. Speed increases across three levels. Simple, clean, one variable doing all the work.
-
-She knew exactly what she was doing. The score variable tracks progress. The speed variable changes per level. The player's job is to keep the score variable climbing before the difficulty variable makes it impossible.
-
-She wrote the design doc and opened ChatGPT in the same session. Half a day and it was done.
+A penguin catching snowballs. Your score goes up with each catch, and the snowballs fall faster across three levels. Half a day and it was done.
 
 ## The design doc
 
@@ -79,33 +63,26 @@ She wrote the design doc and opened ChatGPT in the same session. Half a day and 
 
 {{% /callout %}}
 
-The design doc is the simplest in the series. One variable named explicitly. Three levels differentiated by a single changing value: speed. No robots, no Venn diagrams, no unexpected variables with MCD approvals and monsoon disruptions.
-
-That simplicity is the point. When variables are the concept, the game should show variables working clearly, not buried under fifteen other mechanics.
+It's the simplest design in the series, and that's the point. If the game is about variables, you should be able to see them working.
 
 ## Design → Build → Ship
 
-The first output came back and she tested it herself.
+This time I asked her to test her own game first and find what needed fixing.
 
-This was new. Previous sessions I had given her feedback after testing. This time I asked her to play her own game first and find what needed fixing.
+The arrow keys weren't working properly. She spotted it, described it and fixed it.
 
-She found the arrows weren't working properly: a bug she caught herself, described precisely, and sent a correction prompt for. One fix.
+Then I asked her to look harder. With the snowballs already falling fast, ending the game after three misses felt like punishment. She removed that rule.
 
-Then I asked her to look harder.
+I reminded her the game was meant for a phone, so it should fit inside a phone-sized screen, not just say it works on mobile. She fixed the layout.
 
-She played again. The snowballs at higher speeds were falling faster than the penguin could reliably reach them. Three misses and game over, on top of an already fast-falling speed, felt punishing rather than challenging. The difficulty was already built into the speed variable across levels. The miss penalty was adding frustration on top of difficulty, not creating meaningful stakes. She removed it.
+Then I told her the arrow keys weren't needed on a phone.
 
-"The constraint is mobile design," I reminded her. "The game should fit within a dedicated mobile area, not just say it works on mobile."
+"But players on mobile can't use arrow keys. They'll have no way to move the penguin."
 
-She understood. The instructions had described compatibility without actually designing for it. She updated the layout to sit within a defined mobile screen area.
+Her answer was to keep the arrow keys for laptops and add touch controls for phones. She'd found the gap in my suggestion and come up with something better.
 
-Then I told her the arrow keys were redundant given the mobile constraint.
-
-She pushed back immediately. "But players on mobile can't use arrow keys. They'll have no way to move the penguin."
-
-She wasn't defending the arrow keys for laptop players. She was defending the mobile player who would be left without controls if the keys were removed. The solution wasn't removing one control scheme. It was keeping arrow keys for laptop and adding touch controls for mobile.
-
-She'd caught a gap in my suggestion before I had and proposed the better solution without prompting. What I found myself thinking in that moment was not pride exactly. It was more like the feeling of watching someone outgrow the version of them you'd been teaching. She wasn't asking me what to do. She was telling me why my idea was incomplete. That's a different kind of session.
+**For parents, the boundary that mattered:** she tested the game and found its problems before I said anything. And when I did make a suggestion, she was free to say no. Let your child go first, and let them disagree with you and with the AI, as long as they can say why.
+{.parent-note}
 
 ![](/media/2026/04/PenguinFun-ezgif.com-video-to-gif-converter.webp)
 
@@ -113,49 +90,27 @@ She'd caught a gap in my suggestion before I had and proposed the better solutio
 
 ## What this is actually building
 
-The arrow key argument is the moment from this session.
+The arrow key argument is what I keep coming back to. She wasn't defending her design. She was defending the player who would be left with no way to play.
 
-I suggested a solution. She identified a problem with it: a user group my solution would break and proposed a better one. She wasn't defending her original design. She was defending the player who hadn't been considered.
-
-That instinct, who does this decision affect, and have I thought about all of them: is product thinking. It shows up when you stop seeing the game as a thing you built and start seeing it as an experience someone else is having.
-
-She's been developing this across the series. The robots in session two because losing to something feels different from running out of time. The edge cases in session three but what about items that go in both groups. The player perspective test in session five, would someone who hasn't seen my design doc be able to follow this condition.
-
-Each session has added one more layer to the same instinct: the player is a different person from the designer, with different knowledge and different needs, and the designer's job is to think on their behalf.
-
-Variables is where she already knew the answer. The session worth keeping is the one where she argued back.
+She's been building this habit all along: thinking about someone who isn't her, and doesn't know what she knows. I couldn't have taught that directly. It came from being asked about the player again and again, until she started asking first.
 
 Variables is where she stopped waiting for feedback and started giving it to herself. ⚡️
 
-What I understand now: the arrow key argument was the session. Not the design doc, not the build, not the clean output. The moment she defended a user group I hadn't considered and proposed the solution that served both groups, that's the ten sessions accumulating into product thinking. You can't teach that directly. It arrives through doing it wrong enough times, being asked to think about the player enough times, until it becomes the first instinct rather than the corrected one.
-
-## What's next
-
-Ten down. Two to go.
-
-Functions is next: write it once, use it everywhere. And then the free build. And then, finally, the Sherlock Holmes game that has been sitting in the backlog since session one.
-
-She hasn't mentioned it again since session nine. She doesn't need to. She's been thinking about it quietly for ten sessions and she knows exactly what she's going to build.
-
-One more concept. Then she gets her mystery.
-
 ## Your turn
 
-Use this section as a reference before and after the session. The memoir above is our story. This is the kit for you to try.
+Use this before and after the session.
 
-#### The concept
+#### 1. Read first
 
-A variable is a container that holds a value and the value can change. At 8–12 the concept usually lands quickly because children have been designing with variables for years without the name. Score, time, energy, health are all variables. The session's job is to name the concept and then ask your child to build a game where the variable is the point, not just supporting scaffolding.
+Read **Variables and Tetu’s Bewildering Day** together, away from the AI. It's Story 10 of Sabi's book, [Computational Thinking for Pre-Teens](/books/computational-thinking-for-pre-teens/), in the printed and Kindle editions.
 
-A game about variables should show variables working visibly and not buried under other mechanics. If the game is about the variable, the variable should be impossible to miss.
+#### 2. The concept & Anchor
 
-Green flag: your child points to a variable in the real world unprompted: temperature, price, mood and explains what container holds it and what could change its value.
+**The concept:** a variable is a container that holds a value that can change, like score, time or energy. Children have used them in games for years. Now build a game where you can't miss them.
 
-#### Try this
+**Try this:** find five variables in the room, like the temperature or the number of people. What's the value now, and what could change it?
 
-Ask them to find five variables in the room right now. Not in games. In the room. Temperature, the number of people, the light level, the time. Then ask: what's the container, and what's the current value? Then ask: what could change the value? This grounds the concept in physical reality before it moves into game design.
-
-#### Before the design challenge: a screen-free activity (10 minutes)
+**Before the design challenge: a screen-free activity (10 minutes)**
 
 {{% callout style="notification" %}}
 
@@ -165,13 +120,79 @@ Make the invisible visible. This takes ten minutes and makes the concept feel co
 
 {{% /callout %}}
 
-#### Going further
+#### 3. Think first
+
+Before anything is opened, your child writes these five lines on paper or in a doc:
+
+{{% callout style="bordered" %}}
+
+1. **What am I building?** A simple game where the player has to ______.
+2. **What's my main variable?** Its name, and what it starts at.
+3. **What changes it?** What makes it go up, and what makes it go down.
+4. **What changes between levels?** Pick one thing, like speed, and say how much it changes.
+5. **How does it end?** You win when ______ reaches ______. The game is over when ______.
+
+{{% /callout %}}
+
+Line 3 is where the thinking is. Keep the game small, so they can watch the variable doing its work.
+
+#### 4. Prompt second
+
+**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their game. Deciding what changes, and by how much, stays with them.
+
+Two lines worth adding to your **Stop** list in ThinkFirst:
+
+- Choosing my variables or their numbers for me
+- Adding extra rules or penalties to my game
+
+**Then build it, with you beside them.** ThinkFirst doesn't write code, so open ChatGPT or another AI tool. Your child fills in the blanks, pastes this, and adds their design underneath:
+
+{{% callout style="bordered" %}}
+
+```text
+Build a simple game from my design below, as a single HTML file in black and white. It must work with touch on a phone and with arrow keys on a laptop.
+
+Show ______ on screen the whole time. It goes up when ______ and down when ______. The player wins when ______. The game is over when ______.
+
+Use only my variables and my numbers. Don't add penalties, lives or features I didn't ask for. If a number is missing, ask me.
+
+My design:
+```
+
+{{% /callout %}}
+
+Let them play it first, on their own, and tell you what needs changing before you say anything.
+
+#### 5. Watch for
+
+**Green flags.** Resist the urge to jump in when you see these:
+
+- They point out a variable in real life, like price or mood, without being asked.
+- They change a number because the game felt unfair or too easy.
+- They disagree with your suggestion and can say why.
+
+**Red flags,** and what you can say:
+
+- They ask the AI what the numbers should be. *"Try one. Play it. Was it too easy or too hard?"*
+- They wait for you or the AI to say what's wrong. *"You're the player now. What annoyed you?"*
+
+#### 6. Remix & Teach
+
+**Remix (5–10 minutes):** double one number and play again. Did what they predicted happen?
+
+**Teach:** ask them to explain to someone else, "What's a variable? Show me one in this room."
+
+#### 7. Beyond games
+
+In a science experiment or a pocket money plan, ask them to name what's changing and guess what will happen before they check. They can ask AI why their guess was off afterwards.
+
+**Going further**
 
 {{% callout style="notification" %}}
 
 **If your child races through this:**
 
-Ask them to find a game they know well and audit every variable in it. Not just the visible ones on screen but the invisible ones the game is tracking. Lives, level progress, spawn rates, difficulty curves. Then ask: which variable has the most influence on whether the player wins or loses? Why? This is the systems thinking version of variables i.e understanding which containers matter most.
+Ask them to find a game they know well and audit every variable in it. Not just the visible ones on screen but the invisible ones the game is tracking. Lives, level progress, spawn rates, difficulty curves. Then ask: which variable has the most influence on whether the player wins or loses? Why? This is the systems thinking version of variables, i.e. understanding which containers matter most.
 
 **If your child needs more time:**
 

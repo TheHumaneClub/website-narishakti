@@ -21,30 +21,23 @@ Some sessions are breakthroughs. Some are three days of rebuilding the same game
 
 ## Every action has a reaction
 
-Cause and effect, I told her, is the relationship between an action and what follows from it. Pull a block from the base of a tower, the tower falls. Mix baking soda and vinegar, carbon dioxide forms. Push one domino in a chain and all of them fall.
+Cause and effect is an action and what follows from it. Pull a block from the base of a tower and the tower falls. Push one domino and the whole chain goes.
 
-She knew this intuitively. Every child does. What they haven't done is precisely enough to design a system around it.\
-This was the session I'd been least certain about going in. Cause and effect felt almost too obvious. Every child knows actions have consequences. I wasn't sure there was enough here to build a session around. What I didn't anticipate was the gear chains. The moment she designed a four-gear chain with the direction question that's when I understood what the concept could do at this age.
+Every child knows this, so I wasn't sure there was enough here for a whole session. What I didn't expect was the gear chains.
 
 I asked her: what's the difference between a cause and a coincidence?
 
-She thought about it. "A cause actually makes the thing happen. A coincidence just happens at the same time."
+"A cause actually makes the thing happen. A coincidence just happens at the same time."
 
-Right. And that distinction, between correlation and causation, is one of the most important ideas in science, data, and computational thinking. You don't need to call it by those names at nine. You just need to feel the difference between "this happened because of that" and "these two things happened together."
+That's one of the most important ideas in science and data. At nine you don't need the big words for it. You just need to feel the difference between "this happened because of that" and "these two things happened together."
 
 ## How she chose what to build
 
-The idea came quickly. A prediction game where the player sees an action and has to choose the correct reaction from multiple options. Robots competing in real time. Three levels of increasing difficulty.
+The idea came quickly: a prediction game where you see an action and pick the reaction, with three levels and robots to race.
 
-She sat down with her notebook, wrote the design doc, and came back with the first version of the questions.
+When she came back with her questions, I pushed back. The Medium and Hard ones were too obvious. You could answer them without thinking.
 
-I looked at the Medium and Hard levels and pushed back. The questions weren't hard enough. They were cause-and-effect relationships, but obvious ones, the kind where you could guess without thinking. Medium and Hard should require the player to actually reason through a chain, not just recognise a familiar outcome.
-
-She went away and came back with science questions and gear chains across every level.
-
-Baking soda and vinegar producing carbon dioxide. A gear connected to three others in a chain: which direction does the last one turn? A plant receiving sunlight and water: what follows?
-
-She already knew how gears work as she'd spent time working through mechanical puzzles online and had the logic of connected gears sitting comfortably in her head.
+She returned with science questions and gear chains. She'd done lots of mechanical puzzles online, so the logic of connected gears was already comfortable in her head.
 
 ## The design doc
 
@@ -111,23 +104,20 @@ Options: The plant becomes dried up / The plant produces food / The plant's root
 
 {{% /callout %}}
 
-Look at the gear questions across all three levels. Level 1: one gear connected to one other — which direction does it turn? Level 2: a chain of three gears. Level 3: a chain of four, starting anticlockwise. The same cause-and-effect logic, extended one step further at each level. The player who understands the rule at Level 1 can reason their way through Level 3 — but they have to hold the chain in their head and follow it all the way to the end.
-
-That's not a harder question. That's a deeper one.
+Look at the gears. In Level 1, one gear turns another. In Level 2, there are three in a chain. In Level 3, there are four. It's the same rule every time, but you have to follow it further. That's not a harder question. It's a deeper one.
 
 ## Design → Build → Ship
 
-The first output came back clean. The second fixed a detail in the progress bar. The third resolved a bug she hadn't noticed herself: the confetti was falling below the game rather than from the top of the screen downward.
+The first version came back clean. A second prompt fixed a detail in the progress bar, and a third fixed the confetti, which was falling from below the game instead of from the top of the screen.
 
-I pointed it out. She hadn't caught it.
+She hadn't spotted that one. I pointed it out, and she described exactly what was wrong and fixed it in one prompt.
 
-This is worth naming honestly: the eye for testing, the instinct to play your own game as a player rather than as the builder, is still developing. On the construction game she caught the sequencing error herself. On the pattern game her friend found the bugs. Here I found one before anyone else played it. Each session reveals a different gap in the testing instinct, and each one is useful information.
+**For parents, the boundary that mattered:** I pointed at the bug, but I didn't describe it to ChatGPT or fix it. She put into words what was wrong and gave the instruction herself. You can help your child notice. Leave the explaining to them.
+{.parent-note}
 
-Once I pointed at it, she fixed it in a single prompt. She could describe exactly what was wrong: confetti appearing in the wrong position and the AI could act on that description precisely. The diagnosis was immediate. Only the noticing had to come from outside.
+I keep seeing this: she's good at fixing things, but doesn't always spot them first. Playing your own game as a player is still new to her. I don't think it's a problem to solve. It's just where she is.
 
-I find this pattern repeating across the sessions and I'm still not sure what to do with it. She fixes things well. She doesn't always spot them first. The diagnosis is sharp; the noticing is still developing. I don't think that's a problem to solve. I think it's just where she is, and it will close on its own. But I wrote it down because it's honest.
-
-Her commit message captures what changed: *"I have changed the questions to science based questions. The confetti is a bright color. I have also added complex gear based problems on every level."*
+Her own note on what changed: *"I have changed the questions to science based questions. The confetti is a bright color. I have also added complex gear based problems on every level."*
 
 ![](/media/2026/04/PredictionRacers1-ezgif.com-video-to-gif-converter.webp)
 
@@ -135,47 +125,31 @@ Her commit message captures what changed: *"I have changed the questions to scie
 
 ## What this is actually building
 
-That's the headline of this session, and it's not a small thing.
+Nothing dramatic happened this session, and that's the point.
 
-Post one took a full day, a wrong turn, twelve prompts, and tears over a shuffling bug. Post two took a day and a lesson learned through a frustrating emoji incident. Post three took three days and a framework for thinking about sophistication vs complexity before the game was good enough to move on. Post four took half a day.
+Sequencing took a full day, twelve prompts and tears. Categorisation took three days. This took half a day. She wrote the design doc without being asked and improved her questions without arguing. The habits that were painful at first are becoming automatic.
 
-Nothing dramatic happened this session. That's the point.
-
-The habits that had to be built painfully in the first three sessions are starting to become automatic. The design doc came first without prompting. The questions were improved after one round of pushback without resistance. The prompt was tight enough that the build needed minimal iteration. The bug was fixed immediately once identified.
-
-This is what consolidation looks like. Not a breakthrough or a struggle. Just someone who has practised something enough times that the hard parts are getting quieter.
-
-There is a version of this series where every post is a dramatic story of frustration and discovery. That version would be dishonest. Some sessions are hard. Some sessions are half a day and a clean finish. Both are part of learning, and the easy sessions only exist because the hard ones came first.
+The easy sessions only exist because the hard ones came first.
 
 Cause and effect. ⚡️
 
-What I understand now: the half-day sessions are proof that the difficult sessions worked. You can't have consolidation without something to consolidate. Post four is only unremarkable because posts one, two, and three were hard. I didn't appreciate that in the moment. I was just relieved it went smoothly
-
-## What's next
-
-The Sherlock Holmes game is still in the backlog. She knows it's coming. She stopped asking about it after the categorisation session. I think she's started to trust that the tools are accumulating toward something.
-
-Next up is conditions: when this, and only when this, then that. And the afternoon she spent reading the rules of a card game and finding every loophole in them before we'd even started playing.
-
 ## Your turn
 
-Use this section as a reference before and after the session. The memoir above is our story. This is the kit for you to try.
+Use this before and after the session.
 
-#### The concept
+#### 1. Read first
 
-Cause and effect is the relationship between an action and what follows from it. At 8–12 the interesting extension is chain thinking: effects become causes. Pull one thread and follow it forward. The gear questions in this session are the concept at its most elegant: same logic, one extra link at each level.
+Read **Cause & Effect and the Argument with Sammy** together, away from the AI. It's Story 4 of Sabi's book, [Computational Thinking for Pre-Teens](/books/computational-thinking-for-pre-teens/), in the printed and Kindle editions.
 
-This session moves quickly. That is by design. After the density of the first three sessions, a clean half-day build is not a failure. It is evidence that habits are forming. Don't try to make this session harder than it is.
+#### 2. The concept & Anchor
 
-Green flag: your child predicts a consequence before it happens and can trace the chain forward unprompted: not just the immediate effect but the effect of the effect.
+**The concept:** cause and effect is an action and what follows from it. The interesting part is chains, where each effect becomes the next cause.
 
-#### Try this
+This session is usually quick. Don't try to make it harder than it is.
 
-Ask them to trace a decision they made this week forward through three links. What did it cause? What did that cause? What did that cause? Two or three links in the chain is a good session. The point is not the length but the habit of following the thread before assuming it stops.
+**Try this:** ask them to follow one decision from this week through three links. What did it cause, and what did that cause? Then: which one link would you change to get a different ending?
 
-Then ask: if you could change one link in the chain to get a different outcome, which one would you change? That question, minimal intervention, maximum effect, is the concept at its most useful and produces the sharpest thinking.
-
-#### Before the design challenge: a screen-free activity (10–15 minutes)
+**Before the design challenge: a screen-free activity (10–15 minutes)**
 
 {{% callout style="notification" %}}
 
@@ -187,7 +161,73 @@ One question to end the physical activity: if you could change one link in the c
 
 {{% /callout %}}
 
-#### Going further
+#### 3. Think first
+
+Before anything is opened, your child writes these five lines on paper or in a doc:
+
+{{% callout style="bordered" %}}
+
+1. **What am I building?** A prediction game about ______.
+2. **What are my actions and reactions?** At least five actions, each with the right reaction and two wrong ones.
+3. **Why does each one happen?** One sentence each. Is it really a cause, or just a coincidence?
+4. **Which one is a chain?** Make at least one with three links: this causes that, which causes the next thing.
+5. **How does it end?** You win when ______. The game is over when ______.
+
+{{% /callout %}}
+
+Line 3 is where the thinking is. If they aren't sure why something happens, let them test it or look it up.
+
+#### 4. Prompt second
+
+**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their chains. To check a fact, like what vinegar does to milk, switch to **Curiosity & research**, or try it in the kitchen.
+
+Two lines worth adding to your **Stop** list in ThinkFirst:
+
+- Telling me what happens next before I have guessed
+- Writing my questions or answers for me
+
+**Then build it, with you beside them.** ThinkFirst doesn't write code, so open ChatGPT or another AI tool. Your child fills in the blanks, pastes this, and adds their design underneath:
+
+{{% callout style="bordered" %}}
+
+```text
+Build a prediction game from my design below, as a single HTML file in black and white that works on a phone.
+
+The player sees an action and picks the reaction from three options. They win when ______. The game is over when ______.
+
+Use my actions, reactions and options exactly as I wrote them. Don't add or change any. If you think one of my answers is wrong, tell me why and let me check it. When I report a bug, fix only that bug.
+
+My design:
+```
+
+{{% /callout %}}
+
+Ask them to play it all the way through. If you spot a bug first, just say "something's off in this part" and let them work out what.
+
+#### 5. Watch for
+
+**Green flags.** Resist the urge to jump in when you see these:
+
+- They predict what happens next, and what happens after that.
+- They ask whether one thing really caused another.
+- They change one link to see what happens to the rest.
+
+**Red flags,** and what you can say:
+
+- They ask the AI what would happen. *"What's your guess? Why? Now let's see if you're right."*
+- They say two things happened together, so one caused the other. *"Would the second thing still happen without the first?"*
+
+#### 6. Remix & Teach
+
+**Remix (5–10 minutes):** remove one link from the middle of their longest chain. What changes, and what still happens?
+
+**Teach:** ask them to explain to someone else, "What's the difference between a cause and a coincidence? Give me an example of each."
+
+#### 7. Beyond games
+
+In science or history homework, ask them to draw the chain: what happened, what it caused, and what that caused. Then they can ask AI to question one link, not write the whole explanation.
+
+**Going further**
 
 {{% callout style="notification" %}}
 
