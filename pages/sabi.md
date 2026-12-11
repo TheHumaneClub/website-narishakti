@@ -27,7 +27,7 @@ I began with bookmarks at a little stall in the park, and made ₹500 in two wee
 
 **My flops:** growing vegetables, pottery, masks and a history book.
 
-Now I’m figuring out how to sell online, and learning the maths and science to build bigger things.
+Now I’m figuring out how to sell online, and learning maths and science to build bigger things.
 
 **If you get a spark of curiosity, act on it quickly. Build something, show it to people and see what happens.**
 
