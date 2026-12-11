@@ -51,8 +51,6 @@ We built games, but the games were only the vehicle. What your child practises i
 
 No computer science degree required. No expensive equipment. Just a curious child and a parent willing to think alongside them.
 
-*To be open about it: Sabi used ChatGPT directly, because ThinkFirst didn’t exist yet. I set some boundaries myself, mostly out loud, sitting next to her. Today [ThinkFirst](/ "ThinkFirst") can hold them while your child thinks an idea through.*
-
 {{% /column %}}
 
 {{% column width="50" %}}
@@ -62,6 +60,9 @@ No computer science degree required. No expensive equipment. Just a curious chil
 | **FORMAT** | Memoir and guide |
 | **FOR AGES** | 8–12 years |
 | **COMPANION** | [**Children's Story Book**](/books/computational-thinking-for-pre-teens/ "Children's Story Book ") |
+
+*To be open about it: Sabi used ChatGPT directly, because ThinkFirst didn’t exist yet. I set some boundaries myself, mostly out loud, sitting next to her. Today [ThinkFirst](/ "ThinkFirst") can hold them while your child thinks an idea through.*
+{.side-note}
 
 {{% /column %}}
 

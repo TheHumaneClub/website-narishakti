@@ -11,3 +11,7 @@ header.site nav a[href="/think-first/download/"]:hover{opacity:.9;color:#fff}
 
 /* A book cover shown inside a chapter: smaller than a full-width picture. */
 .book-cover img{display:block;width:100%;max-width:260px;height:auto;margin:0 auto}
+
+/* A small grey aside, such as the note under the details table on a guide. */
+.side-note{font-size:.85rem;line-height:1.6;color:#6e6e73;margin-top:16px}
+.side-note a{color:inherit;text-decoration:underline}
