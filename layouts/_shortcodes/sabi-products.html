@@ -1,0 +1,10 @@
+{{- /* Every Snug Monsters product as a card, four to a row: in stock first, then limited, sold out and discontinued. */ -}}
+{{- $all := where site.RegularPages "Type" "products" -}}
+<div class="cards">
+{{- range slice (slice "in-stock" "In stock") (slice "limited-editions" "Limited edition") (slice "sold-out" "Sold out") (slice "discontinued" "Discontinued") -}}
+{{- $label := index . 1 -}}
+{{- range where $all "Params.tags" "intersect" (slice (index . 0)) -}}
+<a class="card-link" href="{{ .RelPermalink }}">{{ with .Params.image }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}<span>{{ .Title }}</span><small>{{ $label }}</small></a>
+{{- end -}}
+{{- end -}}
+</div>

@@ -18,3 +18,8 @@ header.site nav a[href="/think-first/download/"]:hover{opacity:.9;color:#fff}
 
 /* Cards side by side are all the same height. */
 .columns>.column>.box.card:only-child{height:100%;box-sizing:border-box;margin:0}
+
+/* Sabi's page: book covers line up in a row. */
+.sabi-cover img{display:block;width:100%;aspect-ratio:2/3;object-fit:contain;max-height:300px}
+.cards>.card-link[hidden]{display:none}
+button.button{font:inherit;cursor:pointer}

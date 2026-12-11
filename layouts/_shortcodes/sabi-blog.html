@@ -1,0 +1,26 @@
+{{- /* Sabi's blog as small cards. Eight show at first; the button adds eight more on the same page.
+Gathers the same posts, in the same order, as the theme's listing shortcode. Without JavaScript every card shows. */ -}}
+{{- $id := "404" -}}
+{{- with index hugo.Data.listings $id }}
+{{- $have := slice }}{{ range .items }}{{ $have = $have | append (string .) }}{{ end }}
+{{- $new := slice }}
+{{- range index (partialCached "listed.html" "x" "x") $id }}
+  {{- if not (and .Params.wp_id (in $have (string .Params.wp_id))) }}{{ $new = $new | append (partial "card.html" .) }}{{ end }}
+{{- end }}
+{{- $old := slice }}{{ range .items }}{{ $old = $old | append (partial "by-id.html" .) }}{{ end -}}
+<div class="cards" id="sabi-posts">{{ range $new | append $old }}{{ . | safeHTML }}{{ end }}</div>
+{{- end }}
+<p class="button-line center-line"><button type="button" class="button outline" id="sabi-more" hidden>Show more</button></p>
+<script>
+(function () {
+  var cards = [].filter.call(document.getElementById('sabi-posts').children, function (c) { return c.matches('a'); });
+  var button = document.getElementById('sabi-more');
+  var shown = 8;
+  function update() {
+    cards.forEach(function (c, i) { c.hidden = i >= shown; });
+    button.hidden = shown >= cards.length;
+  }
+  button.addEventListener('click', function () { shown += 8; update(); });
+  update();
+})();
+</script>
