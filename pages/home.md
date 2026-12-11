@@ -158,9 +158,9 @@ They chat inside your rules, finish, and step away.
 
 ## Thinking Guides.
 
-*Part 3 · For parents, coming later.* Guides for parents are on the way.
+*Part 3 · For parents.* Free guides that show you how to teach thinking at home, with questions to ask, screen-free activities and AI prompts to try together.
 
-{{< button text="Coming Soon" >}}
+{{< button url="/guides/" text="Explore the guides →" >}}
 
 ---
 

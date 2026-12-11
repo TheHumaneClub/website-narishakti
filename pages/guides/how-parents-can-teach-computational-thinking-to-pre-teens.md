@@ -15,7 +15,7 @@ hide_title: true
 
 {{% column width="50" %}}
 
-# A Parent's Guide: Computational Thinking for *Pre-Teens*
+# Parent Guide: Computational Thinking for *Pre-Teens*
 
 *The companion to Sabi’s book. Part Memoir, Part Guide: The Real Story of 12 days Building AI-Powered Games, with Hands-On STEM Projects, Coding Concepts, and Activities for Children aged 8–12.*
 
