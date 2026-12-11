@@ -100,7 +100,7 @@ ThinkFirst works in two halves: Thinking Books for thinking on their own, and th
 
 #### Computational Thinking for Pre-Teens
 
-Written at age 9. Eleven short stories on growing up and thinking clearly.
+Eleven short stories on growing up and thinking clearly. (Written at age 9)
 
 [Inside this book →](/books/computational-thinking-for-pre-teens/)
 
@@ -112,7 +112,7 @@ Written at age 9. Eleven short stories on growing up and thinking clearly.
 
 #### Scientific Thinking for Pre-Teens
 
-Written at age 10. Six habits: observe, question, test and record.
+Six habits: observe, question, test and record. (Written at age 10)
 
 [Inside this book →](/books/scientific-thinking-for-pre-teens/)
 
