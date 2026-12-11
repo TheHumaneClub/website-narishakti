@@ -10,6 +10,9 @@ Without JavaScript every post simply shows. */ -}}
   (dict "name" "More" "topics" (slice (slice "sabi" "Sabi's Blog") (slice "home-os" "Home OS") (slice "pregnancy" "Pregnancy") (slice "indic" "Indic 🇮🇳")))
 -}}
 {{- $posts := where (where site.RegularPages "Type" "posts") "Params.author" "in" $authors -}}
+{{- /* Chapters of a parent guide are read from the guide itself, so they are left off the blog. */ -}}
+{{- $chapters := where $posts "Params.categories" "intersect" (slice "how-parents-can-teach-computational-thinking-to-pre-teens") -}}
+{{- $posts = $posts | complement $chapters -}}
 {{- $used := slice }}{{ range $posts }}{{ $used = $used | append (.Params.categories | default slice) }}{{ end }}{{ $used = uniq $used -}}
 <style>
 .blog-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
