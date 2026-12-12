@@ -20,7 +20,7 @@ hide_title: "true"
 
 ThinkFirst pairs Thinking Books that build the habit offline with a calm AI app that holds your family’s boundaries when your child uses AI.
 
-{{< button url="/think-first/download/" text="Download free" >}}
+{{< button url="https://forms.gle/JvNKwuLFxz8W5Fe48" text="Get early access" >}}
 
 {{< button url="#books" text="See the Thinking Books →" style="outline" >}}
 
@@ -317,7 +317,7 @@ You can delete all your data from Settings within the app, then uninstall ThinkF
 
 Free desktop app for Mac & Windows using the free or paid ChatGPT account you already have, plus two Thinking Books.
 
-{{< button url="/think-first/download/" text="Download free" >}}
+{{< button url="https://forms.gle/JvNKwuLFxz8W5Fe48" text="Get early access" >}}
 
 {{< button url="#books" text="Explore the Thinking Books" style="outline" >}}
 

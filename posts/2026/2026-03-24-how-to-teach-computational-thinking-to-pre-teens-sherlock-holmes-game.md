@@ -253,7 +253,7 @@ The habit your child practised here, thinking first and prompting second, is the
 
 For the next habit away from screens, there's Sabi's second book, [Scientific Thinking for Pre-Teens](/books/scientific-thinking-for-pre-teens/), written when she was ten: observe, question, form a hypothesis, test, look at the evidence and conclude.
 
-{{< button url="/think-first/download/" text="Get the free ThinkFirst app →" >}}
+{{< button url="https://forms.gle/JvNKwuLFxz8W5Fe48" text="Get early access to ThinkFirst →" >}}
 
 ---
 

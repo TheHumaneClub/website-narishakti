@@ -185,7 +185,7 @@ That is the job of the boundaries in ThinkFirst too. When your child brings it a
 
 Sabi didn't have that. She used ChatGPT directly, and I set the boundaries I could, mostly out loud, often after something had already gone sideways. Today ThinkFirst can hold them from the start while your child thinks an idea through. When it's time to build, you still sit beside them.
 
-[Get the free ThinkFirst app →](/think-first/download/)
+[Get early access to ThinkFirst →](https://forms.gle/JvNKwuLFxz8W5Fe48)
 
 ---
 

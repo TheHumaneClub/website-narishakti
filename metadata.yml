@@ -443,8 +443,8 @@ menus:
       name: "About"
       url: "/about-us/"
     - id: 90002
-      name: "Download free app"
-      url: "/think-first/download/"
+      name: "Get early access"
+      url: "https://forms.gle/JvNKwuLFxz8W5Fe48"
   site-level-footer:
     - id: 8677
       name: "Experiential Parenting 👩‍🍼"
