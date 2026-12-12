@@ -207,7 +207,7 @@ Line 3 is where the thinking is. Predicting the next number is easy. Explaining 
 
 #### 4. Prompt second
 
-**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their questions and rules. To check facts about a real pattern, like leaves or cricket scores, switch to **Curiosity & research**.
+**First, in [ThinkFirst](https://forms.gle/JvNKwuLFxz8W5Fe48):** choose **Creative projects** and let them talk through their questions and rules. To check facts about a real pattern, like leaves or cricket scores, switch to **Curiosity & research**.
 
 Two lines worth adding to your **Stop** list in ThinkFirst:
 

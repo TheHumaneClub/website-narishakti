@@ -156,7 +156,7 @@ Line 4 is where the thinking is. Follow their steps exactly as written. If you g
 
 #### 4. Prompt second
 
-**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their functions. Inventing the rules stays with them.
+**First, in [ThinkFirst](https://forms.gle/JvNKwuLFxz8W5Fe48):** choose **Creative projects** and let them talk through their functions. Inventing the rules stays with them.
 
 Two lines worth adding to your **Stop** list in ThinkFirst:
 

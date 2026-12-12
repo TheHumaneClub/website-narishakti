@@ -1,11 +1,11 @@
 ---
-title: Download ThinkFirst
+title: ThinkFirst early access
 date: 2026-12-09T12:00:00+05:30
 slug: think-first-download
 url: /think-first/download/
 type: pages
 author: dhara-shah
-description: "Download the free ThinkFirst desktop app for Mac and Windows."
+description: "Ask for early access to the ThinkFirst desktop app for Mac and Windows."
 ---
 {{< thinkfirst-style >}}
 
@@ -13,7 +13,9 @@ description: "Download the free ThinkFirst desktop app for Mac and Windows."
 
 Free desktop app for Mac & Windows, using the free or paid ChatGPT account you already have.
 
-{{< thinkfirst-downloads >}}
+ThinkFirst is in a small pilot. Fill in the form and we will get in touch with you.
+
+{{< button url="https://forms.gle/JvNKwuLFxz8W5Fe48" text="Get early access" >}}
 
 Chat uses your own ChatGPT account and you need an internet connection to use chat.
 

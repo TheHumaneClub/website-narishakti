@@ -205,7 +205,7 @@ Line 4 is where the thinking is. Don't rush it, even if it takes another day.
 
 #### 4. Prompt second
 
-**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their buckets and trickiest items. For facts, like whether a newt is a reptile or an amphibian, switch to **Curiosity & research** and check a book too.
+**First, in [ThinkFirst](https://forms.gle/JvNKwuLFxz8W5Fe48):** choose **Creative projects** and let them talk through their buckets and trickiest items. For facts, like whether a newt is a reptile or an amphibian, switch to **Curiosity & research** and check a book too.
 
 Two lines worth adding to your **Stop** list in ThinkFirst:
 

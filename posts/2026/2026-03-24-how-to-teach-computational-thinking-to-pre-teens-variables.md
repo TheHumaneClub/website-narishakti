@@ -138,7 +138,7 @@ Line 3 is where the thinking is. Keep the game small, so they can watch the vari
 
 #### 4. Prompt second
 
-**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their game. Deciding what changes, and by how much, stays with them.
+**First, in [ThinkFirst](https://forms.gle/JvNKwuLFxz8W5Fe48):** choose **Creative projects** and let them talk through their game. Deciding what changes, and by how much, stays with them.
 
 Two lines worth adding to your **Stop** list in ThinkFirst:
 

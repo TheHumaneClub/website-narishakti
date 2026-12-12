@@ -179,7 +179,7 @@ Line 3 is where the thinking is. If they aren't sure why something happens, let 
 
 #### 4. Prompt second
 
-**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their chains. To check a fact, like what vinegar does to milk, switch to **Curiosity & research**, or try it in the kitchen.
+**First, in [ThinkFirst](https://forms.gle/JvNKwuLFxz8W5Fe48):** choose **Creative projects** and let them talk through their chains. To check a fact, like what vinegar does to milk, switch to **Curiosity & research**, or try it in the kitchen.
 
 Two lines worth adding to your **Stop** list in ThinkFirst:
 

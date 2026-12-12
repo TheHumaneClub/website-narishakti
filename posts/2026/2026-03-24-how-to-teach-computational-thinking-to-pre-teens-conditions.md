@@ -303,7 +303,7 @@ Line 4 is where the thinking is. Read each situation aloud and answer as the pla
 
 #### 4. Prompt second
 
-**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their conditions. Closing a loophole is still their job.
+**First, in [ThinkFirst](https://forms.gle/JvNKwuLFxz8W5Fe48):** choose **Creative projects** and let them talk through their conditions. Closing a loophole is still their job.
 
 Two lines worth adding to your **Stop** list in ThinkFirst:
 

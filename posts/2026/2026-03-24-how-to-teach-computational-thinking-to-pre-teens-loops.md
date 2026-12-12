@@ -134,7 +134,7 @@ Line 3 is where the thinking is. Ask, "What if that never happens?" and give the
 
 #### 4. Prompt second
 
-**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their loop. Spotting a loop that never ends is up to them.
+**First, in [ThinkFirst](https://forms.gle/JvNKwuLFxz8W5Fe48):** choose **Creative projects** and let them talk through their loop. Spotting a loop that never ends is up to them.
 
 Two lines worth adding to your **Stop** list in ThinkFirst:
 

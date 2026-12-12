@@ -165,7 +165,7 @@ Before opening anything, your child writes five lines:
 
 #### 4. Prompt second
 
-**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk the design through. For real facts, switch to **Curiosity & research**. Add these to your **Stop** list:
+**First, in [ThinkFirst](https://forms.gle/JvNKwuLFxz8W5Fe48):** choose **Creative projects** and let them talk the design through. For real facts, switch to **Curiosity & research**. Add these to your **Stop** list:
 
 - Choosing the steps or their order for me
 - Adding rules or features to my game

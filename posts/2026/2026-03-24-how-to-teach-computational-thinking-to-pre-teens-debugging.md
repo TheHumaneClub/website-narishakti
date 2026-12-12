@@ -156,7 +156,7 @@ Line 4 is where the thinking is. Try each puzzle yourself. If you spot it instan
 
 #### 4. Prompt second
 
-**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their puzzles. Working out what makes a bug tricky is their job.
+**First, in [ThinkFirst](https://forms.gle/JvNKwuLFxz8W5Fe48):** choose **Creative projects** and let them talk through their puzzles. Working out what makes a bug tricky is their job.
 
 Two lines worth adding to your **Stop** list in ThinkFirst:
 

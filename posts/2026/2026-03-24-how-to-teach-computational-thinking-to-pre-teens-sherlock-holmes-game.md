@@ -182,7 +182,7 @@ When they say it's ready, read it as a player. Ask questions only where you coul
 
 #### 4. Prompt second
 
-**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through the design. Any gap is theirs to find and fill.
+**First, in [ThinkFirst](https://forms.gle/JvNKwuLFxz8W5Fe48):** choose **Creative projects** and let them talk through the design. Any gap is theirs to find and fill.
 
 Two lines worth adding to your **Stop** list in ThinkFirst:
 

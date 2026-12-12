@@ -163,7 +163,7 @@ Line 4 is where the thinking is. If they leave an answer out, the AI will invent
 
 #### 4. Prompt second
 
-**First, in [ThinkFirst](/think-first/download/):** choose **Creative projects** and let them talk through their situations. Deciding what a listener needs stays with them.
+**First, in [ThinkFirst](https://forms.gle/JvNKwuLFxz8W5Fe48):** choose **Creative projects** and let them talk through their situations. Deciding what a listener needs stays with them.
 
 Two lines worth adding to your **Stop** list in ThinkFirst:
 

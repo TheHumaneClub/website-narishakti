@@ -77,7 +77,7 @@ When we did this, Sabi used ChatGPT directly. I set some boundaries myself, most
 ## What you actually need
 
 - A child who likes to argue about rules. Genuinely, this is ideal.
-- The free [ThinkFirst app](/think-first/download/) for Mac or Windows, using your own ChatGPT account, so your boundaries are set before your child prompts. It asks questions and doesn't write code.
+- The free [ThinkFirst app](https://forms.gle/JvNKwuLFxz8W5Fe48) for Mac or Windows, using your own ChatGPT account, so your boundaries are set before your child prompts. It asks questions and doesn't write code.
 - ChatGPT or another AI tool for building the game, with you beside them holding the same rules.
 - 15–45 minutes per session. We did it daily because we had a deadline. You don't.
 - A Google Doc or notebook for the design. This is essential.
