@@ -24,7 +24,7 @@ ThinkFirst pairs Thinking Books that build the habit offline with a calm AI app 
 
 {{< button url="#books" text="See the Thinking Books →" style="outline" >}}
 
-Works with your own ChatGPT · 10 min to set up · Ages 9–18 · Mac & Windows
+Ages 9–18 · Mac and Windows · Works with your own ChatGPT account · about 10 minutes to set up
 
 {{% tabs %}}
 
@@ -222,7 +222,7 @@ In March 2026, we started the computational thinking project. She wanted to buil
 
 In May 2026, we started the scientific thinking project. She did all the observing, questioning, testing, and recording in a paper journal. AI came in only at the very end, for illustrations.
 
-I couldn’t ban AI, and sitting beside her to hold those lines every single day wasn’t realistic either. So I built a place where she can use AI within boundaries I set. That’s ThinkFirst.
+I couldn’t ban AI and I couldn’t supervise every chat, so I built ThinkFirst, the rules we use at home, as an app.
 
 — Dhara
 
@@ -323,8 +323,3 @@ Free desktop app for Mac & Windows using the free or paid ChatGPT account you al
 
 Early release · Mac & Windows · No extra AI subscription.
 
----
-
-*ThinkFirst — AI that helps your child think, not think for them. Notes on where AI may help or hinder reference the [Compass Collaborative, Harvard Graduate School of Education](https://compass.gse.harvard.edu/explore/). Compass calls this guidance hypotheses. This app is not made, reviewed or endorsed by Harvard or the Compass Collaborative.*
-
-[Privacy](/think-first/privacy/)
