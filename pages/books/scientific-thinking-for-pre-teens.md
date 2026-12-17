@@ -26,7 +26,7 @@ Six habits of thinking, tried and tested by a 10-year-old. Can Yami find out who
 
 {{< order-book price="500" explore="#about-this-book" >}}
 
-[Also on Amazon](https://www.amazon.in/Scientific-Thinking-Pre-Teens-Habits-10-Year-Old-ebook/dp/B0HHVYTS6R/)
+<a href="https://www.amazon.in/Scientific-Thinking-Pre-Teens-Habits-10-Year-Old-ebook/dp/B0HHVYTS6R/" target="_blank" rel="noopener">Also on Amazon</a>
 
 {{% /column %}}
 

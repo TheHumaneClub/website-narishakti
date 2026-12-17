@@ -37,6 +37,8 @@ hide_title: true
 
 {{< button url="/books/scientific-thinking-for-pre-teens/" text="See the book →" >}}
 
+{{< button url="https://www.amazon.in/Scientific-Thinking-Pre-Teens-Habits-10-Year-Old-ebook/dp/B0HHVYTS6R" text="Buy on Amazon" style="outline" >}}
+
 {{% /column %}}
 
 {{% /columns %}}

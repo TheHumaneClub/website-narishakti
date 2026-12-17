@@ -24,7 +24,7 @@ A Travelogue by an 8-Year-Old Gujarati Girl: From Delhi to the Sacred Hills of S
 
 {{< order-book price="300" explore="#about-this-book" >}}
 
-[Also on Amazon](https://www.amazon.in/How-Met-Ayyappa-Other-Adventures-ebook/dp/B0FLQQF1C5)
+<a href="https://www.amazon.in/How-Met-Ayyappa-Other-Adventures-ebook/dp/B0FLQQF1C5" target="_blank" rel="noopener">Also on Amazon</a>
 
 {{% /column %}}
 

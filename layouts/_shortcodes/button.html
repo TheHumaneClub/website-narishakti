@@ -1,0 +1,7 @@
+{{- /* Overrides the theme's button. Amazon links open in a new tab. */ -}}
+{{- if .Get "url" -}}
+{{- $url := .Get "url" -}}
+<p class="button-line{{ with .Get "align" }} {{ if eq . "center" }}center-line{{ else }}{{ . }}{{ end }}{{ end }}"><a class="button{{ with .Get "style" }} {{ . }}{{ end }}" href="{{ $url }}"{{ if findRE `^https?://([a-z0-9-]+\.)*amazon\.` $url }} target="_blank" rel="noopener"{{ end }}>{{ .Get "text" }}</a></p>
+{{- else -}}
+<p class="tag-line"><span class="tag">{{ .Get "text" }}</span></p>
+{{- end -}}

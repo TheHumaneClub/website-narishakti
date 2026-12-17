@@ -25,7 +25,7 @@ Eleven short stories on growing up and thinking clearly. A child's honest accoun
 
 {{< order-book price="300" explore="#about-this-book" >}}
 
-[Also on Amazon](https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/)
+<a href="https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/" target="_blank" rel="noopener">Also on Amazon</a>
 
 {{% /column %}}
 
