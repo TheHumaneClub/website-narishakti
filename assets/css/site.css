@@ -27,3 +27,22 @@ button.button{font:inherit;cursor:pointer}
 /* Samskaras post: keep the tall family photos within one screen. */
 figure img[src*="/samskara-"] { display: block; width: auto; max-width: 100%; max-height: 600px; margin-inline: auto; }
 figure:has(img[src*="/samskara-"]) { text-align: center; }
+
+/* Header menu button, shown on narrow screens only. */
+.menu-toggle { display: none; }
+@media (max-width: 700px) {
+  header.has-menu { flex-wrap: wrap; }
+  .menu-toggle { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; margin-right: -10px; background: none; border: 0; color: var(--head); cursor: pointer; }
+  .menu-toggle span, .menu-toggle span::before, .menu-toggle span::after { display: block; width: 22px; height: 2px; border-radius: 2px; background: currentColor; }
+  .menu-toggle span { position: relative; }
+  .menu-toggle span::before, .menu-toggle span::after { content: ""; position: absolute; left: 0; }
+  .menu-toggle span::before { top: -7px; }
+  .menu-toggle span::after { top: 7px; }
+  .menu-open .menu-toggle span { background: transparent; }
+  .menu-open .menu-toggle span::before { top: 0; transform: rotate(45deg); background: var(--head); }
+  .menu-open .menu-toggle span::after { top: 0; transform: rotate(-45deg); background: var(--head); }
+  header.site.has-menu nav { display: none; flex-basis: 100%; flex-direction: column; align-items: stretch; gap: 0; font-size: 1em; }
+  header.site.has-menu.menu-open nav { display: flex; }
+  header.site.has-menu nav a { padding: 12px 0; }
+  header.site.has-menu nav a[href^="https://forms.gle/"] { padding: 12px 18px; margin-top: 8px; text-align: center; }
+}
