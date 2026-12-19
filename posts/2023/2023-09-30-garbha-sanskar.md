@@ -10,7 +10,7 @@ author: "dhara-shah"
 categories: ["pregnancy"]
 tags: ["featured", "indic"]
 excerpt: "Garbha Sanskar, an Indian tradition, nurtures prenatal health through diet, yoga, and emotional bonding, promoting baby's well-being."
-image: "/media/2023/11/12440789_1044693425591204_5460255548438048752_o-copy.webp"
+image: "/media/2026/12/garbha-sanskar-cover.webp"
 aliases: ["/garbha-sanskar/"]
 next: "/garbha-sanskar-in-the-1st-trimester/14253/"
 ---
