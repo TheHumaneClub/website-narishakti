@@ -49,4 +49,5 @@ figure:has(img[src*="/samskara-"]) { text-align: center; }
 
 /* Social link under the footer columns. */
 footer .social { max-width: var(--page); margin: 24px auto 0; text-align: center; }
-footer .social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: var(--head); }
+footer .social a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600; line-height: 1; text-decoration: none; color: var(--head); }
+footer .social svg { display: block; }
