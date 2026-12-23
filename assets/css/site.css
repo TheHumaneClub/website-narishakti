@@ -46,3 +46,7 @@ figure:has(img[src*="/samskara-"]) { text-align: center; }
   header.site.has-menu nav a { padding: 12px 0; }
   header.site.has-menu nav a[href^="https://forms.gle/"] { padding: 12px 18px; margin-top: 8px; text-align: center; }
 }
+
+/* Social link under the footer columns. */
+footer .social { max-width: var(--page); margin: 24px auto 0; }
+footer .social a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600; text-decoration: none; color: var(--head); }
