@@ -12,5 +12,6 @@
     <a href="{{ .RelPermalink }}"><img src="{{ .Params.image }}" alt="" loading="lazy"><h2>{{ .Title }}</h2></a>
     {{- end }}
   </div>
+  <div class="w-note">{{ partial "content.html" . }}</div>
 </article>
 {{ end }}

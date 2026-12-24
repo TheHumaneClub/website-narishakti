@@ -17,5 +17,3 @@ band_title: "How it really went for us"
 band_button: "Read our stories"
 band_image: "/media/2026/04/ct-parents-dhara.webp"
 ---
-*To be open about it: Sabi used ChatGPT directly, because ThinkFirst didn’t exist yet. I set some boundaries myself, mostly out loud, sitting next to her. Today [ThinkFirst](/ "ThinkFirst") can hold them while your child thinks an idea through.*
-{.side-note}
