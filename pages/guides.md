@@ -26,7 +26,7 @@ hide_title: true
 
 {{< button text="2026" >}}
 
-### [Parent Guide] Computational Thinking for Pre-Teens
+### Computational Thinking for Pre-Teens
 
 *12 no-screen activities that get your child thinking before they ask AI. For ages 8 to 12, with no computer science degree needed.*
 
