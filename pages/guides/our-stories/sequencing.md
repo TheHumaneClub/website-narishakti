@@ -2,7 +2,8 @@
 title: "Sequencing: We built a construction site instead"
 date: "2026-03-24T12:30:21+05:30"
 lastmod: "2026-12-24T12:00:00+05:30"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/sequencing/"
+url: "/guides/computational-thinking-activities/our-stories/sequencing/"
+aliases: ["/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/sequencing/"]
 type: "pages"
 layout: "story"
 author: "dhara-shah"
@@ -11,7 +12,7 @@ image: "/media/2026/03/sequencing-1.webp"
 story_number: 1
 story_order: 1
 activity: "/how-to-teach-computational-thinking-to-pre-teens-sequencing/15135/"
-read_next: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/patterns/"
+read_next: "/guides/computational-thinking-activities/our-stories/patterns/"
 ---
 
 She wanted to build a Sherlock Holmes mystery. We built a construction site instead. Here's what happened.

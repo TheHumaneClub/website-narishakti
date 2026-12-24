@@ -24,7 +24,7 @@ steps:
   - "Change one step in the middle. Tell the rest again."
 ask: "Which one step would you change?"
 learning: "how one small thing leads to another."
-story: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/cause-and-effect/"
+story: "/guides/computational-thinking-activities/our-stories/cause-and-effect/"
 try_next: "/how-to-teach-computational-thinking-to-pre-teens-abstraction/15200/"
 ---
 

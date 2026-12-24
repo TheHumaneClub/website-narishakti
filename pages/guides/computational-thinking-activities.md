@@ -2,9 +2,9 @@
 title: "Parent Guide: Computational Thinking for Pre-Teens"
 date: "2026-04-29T21:35:58+05:30"
 lastmod: "2026-06-01T16:08:39+05:30"
-slug: "how-parents-can-teach-computational-thinking-to-pre-teens"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/"
-aliases: ["/books/how-parents-can-teach-computational-thinking-to-pre-teens/"]
+slug: "computational-thinking-activities"
+url: "/guides/computational-thinking-activities/"
+aliases: ["/books/how-parents-can-teach-computational-thinking-to-pre-teens/", "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/"]
 wp_id: 15471
 type: "pages"
 author: "dhara-shah"

@@ -24,7 +24,7 @@ steps:
   - "Your child sorts them: real pattern, or just luck?"
 ask: "What would you need to see to be sure?"
 learning: "to check a pattern before believing it."
-story: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/patterns/"
+story: "/guides/computational-thinking-activities/our-stories/patterns/"
 try_next: "/how-to-teach-computational-thinking-to-pre-teens-categorization/15161/"
 ---
 

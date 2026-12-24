@@ -24,7 +24,7 @@ steps:
   - "Rewrite it so nobody can."
 ask: "Could your cousin still find a way around it?"
 learning: "to make a rule nobody can argue with."
-story: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/conditions/"
+story: "/guides/computational-thinking-activities/our-stories/conditions/"
 try_next: "/how-to-teach-computational-thinking-to-pre-teens-loops/15182/"
 ---
 

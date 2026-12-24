@@ -1,7 +1,8 @@
 ---
 title: "How it really went for us"
 date: "2026-12-24T12:00:00+05:30"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/"
+url: "/guides/computational-thinking-activities/our-stories/"
+aliases: ["/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/"]
 type: "pages"
 layout: "stories"
 author: "dhara-shah"

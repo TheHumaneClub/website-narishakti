@@ -24,7 +24,7 @@ steps:
   - "Now find five things in the room that can change."
 ask: "What could make that change?"
 learning: "to notice what changes, and why."
-story: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/variables/"
+story: "/guides/computational-thinking-activities/our-stories/variables/"
 try_next: "/how-to-teach-computational-thinking-to-pre-teens-conditions/15181/"
 ---
 

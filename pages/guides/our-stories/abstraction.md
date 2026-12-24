@@ -2,7 +2,8 @@
 title: "Abstraction: Knowing what to leave out"
 date: "2026-03-24T08:00:55+05:30"
 lastmod: "2026-12-24T12:00:00+05:30"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/abstraction/"
+url: "/guides/computational-thinking-activities/our-stories/abstraction/"
+aliases: ["/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/abstraction/"]
 type: "pages"
 layout: "story"
 author: "dhara-shah"
@@ -11,7 +12,7 @@ image: "/media/2026/04/abstraction.webp"
 story_number: 9
 story_order: 9
 activity: "/how-to-teach-computational-thinking-to-pre-teens-abstraction/15200/"
-read_next: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/variables/"
+read_next: "/guides/computational-thinking-activities/our-stories/variables/"
 ---
 
 Abstraction isn't about what's true. Everything on the list was true. It's about what's useful for this person in this moment. She built a game that makes the player practise exactly that judgment.

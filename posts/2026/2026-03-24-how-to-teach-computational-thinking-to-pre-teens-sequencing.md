@@ -24,7 +24,7 @@ steps:
   - "Now swap two steps."
 ask: "Which steps can move, and which ones can’t?"
 learning: "why the order of things matters."
-story: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/sequencing/"
+story: "/guides/computational-thinking-activities/our-stories/sequencing/"
 try_next: "/how-to-teach-computational-thinking-to-pre-teens-debugging/15198/"
 ---
 

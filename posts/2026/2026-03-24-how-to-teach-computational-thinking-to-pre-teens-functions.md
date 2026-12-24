@@ -24,7 +24,7 @@ steps:
   - "Swap. They write one, and you name it."
 ask: "Did we both pick the same name?"
 learning: "how one good name can stand for many steps."
-story: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/functions/"
+story: "/guides/computational-thinking-activities/our-stories/functions/"
 try_next: "/how-to-teach-computational-thinking-to-pre-teens-sherlock-holmes-game/15204/"
 ---
 

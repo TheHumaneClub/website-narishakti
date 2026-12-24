@@ -6,6 +6,7 @@
   <header class="w-hero">
     <h1>{{ $guide.Params.heading }}</h1>
     <p>Ages 8 to 12. No computer science degree or expensive equipment needed.</p>
+    <p class="face-hello"><img class="face" src="/media/think-first/thinking-face.svg" alt="The ThinkFirst thinking face" width="52" height="52"><span><b>Look for this face.</b> When you see it, stop and think.</span></p>
   </header>
 
   <h2 class="w-question">What do you have right now?</h2>
@@ -55,18 +56,17 @@
   <section class="w-app">
     <div>
       <div>
+        <img class="face face-app" src="/media/think-first/thinking-face.svg" alt="" width="48" height="48">
         <h2>When your child is ready for AI, try ThinkFirst</h2>
         <p>A free desktop app that helps children think for themselves before using AI.</p>
         <p><a class="g-btn plausible-event-name=Guide+Early+Access" href="https://forms.gle/JvNKwuLFxz8W5Fe48">Get early access</a></p>
-        <p class="w-app-facts">Ages 9–18 · Mac and Windows · Works with your own ChatGPT account</p>
       </div>
       <img src="{{ $guide.Params.band_image }}" alt="A mother and daughter working together at a laptop" loading="lazy">
     </div>
-  </section>
-
-  <section class="w-more">
-    <h2>{{ $guide.Params.band_title }}</h2>
-    <p class="g-actions"><a class="g-btn g-btn-second" href="{{ $guide.RelPermalink }}our-stories/">{{ $guide.Params.band_button }}</a> <a class="g-btn g-btn-second" href="/books/">Thinking Books</a></p>
+    <div class="w-app-foot">
+      <p class="w-app-facts">Ages 9–18 · Mac and Windows · Works with your own ChatGPT account</p>
+      <p class="w-app-links"><a href="{{ $guide.RelPermalink }}our-stories/">{{ $guide.Params.band_button }}</a> <a href="/books/">Thinking Books</a></p>
+    </div>
   </section>
 </article>
 <script>

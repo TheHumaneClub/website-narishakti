@@ -2,7 +2,8 @@
 title: "Decomposition: Three game ideas, set aside"
 date: "2026-03-24T08:30:43+05:30"
 lastmod: "2026-12-24T12:00:00+05:30"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/decomposition/"
+url: "/guides/computational-thinking-activities/our-stories/decomposition/"
+aliases: ["/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/decomposition/"]
 type: "pages"
 layout: "story"
 author: "dhara-shah"
@@ -11,7 +12,7 @@ image: "/media/2026/04/decomposition.webp"
 story_number: 8
 story_order: 8
 activity: "/how-to-teach-computational-thinking-to-pre-teens-decomposition/15199/"
-read_next: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/abstraction/"
+read_next: "/guides/computational-thinking-activities/our-stories/abstraction/"
 ---
 
 She set aside three complete game ideas and started again. Not because they were broken. Because she understood that the concept required the player to decompose, not the designer.

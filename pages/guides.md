@@ -32,8 +32,32 @@ hide_title: true
 
 ---
 
-{{< button url="/guides/how-parents-can-teach-computational-thinking-to-pre-teens/" text="See the guide →" >}}
+{{< button url="/guides/computational-thinking-activities/" text="See the guide →" >}}
 
 {{% /column %}}
 
 {{% /columns %}}
+
+<div class="guide-soon">
+
+{{% columns %}}
+
+{{% column width="20" %}}
+
+<div class="soon-cover" aria-hidden="true">?</div>
+
+{{% /column %}}
+
+{{% column width="66.66" %}}
+
+{{< button text="Coming soon" >}}
+
+### Scientific Thinking for Pre-Teens
+
+*6 no-screen activities, one for each habit of scientific thinking. For ages 8 to 12.*
+
+{{% /column %}}
+
+{{% /columns %}}
+
+</div>

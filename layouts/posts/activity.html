@@ -3,7 +3,7 @@ screen-free activity, then "<!--game-->", then everything for "The game". Withou
 {{ define "main" }}
 {{- $parts := split (partial "content.html" .) "<!--game-->" }}
 <article class="g-page">
-  <a class="g-back" href="/guides/how-parents-can-teach-computational-thinking-to-pre-teens/">← All 12 activities</a>
+  <a class="g-back" href="/guides/computational-thinking-activities/">← All 12 activities</a>
   <img class="g-pic" src="{{ .Params.image }}" alt="">
   <h1>{{ .Title }}</h1>
   <p class="g-meta">{{ .Params.card_label }} · {{ .Params.card_time }} · {{ .Params.card_need }}</p>
@@ -13,7 +13,7 @@ screen-free activity, then "<!--game-->", then everything for "The game". Withou
   </div>
   <div id="panel-try" role="tabpanel" aria-labelledby="tab-try">
     <ol class="g-steps">{{ range .Params.steps }}<li><span>{{ . }}</span></li>{{ end }}</ol>
-    <div class="g-ask"><b>Then ask</b><p>{{ .Params.ask }}</p></div>
+    <div class="g-ask"><img class="face" src="/media/think-first/thinking-face.svg" alt="" width="64" height="64"><div><b>Then ask</b><p>{{ .Params.ask }}</p></div></div>
     <p class="g-why">They’re learning: {{ .Params.learning }}</p>
     <details class="g-full"><summary>See the full activity</summary>{{ index $parts 0 | safeHTML }}</details>
   </div>

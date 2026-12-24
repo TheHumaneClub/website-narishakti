@@ -2,7 +2,8 @@
 title: "Conditions: Four days on a whiteboard"
 date: "2026-03-24T10:00:08+05:30"
 lastmod: "2026-12-24T12:00:00+05:30"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/conditions/"
+url: "/guides/computational-thinking-activities/our-stories/conditions/"
+aliases: ["/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/conditions/"]
 type: "pages"
 layout: "story"
 author: "dhara-shah"
@@ -11,7 +12,7 @@ image: "/media/2026/03/conditions-scaled.webp"
 story_number: 5
 story_order: 5
 activity: "/how-to-teach-computational-thinking-to-pre-teens-conditions/15181/"
-read_next: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/loops/"
+read_next: "/guides/computational-thinking-activities/our-stories/loops/"
 ---
 
 She spent four days trying to fix a game that couldn't be fixed. The conditions made perfect sense in her head. They made no sense to anyone else.

@@ -156,7 +156,7 @@ body:has(article.warm) header.site .logo img { mix-blend-mode: multiply; }
 @media (min-width: 940px) { .w-picks { grid-template-columns: repeat(3, 1fr); } .w-picks button { flex-direction: column; text-align: center; gap: 10px; } }
 .warm .w-example h2, .warm .w-app h2 { font-size: clamp(26px, 4.6vw, 36px); }
 .w-app { background: var(--primary-main); color: #fff; margin-inline: calc(50% - 50vw); padding: 42px 20px 0; }
-.w-app > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px 40px; align-items: center; max-width: 1040px; margin: auto; }
+.w-app > div:not(.w-app-foot) { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px 40px; align-items: center; max-width: 1040px; margin: auto; }
 .warm .w-app h2 { color: #fff; }
 .w-app p { max-width: 40ch; }
 .w-app .g-btn { background: #ffd977; color: #121212; font-size: 18px; padding: 15px 34px; }
@@ -169,13 +169,13 @@ body:has(article.warm) header.site .logo img { mix-blend-mode: multiply; }
 body:has(article.warm) footer .foot-logo img { mix-blend-mode: multiply; }
 /* Keep the app section short: words on the left, the whole picture, smaller, on the right. */
 .w-app { padding: 26px 20px; text-align: left; }
-.w-app > div { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 14px; max-width: 760px; }
-.w-app > div > div { flex: 1; min-width: 0; }
+.w-app > div:not(.w-app-foot) { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 14px; max-width: 760px; }
+.w-app > div:not(.w-app-foot) > div { flex: 1; min-width: 0; }
 .w-app img { flex: none; width: 118px; height: auto; margin: 0; border-radius: 14px; }
 .warm .w-app h2 { font-size: 22px; margin: 0; }
 .w-app p { margin: 8px 0 0; }
 .w-app .g-btn { font-size: 15px; padding: 10px 20px; margin-top: 4px; }
-@media (min-width: 700px) { .w-app > div { gap: 36px; } .w-app img { width: 230px; } .warm .w-app h2 { font-size: 30px; } }
+@media (min-width: 700px) { .w-app > div:not(.w-app-foot) { gap: 36px; } .w-app img { width: 230px; } .warm .w-app h2 { font-size: 30px; } }
 .w-results { scroll-margin-top: 12px; }
 .warm .w-chips { justify-content: center; margin: 0 0 18px; }
 .w-chips button { background: #fff; }
@@ -188,3 +188,52 @@ footer.site { display: flex; flex-direction: row-reverse; align-items: center; j
 footer .social, footer .foot-logo { margin: 0; }
 footer .foot-logo img { height: 32px; }
 footer .social a + a { margin-left: 10px; }
+/* The ThinkFirst thinking face: it marks the moment to stop and think. */
+img.face { flex: none; border-radius: 0; margin: 0; box-shadow: none; }
+.warm .w-hero p.face-hello { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 14px auto 0; text-align: left; }
+.g-ask { display: flex; align-items: center; gap: 16px; }
+.w-app img.face-app { width: 48px; height: 48px; border-radius: 0; margin: 0 0 8px; }
+/* Guide page: everything lines up on the left. */
+.warm .w-hero, .warm .w-question, .warm .w-all, .warm h2.w-count, .warm .w-more, .warm .w-note { text-align: left; }
+.warm .w-hero { padding-top: 28px; }
+.warm .w-hero h1, .warm .w-hero p, .warm .w-note { margin-left: 0; margin-right: 0; }
+.warm .w-hero p.face-hello { justify-content: flex-start; margin-left: 0; }
+.warm .w-chips, .warm .w-more .g-actions { justify-content: flex-start; }
+.warm .w-more { margin-left: 0; margin-right: 0; max-width: none; }
+/* Keep the guide page on the same column as the header and footer. */
+article.guide.warm { max-width: var(--page); margin-inline: auto; }
+.warm .w-hero, .warm .w-question { padding-left: 0; padding-right: 0; }
+.w-app > div:not(.w-app-foot) { max-width: var(--page); justify-content: space-between; }
+.warm .w-hero > p { max-width: none; }
+/* Hero hierarchy: big headline, one clear line, then small supporting text. */
+.warm .w-hero { padding-bottom: 26px; }
+.warm .w-hero h1 { font-size: clamp(36px, 7vw, 56px); max-width: 17ch; }
+.warm .w-hero > p { font-size: 19px; margin-top: 16px; }
+.warm .w-hero p.face-hello { font-size: 14px; line-height: 1.4; gap: 10px; margin-top: 18px; }
+.warm .w-hero p.face-hello img { width: 40px; height: 40px; }
+.warm .w-question { font-size: 16px; margin-bottom: 12px; }
+.w-app .w-app-links { margin-top: 12px; }
+.w-app-links a { color: #fff; text-decoration: underline; display: inline-block; padding: 6px 0; }
+article.guide.warm { margin-bottom: 0; }
+body:has(article.warm) footer.site { margin-top: 0; }
+.w-app .w-app-links { display: flex; flex-wrap: wrap; column-gap: 20px; font-size: 14px; }
+/* The facts line spans the section and stays on one line, even on a phone. */
+.w-app-foot { max-width: var(--page); margin: 14px auto 0; }
+.w-app .w-app-foot p { max-width: none; margin: 0; }
+.w-app .w-app-foot .w-app-facts { white-space: nowrap; font-size: min(14px, 2.7vw); }
+.w-app .w-app-foot .w-app-links { margin-top: 6px; }
+@media (min-width: 700px) { .w-app img:not(.face) { width: 170px; } .w-app-foot { margin-top: 8px; } }
+/* A taller picture, in proportion. On wide screens it runs beside the words, the facts line and the links. */
+.w-app img:not(.face) { width: 138px; height: auto; }
+@media (min-width: 700px) {
+  .w-app { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 40px; align-content: center; align-items: center; padding-block: 32px; padding-inline: max(20px, calc((100vw - var(--page)) / 2)); }
+  .w-app > div:not(.w-app-foot) { display: contents; }
+  .w-app > div:not(.w-app-foot) > div { grid-column: 1; grid-row: 1; align-self: end; }
+  .w-app img:not(.face) { grid-column: 2; grid-row: 1 / span 2; width: 240px; }
+  .w-app-foot { grid-column: 1; grid-row: 2; align-self: start; width: 100%; margin: 14px 0 0; }
+}
+/* A guide that is not out yet: greyed, with a question mark for a cover. */
+.guide-soon { opacity: .55; filter: grayscale(1); margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--brightness-86); }
+.soon-cover { display: flex; align-items: center; justify-content: center; aspect-ratio: 1000 / 1491; border: 2px dashed currentColor; border-radius: 6px; background: rgb(0 0 0 / 5%); font: 800 72px/1 var(--brand-header-font); }
+/* A softer purple for the app section: still dark enough for white text. */
+.w-app { background: #7e4a9e; }

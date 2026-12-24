@@ -2,7 +2,8 @@
 title: "Putting it all together: Then she wrote a book"
 date: "2026-03-24T06:30:16+05:30"
 lastmod: "2026-12-24T12:00:00+05:30"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/mystery/"
+url: "/guides/computational-thinking-activities/our-stories/mystery/"
+aliases: ["/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/mystery/"]
 type: "pages"
 layout: "story"
 author: "dhara-shah"
@@ -11,7 +12,7 @@ image: "/media/2026/03/sherlock-holmes-cover.webp"
 story_number: 12
 story_order: 12
 activity: "/how-to-teach-computational-thinking-to-pre-teens-sherlock-holmes-game/15204/"
-read_next: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/sequencing/"
+read_next: "/guides/computational-thinking-activities/our-stories/sequencing/"
 ---
 
 Twelve sessions. Twelve games. One that had been waiting since day one. When it was finally done, she didn't stop. She picked up her notebook and started writing a book.

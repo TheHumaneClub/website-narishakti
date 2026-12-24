@@ -2,7 +2,8 @@
 title: "Loops: “Aa papa”"
 date: "2026-03-24T09:30:35+05:30"
 lastmod: "2026-12-24T12:00:00+05:30"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/loops/"
+url: "/guides/computational-thinking-activities/our-stories/loops/"
+aliases: ["/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/loops/"]
 type: "pages"
 layout: "story"
 author: "dhara-shah"
@@ -11,7 +12,7 @@ image: "/media/2026/03/loops.webp"
 story_number: 6
 story_order: 6
 activity: "/how-to-teach-computational-thinking-to-pre-teens-loops/15182/"
-read_next: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/debugging/"
+read_next: "/guides/computational-thinking-activities/our-stories/debugging/"
 ---
 
 She was two years old the first time she understood loops. She just called it "Aa papa." It meant up and down. What it actually meant was: do this again, keep doing it, I'll tell you when to stop.

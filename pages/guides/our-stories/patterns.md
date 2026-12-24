@@ -2,7 +2,8 @@
 title: "Patterns: She already knew patterns"
 date: "2026-03-24T12:00:00+05:30"
 lastmod: "2026-12-24T12:00:00+05:30"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/patterns/"
+url: "/guides/computational-thinking-activities/our-stories/patterns/"
+aliases: ["/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/patterns/"]
 type: "pages"
 layout: "story"
 author: "dhara-shah"
@@ -11,7 +12,7 @@ image: "/media/2026/03/patterns-cover.webp"
 story_number: 2
 story_order: 2
 activity: "/how-to-teach-computational-thinking-to-pre-teens-patterns/15147/"
-read_next: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/sorting/"
+read_next: "/guides/computational-thinking-activities/our-stories/sorting/"
 ---
 
 She said she already knew patterns. She was right. But knowing a pattern and explaining why it exists are two different things.

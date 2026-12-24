@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale | default "en" }}">
+<head>
+<meta charset="utf-8">
+<title>{{ .Permalink }}</title>
+<link rel="canonical" href="{{ .Permalink }}">
+{{- /* Keep what follows the address (?have=pen, campaign tags) when forwarding. */}}
+<script>location.replace({{ .Permalink }} + location.search + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url={{ .Permalink }}"></noscript>
+</head>
+<body><a href="{{ .Permalink }}">This page has moved</a></body>
+</html>

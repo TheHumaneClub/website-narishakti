@@ -2,7 +2,8 @@
 title: "Variables: She stopped waiting for feedback"
 date: "2026-03-24T07:30:46+05:30"
 lastmod: "2026-12-24T12:00:00+05:30"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/variables/"
+url: "/guides/computational-thinking-activities/our-stories/variables/"
+aliases: ["/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/variables/"]
 type: "pages"
 layout: "story"
 author: "dhara-shah"
@@ -11,7 +12,7 @@ image: "/media/2026/04/variables.webp"
 story_number: 10
 story_order: 10
 activity: "/how-to-teach-computational-thinking-to-pre-teens-variables/15201/"
-read_next: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/functions/"
+read_next: "/guides/computational-thinking-activities/our-stories/functions/"
 ---
 
 Ten sessions in, she stopped waiting for feedback and started giving it to herself. She found the bug, removed the redundant penalty, argued back on the arrow keys, and proposed the better solution. I hadn't suggested any of it.

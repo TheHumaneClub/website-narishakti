@@ -2,7 +2,8 @@
 title: "Debugging: That’s not right. Let’s fix it."
 date: "2026-03-24T09:00:05+05:30"
 lastmod: "2026-12-24T12:00:00+05:30"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/debugging/"
+url: "/guides/computational-thinking-activities/our-stories/debugging/"
+aliases: ["/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/debugging/"]
 type: "pages"
 layout: "story"
 author: "dhara-shah"
@@ -11,7 +12,7 @@ image: "/media/2026/04/debugging.webp"
 story_number: 7
 story_order: 7
 activity: "/how-to-teach-computational-thinking-to-pre-teens-debugging/15198/"
-read_next: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/decomposition/"
+read_next: "/guides/computational-thinking-activities/our-stories/decomposition/"
 ---
 
 Every session had produced something broken. This is where we stopped treating that as a side effect and made it the point.

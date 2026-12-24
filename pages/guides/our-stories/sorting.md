@@ -2,7 +2,8 @@
 title: "Categorisation: Three days on one idea"
 date: "2026-03-24T11:30:23+05:30"
 lastmod: "2026-12-24T12:00:00+05:30"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/sorting/"
+url: "/guides/computational-thinking-activities/our-stories/sorting/"
+aliases: ["/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/sorting/"]
 type: "pages"
 layout: "story"
 author: "dhara-shah"
@@ -11,7 +12,7 @@ image: "/media/2026/03/categorization.webp"
 story_number: 3
 story_order: 3
 activity: "/how-to-teach-computational-thinking-to-pre-teens-categorization/15161/"
-read_next: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/cause-and-effect/"
+read_next: "/guides/computational-thinking-activities/our-stories/cause-and-effect/"
 ---
 
 Three days on one concept changed everything: from a flashy but pointless feature to a game where every choice had a reason. Same objects, different groupings. She finally saw that categorisation depends on what you’re trying to find.

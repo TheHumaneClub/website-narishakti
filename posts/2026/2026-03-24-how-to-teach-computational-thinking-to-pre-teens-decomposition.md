@@ -24,7 +24,7 @@ steps:
   - "Draw arrows to show what comes first."
 ask: "Which job can’t start until another is done?"
 learning: "big jobs are just many small ones."
-story: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/decomposition/"
+story: "/guides/computational-thinking-activities/our-stories/decomposition/"
 try_next: "/how-to-teach-computational-thinking-to-pre-teens-functions/15202/"
 ---
 

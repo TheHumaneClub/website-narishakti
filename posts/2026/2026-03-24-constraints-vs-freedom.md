@@ -8,7 +8,7 @@ wp_id: 15188
 type: "posts"
 layout: "guide-story"
 story_order: 4.5
-read_next: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/conditions/"
+read_next: "/guides/computational-thinking-activities/our-stories/conditions/"
 author: "dhara-shah"
 categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "This post is not about a concept. It's about a decision I made midway through the series and why I think it matters beyond this project."

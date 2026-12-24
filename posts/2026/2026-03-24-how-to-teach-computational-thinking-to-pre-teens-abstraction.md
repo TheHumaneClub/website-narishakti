@@ -24,7 +24,7 @@ steps:
   - "Now in just one."
 ask: "Which one would you tell a stranger?"
 learning: "to choose what matters and leave the rest out."
-story: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/abstraction/"
+story: "/guides/computational-thinking-activities/our-stories/abstraction/"
 try_next: "/how-to-teach-computational-thinking-to-pre-teens-cause-effect/15177/"
 ---
 

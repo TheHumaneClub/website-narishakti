@@ -2,7 +2,8 @@
 title: "Cause and effect: Half a day, three prompts, one bug"
 date: "2026-03-24T11:00:28+05:30"
 lastmod: "2026-12-24T12:00:00+05:30"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/cause-and-effect/"
+url: "/guides/computational-thinking-activities/our-stories/cause-and-effect/"
+aliases: ["/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/cause-and-effect/"]
 type: "pages"
 layout: "story"
 author: "dhara-shah"

@@ -24,7 +24,7 @@ steps:
   - "Halfway through, change it: “Stop after five.”"
 ask: "What if nobody ever told you to stop?"
 learning: "to decide when something is done."
-story: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/loops/"
+story: "/guides/computational-thinking-activities/our-stories/loops/"
 try_next: "/how-to-teach-computational-thinking-to-pre-teens-variables/15201/"
 ---
 

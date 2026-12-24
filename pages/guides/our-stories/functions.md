@@ -2,7 +2,8 @@
 title: "Functions: One game, waiting since day one"
 date: "2026-03-24T07:00:42+05:30"
 lastmod: "2026-12-24T12:00:00+05:30"
-url: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/functions/"
+url: "/guides/computational-thinking-activities/our-stories/functions/"
+aliases: ["/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/functions/"]
 type: "pages"
 layout: "story"
 author: "dhara-shah"
@@ -11,7 +12,7 @@ image: "/media/2026/04/functions.webp"
 story_number: 11
 story_order: 11
 activity: "/how-to-teach-computational-thinking-to-pre-teens-functions/15202/"
-read_next: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/mystery/"
+read_next: "/guides/computational-thinking-activities/our-stories/mystery/"
 ---
 
 Eleven sessions. Eleven games. One game waiting in the backlog since day one. She didn't ask about the Sherlock Holmes game at the end of this session. She didn't need to. She was already there.

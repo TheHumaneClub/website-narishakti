@@ -24,7 +24,7 @@ steps:
   - "They fix one mistake at a time."
 ask: "Where did it first go wrong?"
 learning: "to find the problem before fixing it."
-story: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/debugging/"
+story: "/guides/computational-thinking-activities/our-stories/debugging/"
 try_next: "/how-to-teach-computational-thinking-to-pre-teens-sequencing/15135/"
 ---
 

@@ -24,7 +24,7 @@ steps:
   - "You’re the detective. Think out loud."
 ask: "Was a clue missing, or could it be two people?"
 learning: "to use everything they’ve learnt, together."
-story: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/mystery/"
+story: "/guides/computational-thinking-activities/our-stories/mystery/"
 try_next: "/how-to-teach-computational-thinking-to-pre-teens-abstraction/15200/"
 ---
 

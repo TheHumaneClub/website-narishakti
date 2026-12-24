@@ -24,7 +24,7 @@ steps:
   - "Now a different way. Then a third way."
 ask: "Which way helps you find something fastest?"
 learning: "there’s more than one right way to group things."
-story: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/sorting/"
+story: "/guides/computational-thinking-activities/our-stories/sorting/"
 try_next: "/how-to-teach-computational-thinking-to-pre-teens-decomposition/15199/"
 ---
 
