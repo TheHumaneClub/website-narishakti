@@ -237,3 +237,4 @@ body:has(article.warm) footer.site { margin-top: 0; }
 .soon-cover { display: flex; align-items: center; justify-content: center; aspect-ratio: 1000 / 1491; border: 2px dashed currentColor; border-radius: 6px; background: rgb(0 0 0 / 5%); font: 800 72px/1 var(--brand-header-font); }
 /* A softer purple for the app section: still dark enough for white text. */
 .w-app { background: #7e4a9e; }
+.warm .w-all { text-align: center; }
