@@ -183,3 +183,8 @@ body:has(article.warm) footer .foot-logo img { mix-blend-mode: multiply; }
 .warm h3.w-follow { font-size: 24px; color: var(--primary-main); margin: 24px 0 8px; }
 footer .social a + a { margin-left: 18px; min-width: 32px; justify-content: center; vertical-align: top; }
 footer .social a:first-child { vertical-align: top; }
+/* One slim footer row: logo in the left corner, social links in the right. */
+footer.site { display: flex; flex-direction: row-reverse; align-items: center; justify-content: space-between; gap: 12px; padding: 8px max(16px, calc((100% - var(--page)) / 2)); }
+footer .social, footer .foot-logo { margin: 0; }
+footer .foot-logo img { height: 32px; }
+footer .social a + a { margin-left: 10px; }
