@@ -28,7 +28,7 @@ hide_title: true
 
 ### [Parent Guide] Computational Thinking for Pre-Teens
 
-*Part memoir, part guide: how to teach your child to think before they prompt, with hands-on activities for ages 8–12.*
+*12 no-screen activities that get your child thinking before they ask AI. For ages 8 to 12, with no computer science degree needed.*
 
 ---
 

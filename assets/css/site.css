@@ -181,3 +181,5 @@ body:has(article.warm) footer .foot-logo img { mix-blend-mode: multiply; }
 .w-chips button { background: #fff; }
 .warm h2.w-count { font-size: 20px; text-align: center; margin: 0; }
 .warm h3.w-follow { font-size: 24px; color: var(--primary-main); margin: 24px 0 8px; }
+footer .social a + a { margin-left: 18px; min-width: 32px; justify-content: center; vertical-align: top; }
+footer .social a:first-child { vertical-align: top; }
