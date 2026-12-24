@@ -238,3 +238,7 @@ body:has(article.warm) footer.site { margin-top: 0; }
 /* A softer purple for the app section: still dark enough for white text. */
 .w-app { background: #7e4a9e; }
 .warm .w-all { text-align: center; }
+/* Hovering a choice lifts its fan of drawings a little. */
+.w-fan { transition: transform .2s ease; }
+@media (hover: hover) { .w-picks button:hover .w-fan { transform: translateY(-7px); } }
+@media (prefers-reduced-motion: reduce) { .w-fan { transition: none; } }
