@@ -1,5 +1,5 @@
 ---
-title: "6. Loops"
+title: "When do you stop?"
 date: "2026-03-24T09:30:35+05:30"
 lastmod: "2026-06-05T15:12:34+05:30"
 slug: "how-to-teach-computational-thinking-to-pre-teens-loops"
@@ -11,84 +11,36 @@ categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "She was two years old the first time she understood loops. She just called it \"Aa papa.\" It meant up and down. What it actually meant was: do this again, keep doing it, I'll tell you when to stop."
 image: "/media/2026/03/loops.webp"
 aliases: ["/how-to-teach-computational-thinking-to-kids-ages-8-10-6-loops/15182/", "/how-to-teach-computational-thinking-to-pre-teens-loops/"]
-previous: "/how-to-teach-computational-thinking-to-pre-teens-conditions/15181/"
-next: "/how-to-teach-computational-thinking-to-pre-teens-debugging/15198/"
+layout: "activity"
+play_url: "https://the-duck-champion.vercel.app/"
+card_order: 6
+card_label: "Loops"
+card_time: "15 min"
+card_need: "Cards, blocks or laundry"
+card_group: "home"
+steps:
+  - "Give your child something to do again and again."
+  - "They say out loud when they’ll stop."
+  - "Halfway through, change it: “Stop after five.”"
+ask: "What if nobody ever told you to stop?"
+learning: "to decide when something is done."
+story: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/loops/"
+try_next: "/how-to-teach-computational-thinking-to-pre-teens-variables/15201/"
 ---
 
-She was two years old the first time she understood loops. She just called it "Aa papa." It meant up and down. What it actually meant was: do this again, keep doing it, I'll tell you when to stop.
+**Before the design challenge: a screen-free activity (15 minutes)**
 
----
+{{% callout style="notification" %}}
 
-## Again and again
+Give your child a repetitive physical task: sorting cards, stacking blocks, folding paper and ask them to narrate it as a loop while doing it. 'I am running iteration one. Condition: not yet done. Action: fold. Check condition. Not done. Running iteration two.'
 
-A loop is an action that repeats until something stops it.
+Track which iteration you're on. Track the condition at each step. Then, mid-loop, change the stopping condition. If the original stopping condition was 'until the pile is empty', change it to 'stop after exactly five.' What happens to the loop? Does it run longer or shorter? What if the new stopping condition is never met?
 
-When Sabi was a toddler, her grandparents would hold a blanket between them and bounce her up and down in it. Every time they stopped, she'd say: "Aa papa. Aa papa. Aa papa." She understood the loop: keep doing it until I tell you to stop.
-
-I also showed her a recipe. You stir cake batter not five times or ten times, but until it's the right consistency. Some loops run a set number of times. Others run until something becomes true. That's where it gets interesting, and she built it into her game before I'd named it.
-
-## How she chose what to build
-
-She came with two ideas. The first was a game about a person getting healthy through food and exercise. She thought about it for a few minutes and put it aside: she didn't know enough about nutrition, and didn't want to guess and get it wrong. I hadn't prompted that.
-
-So she went somewhere she knew. She'd spent hours on a [Math Playground](https://www.mathplayground.com/) game where a duck collects coins, builds strength and swims in tournaments. She decided to rebuild it.
-
-I was fine with that, because what she added was her own: three things that stop the duck swimming. It hits an obstacle, a crocodile eats it, or it gets out of the water for food.
-
-## The design doc
-
-{{% callout style="bordered" %}}
-
-{{% card %}}
-
-**The Duck Champion**
-
-**Mission**: Make your duck the best swimmer in the world. Your duck has to learn many new things. But to keep going, your duck needs to keep eating special energy coins. You have to compete with other ducks in order to become the champion.
-
-**Variables**
-
-Money\
-Energy\
-Swimming level
-
-**Unexpected Variables**
-
-\- You might encounter a crocodile\
-- You might dash into a tree\
-- You might need to make your duck go inside the river properly, where you will encounter a cave
-
-You can move your duck with the arrow keys. In the middle of swimming, crocodiles, boards of wood, or trees might come your way. You must skillfully avoid them. If you collect enough coins from races, you will be able to afford swimming training. While practising swimming inside the river, you might encounter coins. You must collect those coins.\
-In practice, there should be two training areas. One should be in the water with the head up, and another should be underwater with the head under it. The loop in this is that the duck should be continuously swimming. The duck cannot stop until it hits something, gets eaten by a crocodile, or gets out of the water to eat food.
-
-**Instructions for ChatGPT:**\
-Single HTML file. Yellow duck. Black and white river background. Mission clearly written at top. Player can see training area and duck position. Unexpected variables appear randomly. Game over if duck crashes. Four arrow keys for movement. Tournament button top left — clicking it adds black and white competitor ducks to the same obstacle course. Variables box below mission showing energy, money, and swimming level. Tournament win increases swimming level by one. Food Corner box — drag duck there and click Food to drop grains. Each feed costs 15₹ and increases energy by 30 pts. Game Over line and Play Again button appear on game end. Player wins by reaching level 15. First place in tournament increases level by one. Practice button appears after tournament. Instructions button shows player rules. Duck should look like a proper animated duck. River, crocodile, and obstacles should look realistic.
-
-{{% /card %}}
+This makes the abstract concrete: an iteration counter, a changing stopping condition, and the experience of a loop that runs too long. All three before a screen opens.
 
 {{% /callout %}}
 
-The duck cannot stop swimming until one of those three things happens. She didn't call them stopping conditions. She just knew, from years as a player, what should end the loop.
-
-## Design → Build → Ship
-
-She knew exactly what she was building before she opened ChatGPT, and it showed. This was the most ambitious game so far, with arrow keys, tournaments, obstacles, food and fifteen levels, and it came together without the false starts of earlier sessions.
-
-**For parents, the boundary that mattered:** she knew what she was building, including what would stop the loop, before ChatGPT was opened. If your child can't yet say what repeats and what ends it, keep the AI closed a little longer. Otherwise it will decide for them.
-{.parent-note}
-
-![](/media/2026/03/TheDuckChampion-ezgif.com-optimize.webp)
-
-{{< button url="https://the-duck-champion.vercel.app/" text="Play Game 👾" align="center" >}}
-
-## What this is actually building
-
-At two, she knew she wanted something to keep happening, and that she decided when it stopped. Seven years later she designed a duck that swims until something stops it.
-
-What this session added was doing it on purpose, by asking two questions before building: what repeats, and what ends it? Get those right and your loop won't run forever or stop too soon.
-
-Loops is where the "Aa papa" finally had a name. ⚡️
-
-## Your turn
+<!--game-->
 
 Use this before and after the session.
 
@@ -103,18 +55,6 @@ Read **Loops and Practizania** together, away from the AI. It's Story 6 of Sabi'
 Your child already lives in loops, like their morning routine. This session asks them to design the stopping point on purpose.
 
 **Try this:** ask them to find three loops in their day. What stops each one, a number or a state? What if it never stopped? That's an infinite loop, one of the most common bugs in programming.
-
-**Before the design challenge: a screen-free activity (15 minutes)**
-
-{{% callout style="notification" %}}
-
-Give your child a repetitive physical task: sorting cards, stacking blocks, folding paper and ask them to narrate it as a loop while doing it. 'I am running iteration one. Condition: not yet done. Action: fold. Check condition. Not done. Running iteration two.'
-
-Track which iteration you're on. Track the condition at each step. Then, mid-loop, change the stopping condition. If the original stopping condition was 'until the pile is empty', change it to 'stop after exactly five.' What happens to the loop? Does it run longer or shorter? What if the new stopping condition is never met?
-
-This makes the abstract concrete: an iteration counter, a changing stopping condition, and the experience of a loop that runs too long. All three before a screen opens.
-
-{{% /callout %}}
 
 #### 3. Think first
 
@@ -178,24 +118,22 @@ When they test it, ask them to try every way of stopping the loop, one at a time
 
 **Teach:** ask them to explain to someone else, "What's a loop in your day, and what makes it stop?"
 
-#### 7. Beyond games
+{{% details summary="Beyond games" %}}
 
 When learning spellings or tables, ask them to decide when they're done first: "I'll practise until I get all ten right twice." AI can quiz them, but that decision stays theirs.
 
-**Going further**
+{{% /details %}}
 
-{{% callout style="notification" %}}
+{{% details summary="Going further" %}}
 
 **If your child races through this:**
 
 Ask them to design a second loop for the duck game with a different type of stopping condition: if the first loop stops on a state (hit something), the second should stop on a count (complete exactly five laps). Then ask: which type of stopping condition is harder to design? Why? The answer reveals something about the difference between counted loops and conditional loops that no explanation can produce as well as the comparison itself.
 
-**If your child needs more time:**
+{{% /details %}}
+
+{{% details summary="If your child needs more time" %}}
 
 Stay with the physical loop narration activity longer. Run it three or four times with different tasks and different stopping conditions. The concept needs to be felt in the body, actually experiencing an iteration count, actually changing a stopping condition mid-loop, before it becomes abstract enough to design around. Don't open the design challenge until the physical version has produced at least one 'what happens if it never stops?' moment.
 
-{{% /callout %}}
-
----
-
-*New here? Start with the series introduction. [Parent's Guide: Computational Thinking for Pre-Teens](/how-to-teach-computational-thinking-to-pre-teens-introduction/15138/ "Introduction")*
+{{% /details %}}

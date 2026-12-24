@@ -6,6 +6,9 @@ slug: "how-to-teach-computational-thinking-to-pre-teens-introduction"
 url: "/how-to-teach-computational-thinking-to-pre-teens-introduction/15138/"
 wp_id: 15138
 type: "posts"
+layout: "guide-story"
+story_order: 0
+read_next: "/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/sequencing/"
 author: "dhara-shah"
 categories: ["how-parents-can-teach-computational-thinking-to-pre-teens"]
 excerpt: "How to teach your child to think before they prompt. Part memoir, part guide, for ages 8–12."

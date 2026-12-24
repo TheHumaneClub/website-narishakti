@@ -1,0 +1,101 @@
+{{- /* The main page of a parent guide: pick what you have, see the activities, then the way to the family stories. */ -}}
+{{ define "main" }}
+{{- $guide := . }}
+{{- $all := sort (where site.RegularPages "Params.layout" "activity") "Params.card_order" }}
+<article class="guide warm">
+  <header class="w-hero">
+    <h1>{{ $guide.Params.heading }}</h1>
+    <p>Ages 8 to 12. No computer science degree or expensive equipment needed.</p>
+  </header>
+
+  <h2 class="w-question">What do you have right now?</h2>
+  <div class="w-picks">
+    {{- range slice (slice "nothing" "Nothing needed") (slice "pen" "Paper and a pen") (slice "home" "Things at home") }}
+    {{- $group := where $all "Params.card_group" (index . 0) }}
+    <button type="button" data-group="{{ index . 0 }}" aria-pressed="false">
+      <span class="w-fan">{{ range first 3 $group }}<img src="{{ .Params.image }}" alt="">{{ end }}</span>
+      <span class="w-pick-text"><b>{{ index . 1 }}</b><small>{{ len $group }} activities</small></span>
+    </button>
+    {{- end }}
+  </div>
+  <p class="w-all"><button type="button" data-group="all">See all 12</button></p>
+
+  <div class="w-results" hidden>
+    <div class="g-pills w-chips" role="group" aria-label="What do you have right now?">
+      {{- range slice (slice "all" "All 12") (slice "nothing" "Nothing needed") (slice "pen" "Paper and a pen") (slice "home" "Things at home") }}
+      <button type="button" data-group="{{ index . 0 }}" data-name="{{ index . 1 }}" aria-pressed="false">{{ index . 1 }}</button>
+      {{- end }}
+    </div>
+    <h2 class="w-count" aria-live="polite"></h2>
+  </div>
+
+  <div class="g-grid w-grid">
+    {{- range $all }}
+    <a href="{{ .RelPermalink }}" data-group="{{ .Params.card_group }}"><img src="{{ .Params.image }}" alt="" loading="lazy"><h2>{{ .Title }}</h2><small>{{ .Params.card_label }} · {{ .Params.card_time }}</small></a>
+    {{- end }}
+  </div>
+
+  {{- with index (where $all "Params.card_label" "Abstraction") 0 }}
+  <section class="w-example">
+    <a class="w-sheet" href="{{ .RelPermalink }}"><img src="{{ .Params.image }}" alt="" loading="lazy"><span>{{ .Title }}</span></a>
+    <div>
+      <h2>What you get with each one</h2>
+      <dl>
+        <dt>Try it</dt><dd>Three short steps. No screen.</dd>
+        <dt>Ask this</dt><dd>One good question for your child.</dd>
+        <dt>Turn it into a game</dt><dd>Your child writes the rules. AI only builds what they planned.</dd>
+      </dl>
+      <p><a href="{{ .RelPermalink }}">Try this one →</a></p>
+      <h3 class="w-follow">Follow your child, not their age.</h3>
+      <p>I’m building ThinkFirst to do this for every skill: the next small step, and how to try it at home. <a href="/"><strong>See what I’m building</strong></a></p>
+    </div>
+  </section>
+  {{- end }}
+
+  <section class="w-app">
+    <div>
+      <div>
+        <h2>When your child is ready for AI, try ThinkFirst</h2>
+        <p>A free desktop app that helps children think for themselves before using AI.</p>
+        <p><a class="g-btn plausible-event-name=Guide+Early+Access" href="https://forms.gle/JvNKwuLFxz8W5Fe48">Get early access</a></p>
+        <p class="w-app-facts">Ages 9–18 · Mac and Windows · Works with your own ChatGPT account</p>
+      </div>
+      <img src="{{ $guide.Params.band_image }}" alt="A mother and daughter working together at a laptop" loading="lazy">
+    </div>
+  </section>
+
+  <section class="w-more">
+    <h2>{{ $guide.Params.band_title }}</h2>
+    <p class="g-actions"><a class="g-btn g-btn-second" href="{{ $guide.RelPermalink }}our-stories/">{{ $guide.Params.band_button }}</a> <a class="g-btn g-btn-second" href="/books/">Thinking Books</a></p>
+  </section>
+  <div class="w-note">{{ partial "content.html" $guide }}</div>
+</article>
+<script>
+(function(){
+  /* Choosing swaps the three picture choices for a small row and shows the cards, on the same page.
+     The choice is kept in the address (?have=pen), so it can be shared and "back" returns to the pictures. */
+  var root=document.querySelector('.warm'), $=function(s){return root.querySelector(s);},
+      intro=[$('.w-question'),$('.w-picks'),$('.w-all')], results=$('.w-results'), count=$('.w-count'),
+      grid=$('.w-grid'), cards=[].slice.call(grid.children), chips=[].slice.call(root.querySelectorAll('.w-chips button'));
+  function show(){
+    var have=new URLSearchParams(location.search).get('have'),
+        chip=chips.filter(function(c){return c.dataset.group===have;})[0], found=0;
+    intro.forEach(function(e){e.hidden=!!chip;});
+    results.hidden=grid.hidden=!chip;
+    if(!chip)return;
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c===chip);});
+    cards.forEach(function(c){c.hidden=have!=='all'&&c.dataset.group!==have; if(!c.hidden)found++;});
+    count.textContent=(have==='all'?'All '+found+' activities':chip.dataset.name+' · '+found+' activities');
+  }
+  root.addEventListener('click',function(e){
+    var b=e.target.closest('button[data-group]'); if(!b)return;
+    var url=location.pathname+'?have='+b.dataset.group, first=results.hidden;
+    history[first?'pushState':'replaceState'](null,'',url);
+    show();
+    if(first)results.scrollIntoView({block:'start'});
+  });
+  window.addEventListener('popstate',show);
+  show();
+})();
+</script>
+{{ end }}

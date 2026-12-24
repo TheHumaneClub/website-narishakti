@@ -1,0 +1,16 @@
+{{- /* The list of a guide's family stories. */ -}}
+{{ define "main" }}
+<article class="guide">
+  <header class="g-hero g-hero-sub">
+    <a class="g-back" href="/guides/how-parents-can-teach-computational-thinking-to-pre-teens/">← Back to the guide</a>
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Params.excerpt }}</p>
+  </header>
+  <div class="g-grid">
+    {{- /* The numbered stories, with the Introduction and the interlude in their places. */ -}}
+    {{- range sort (where site.RegularPages "Params.layout" "in" (slice "story" "guide-story")) "Params.story_order" }}
+    <a href="{{ .RelPermalink }}"><img src="{{ .Params.image }}" alt="" loading="lazy"><h2>{{ .Title }}</h2></a>
+    {{- end }}
+  </div>
+</article>
+{{ end }}

@@ -1,0 +1,36 @@
+{{- /* A guide activity, in two tabs. "Try it" comes from the front matter. The body holds the full
+screen-free activity, then "<!--game-->", then everything for "The game". Without JavaScript both tabs show. */ -}}
+{{ define "main" }}
+{{- $parts := split (partial "content.html" .) "<!--game-->" }}
+<article class="g-page">
+  <a class="g-back" href="/guides/how-parents-can-teach-computational-thinking-to-pre-teens/">← All 12 activities</a>
+  <img class="g-pic" src="{{ .Params.image }}" alt="">
+  <h1>{{ .Title }}</h1>
+  <p class="g-meta">{{ .Params.card_label }} · {{ .Params.card_time }} · {{ .Params.card_need }}</p>
+  <div class="g-tabs" role="tablist" hidden>
+    <button type="button" role="tab" id="tab-try" aria-controls="panel-try" aria-selected="true">Try it</button>
+    <button type="button" role="tab" id="tab-game" aria-controls="panel-game" aria-selected="false">The game</button>
+  </div>
+  <div id="panel-try" role="tabpanel" aria-labelledby="tab-try">
+    <ol class="g-steps">{{ range .Params.steps }}<li><span>{{ . }}</span></li>{{ end }}</ol>
+    <div class="g-ask"><b>Then ask</b><p>{{ .Params.ask }}</p></div>
+    <p class="g-why">They’re learning: {{ .Params.learning }}</p>
+    <details class="g-full"><summary>See the full activity</summary>{{ index $parts 0 | safeHTML }}</details>
+  </div>
+  <div id="panel-game" role="tabpanel" aria-labelledby="tab-game">
+    <p class="g-lead">Your child writes the rules. AI only builds what they planned.</p>
+    <p><a class="g-btn" href="{{ .Params.play_url }}">Play the game Sabi made</a></p>
+    {{ index $parts 1 | safeHTML }}
+  </div>
+  <p class="g-story"><a href="{{ .Params.story }}">How did it go for us? Read our story →</a></p>
+  {{ partial "guide-next.html" (dict "page" (index (where site.RegularPages "RelPermalink" .Params.try_next) 0) "label" "Try this next") }}
+</article>
+<script>
+(function(){
+  var list=document.querySelector('.g-tabs'), tabs=[].slice.call(list.children);
+  function pick(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
+  list.hidden=false; pick(tabs[0]);
+  list.addEventListener('click',function(e){var t=e.target.closest('button'); if(t)pick(t);});
+})();
+</script>
+{{ end }}

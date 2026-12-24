@@ -1,0 +1,14 @@
+{{- /* One family story. In the body, anything after "<!--tail-->" goes below the "Try this one" button. */ -}}
+{{ define "main" }}
+{{- $parts := split (partial "content.html" .) "<!--tail-->" }}
+<article class="g-page g-story-page">
+  <a class="g-back" href="/guides/how-parents-can-teach-computational-thinking-to-pre-teens/our-stories/">← All our stories</a>
+  <h1>{{ .Title }}</h1>
+  <p class="g-meta">Story {{ .Params.story_number }} of 12</p>
+  <img class="g-pic" src="{{ .Params.image }}" alt="">
+  <div class="g-body">{{ index $parts 0 | safeHTML }}</div>
+  <p><a class="g-btn" href="{{ .Params.activity }}">Try this one with your child</a></p>
+  {{ if gt (len $parts) 1 }}<div class="g-newhere">{{ index $parts 1 | safeHTML }}</div>{{ end }}
+  {{ partial "guide-next.html" (dict "page" (index (where site.RegularPages "RelPermalink" .Params.read_next) 0) "label" "Read next") }}
+</article>
+{{ end }}

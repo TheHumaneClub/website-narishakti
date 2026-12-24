@@ -1,0 +1,2 @@
+{{- /* A small "next" card: picture, a label and a name. Takes (dict "page" . "label" "…"). */ -}}
+{{- with .page }}<a class="g-next" href="{{ .RelPermalink }}"><img src="{{ .Params.image }}" alt=""><span><small>{{ $.label }}</small><b>{{ .Title }}</b></span></a>{{ end -}}
