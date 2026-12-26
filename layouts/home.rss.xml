@@ -1,5 +1,5 @@
 {{- /* The site feed: Hugo's standard feed, without the parent guide's family stories, which live in the guide only. */ -}}
-{{- $pages := where (where site.RegularPages "Params.layout" "!=" "story") "Params.layout" "!=" "stories" -}}
+{{- $pages := where (where (where site.RegularPages "Params.layout" "!=" "story") "Params.layout" "!=" "stories") "RelPermalink" "!=" "/thinkfirst/" -}}
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>

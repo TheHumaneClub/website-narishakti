@@ -73,7 +73,7 @@ No building until it's done. If she couldn't fill it in, the thinking wasn't fin
 
 It matters even if your child never wants to code. A child who's used to saying what they think before they prompt is less likely to let AI do their homework thinking for them.
 
-When we did this, Sabi used ChatGPT directly. I set some boundaries myself, mostly by saying them out loud while sitting next to her, and they didn't always hold. That experience is why I built [ThinkFirst](/ "ThinkFirst"), which can hold them while your child thinks an idea through.
+When we did this, Sabi used ChatGPT directly. I set some boundaries myself, mostly by saying them out loud while sitting next to her, and they didn't always hold. That experience is why I built [ThinkFirst](/thinkfirst/ "ThinkFirst"), which can hold them while your child thinks an idea through.
 
 ---
 

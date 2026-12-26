@@ -145,7 +145,7 @@ You can read it here: [narishakti.in/books/computational-thinking-for-pre-teens]
 
 ## What comes next: everyday AI use
 
-The habit your child practised here, thinking first and prompting second, is the one they need when there's no game in sight. [ThinkFirst](/ "ThinkFirst") has rules for two more situations:
+The habit your child practised here, thinking first and prompting second, is the one they need when there's no game in sight. [ThinkFirst](/thinkfirst/ "ThinkFirst") has rules for two more situations:
 
 - **Homework & schoolwork:** AI can help them understand, while the thinking and the final work stay theirs.
 - **Curiosity & research:** they explore a question, check what they find and make up their own mind.
