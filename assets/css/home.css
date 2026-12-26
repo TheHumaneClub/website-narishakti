@@ -89,6 +89,8 @@ body.hp footer.site { margin-top: 0; border-top: 1px solid #dddbe0; }
 .hp-mail > div > div { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
 .hp-page .hp-mail h2 { font-size: 25px; line-height: 1.2; color: #5b197b; }
 .hp-mail form { flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 6px; margin: 0; }
+.hp-mail .hp-trap { position: absolute; left: -9999px; }
+.hp-mail button:disabled { opacity: .6; cursor: default; }
 .hp-mail label { font-size: 14px; font-weight: 600; }
 .hp-mail form > div { display: flex; flex-wrap: wrap; gap: 10px; }
 .hp-mail input { flex: 1 1 200px; min-width: 0; box-sizing: border-box; height: 46px; padding: 0 18px; border: 1px solid #8a7a90; border-radius: 999px; background: #fff; font: inherit; color: #121212; }

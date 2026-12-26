@@ -108,12 +108,15 @@ if(/^#(books|app|letter|faq)$/.test(location.hash))location.replace('/thinkfirst
   <section class="hp-mail hp-wrap">
     <div>
       <div>
-        <h2>One tested idea for your home, each week</h2>
-        <p>Short, practical, and tried in our own house first.</p>
+        <h2>Want more free guides?</h2>
+        <p>Leave your email and I’ll send you new guides and free resources when they’re ready. You can unsubscribe any time.</p>
       </div>
-      <form action="{{ . }}" method="post">
+      <form id="hp-signup" action="{{ . }}" method="post">
+        <input class="hp-trap" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="locale" value="en">
         <label for="hp-email">Your email</label>
-        <div><input id="hp-email" name="EMAIL" type="email" required autocomplete="email"><button type="submit">Send it to me</button></div>
+        <div><input id="hp-email" name="EMAIL" type="email" required autocomplete="email"><button type="submit">Keep me posted</button></div>
+        <p role="status"></p>
       </form>
     </div>
   </section>
@@ -144,5 +147,21 @@ if(/^#(books|app|letter|faq)$/.test(location.hash))location.replace('/thinkfirst
   window.addEventListener('hashchange',fromAddress);
   window.addEventListener('popstate',fromAddress);
   if(!fromAddress())show(ids[0]); else window.addEventListener('load',function(){section.scrollIntoView();});
+
+  /* The sign-up is sent to Brevo without leaving the page. Without JavaScript the form posts to Brevo as usual. */
+  var form=document.getElementById('hp-signup');
+  if(form)form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var note=form.querySelector('[role=status]'), button=form.querySelector('button');
+    button.disabled=true; note.textContent='Sending…';
+    fetch(form.action+'?isAjax=1',{method:'POST',body:new FormData(form)})
+      .then(function(r){return r.json();})
+      .then(function(d){
+        if(d.success){form.reset(); note.textContent='Almost done: check your inbox and click the link to confirm.';}
+        else note.textContent=(d.errors&&d.errors.EMAIL)||d.message||'That didn’t go through. Please try again.';
+      })
+      .catch(function(){note.textContent='That didn’t go through. Please try again.';})
+      .then(function(){button.disabled=false;});
+  });
 })();
 </script>

@@ -1,7 +1,7 @@
 # The homepage topic buttons and the three guides under each.
 # To change a guide: edit its url, title and alt. Remove its "image" line to use the post's own cover.
 # email_action: the address the weekly-email form sends to. While it is empty the section is hidden.
-email_action: ""
+email_action: "https://b8d736fe.sibforms.com/serve/MUIFADP-anadlD7cuclfsHuL7mGvu7FQI005lcHWDpj7OhSVVs1RNg9s7oqoaAMXiKHEWAqoYBAmi8WnNu8rpEyK0-Lc4EzvqjHAOPxwn2k1-paooUfKryehqUdaBOf2v048QduTxGCLlTlHn-1XQoZUZgMv2ifs2IVs_zrpyynVu--2765Hce5pXKnMKA83Rp3M5kaPSOEVNWnd"
 topics:
   - id: thinkers
     name: "Raise Thinkers"
