@@ -18,10 +18,12 @@ a footer with only the Instagram link and the logo, and a stylesheet name that c
   <a class="logo" href="/"><img src="{{ (hugo.Data.brand | default dict).logo | default "/logo.webp" }}" alt="{{ site.Title }}"></a>
   <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu" hidden><span></span></button>
   <nav id="site-menu" aria-label="Main">
-  {{- if $hp }}
-    {{- range hugo.Data.home.topics }}<a href="#{{ .id }}" data-topic="{{ .id }}">{{ .name }}</a>{{ end -}}
+  {{- /* The ThinkFirst page keeps its own menu (metadata.yml). Every other page lists the homepage's topics. */ -}}
+  {{- if eq .RelPermalink "/thinkfirst/" }}{{ range index $m.menus "header" }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}
+  {{- else }}
+    {{- range hugo.Data.home.topics }}<a href="{{ if not $hp }}/{{ end }}#{{ .id }}"{{ if $hp }} data-topic="{{ .id }}"{{ end }}>{{ .name }}</a>{{ end -}}
     <a href="/about-us/">About</a><a class="hp-cta" href="/thinkfirst/">ThinkFirst</a>
-  {{- else }}{{ range index $m.menus "header" }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}{{ end -}}
+  {{- end -}}
   </nav>
 </header>
 {{- /* On narrow screens the links sit behind the menu button. Without JavaScript they stay visible. */ -}}
