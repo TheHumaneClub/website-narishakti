@@ -1,6 +1,8 @@
 {{- /* Copy of the theme's baseof.html, with a menu button for narrow screens
 a footer with only the Instagram link and the logo, and a stylesheet name that changes with its contents. */ -}}
 {{- $m := hugo.Data.metadata -}}
+{{- /* The homepage design has its own menu and footer links; every other page keeps the usual ones. */ -}}
+{{- $hp := .IsHome -}}
 <!doctype html>
 <html lang="en">
 <head>
@@ -11,11 +13,16 @@ a footer with only the Instagram link and the logo, and a stylesheet name that c
 {{ partial "brand.html" . }}
 {{ with resources.Match "css/*.css" }}{{ with (sort . "Name" | resources.Concat "css/supernormal.css" | minify | fingerprint) }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
 </head>
-<body>
+<body{{ if $hp }} class="hp"{{ end }}>
 <header class="site">
   <a class="logo" href="/"><img src="{{ (hugo.Data.brand | default dict).logo | default "/logo.webp" }}" alt="{{ site.Title }}"></a>
   <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu" hidden><span></span></button>
-  <nav id="site-menu">{{ range index $m.menus "header" }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}</nav>
+  <nav id="site-menu" aria-label="Main">
+  {{- if $hp }}
+    {{- range hugo.Data.home.topics }}<a href="#{{ .id }}" data-topic="{{ .id }}">{{ .name }}</a>{{ end -}}
+    <a href="/about-us/">About</a><a class="hp-cta" href="/thinkfirst/">ThinkFirst</a>
+  {{- else }}{{ range index $m.menus "header" }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}{{ end -}}
+  </nav>
 </header>
 {{- /* On narrow screens the links sit behind the menu button. Without JavaScript they stay visible. */ -}}
 <script>
@@ -30,6 +37,9 @@ a footer with only the Instagram link and the logo, and a stylesheet name that c
 </script>
 <main>{{ block "main" . }}{{ end }}</main>
 <footer class="site">
+  {{- if $hp }}
+  <div class="hp-foot"><a href="/blog/">Blog</a><a href="/about-us/">About</a><a href="https://www.instagram.com/iamnarishakti/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/iamnarishakti" target="_blank" rel="noopener">X</a></div>
+  {{- else }}
   <div class="social">
     <a href="https://www.instagram.com/iamnarishakti/" target="_blank" rel="noopener" aria-label="Follow us on Instagram" title="NariShakti on Instagram">
       <span>Follow us</span>
@@ -39,6 +49,7 @@ a footer with only the Instagram link and the logo, and a stylesheet name that c
       <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
     </a>
   </div>
+  {{- end }}
   <a class="foot-logo" href="/"><img src="{{ (hugo.Data.brand | default dict).logo | default "/logo.webp" }}" alt="{{ site.Title }}"></a>
 </footer>
 </body>

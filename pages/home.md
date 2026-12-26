@@ -8,8 +8,8 @@ build:
   list: never
 type: pages
 author: dhara-shah
-description: "AI that helps your child think, not think for them. Thinking Books for offline practice and a free app that holds your family’s boundaries when your child uses AI."
-image: /media/think-first/chat-homework.webp
+description: "I’m Dhara, a mom of two in Delhi. I turn everyday family problems into simple systems, test them at home, and share what works."
+image: /media/2026/04/ct-parents-dhara.webp
 hide_title: "true"
 ---
 {{< thinkfirst-style >}}

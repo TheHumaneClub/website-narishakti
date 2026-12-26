@@ -51,6 +51,10 @@ page = ["html", "markdown"]
 pagerSize = 12
 
 # Content lives in top-level folders; these mounts show it to Hugo.
+# The homepage's browser and search title.
+[[module.mounts]]
+source = "home-index.md"
+target = "content/_index.md"
 [[module.mounts]]
 source = "posts"
 target = "content/posts"

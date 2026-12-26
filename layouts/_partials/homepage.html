@@ -1,0 +1,148 @@
+<script>
+/* Links shared before the ThinkFirst page moved, such as narishakti.in/#faq, go to its new address. */
+if(/^#(books|app|letter|faq)$/.test(location.hash))location.replace('/thinkfirst/'+location.search+location.hash);
+</script>
+{{- $d := hugo.Data.home -}}
+{{- /* The weekly email section appears once data/home.yml has an email_action address. */ -}}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<div class="hp-page">
+  <section class="hp-hero hp-wrap">
+    <div>
+      <h1>A home that thinks things through.</h1>
+      <p>I’m Dhara, a mom of two in Delhi. I turn everyday family problems into simple systems, test them at home, and share what works.</p>
+      <p class="hp-actions"><a class="hp-btn" href="/thinkfirst/">Try ThinkFirst</a> <a class="hp-link" href="#topics">Browse our guides</a></p>
+    </div>
+    <div>
+      <figure class="hp-photo">
+        <img src="/media/home/family.webp" width="840" height="1120" fetchpriority="high" alt="Dhara with her husband and their two daughters on a park path, the younger one in a stroller">
+        <figcaption>Everything gets tested on us first</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="hp-topics hp-wrap" id="topics" aria-labelledby="doors-h">
+    <h2 id="doors-h">What are you figuring out?</h2>
+    <p>Pick one, and I’ll show you where to start.</p>
+    <div class="hp-choices">
+      {{- range $i, $t := $d.topics }}
+      <button type="button" id="{{ $t.id }}" data-topic="{{ $t.id }}" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}">
+        <span class="hp-fan" aria-hidden="true">{{ range $t.stack }}<img src="{{ . }}" width="148" height="168" alt="" loading="lazy">{{ end }}</span>
+        <span class="hp-name">{{ $t.name }}</span>
+        <span class="hp-about">{{ $t.about }}</span>
+      </button>
+      {{- end }}
+    </div>
+    <div class="hp-panels" aria-live="polite">
+      {{- range $t := $d.topics }}
+      <div class="hp-panel" data-panel="{{ $t.id }}">
+        <h3>Start here: {{ $t.name }}</h3>
+        <div class="hp-guides">
+          {{- range $t.guides }}
+          {{- $img := .image }}
+          {{- if not $img }}{{ with index (where site.RegularPages "RelPermalink" .url) 0 }}{{ $img = .Params.image }}{{ end }}{{ end }}
+          <a href="{{ .url }}"><img src="{{ $img }}" width="700" height="377" alt="{{ .alt }}" loading="lazy"><h4>{{ .title }}</h4></a>
+          {{- end }}
+        </div>
+      </div>
+      {{- end }}
+    </div>
+    <p class="hp-center"><a class="hp-link" href="/blog/">See everything on the blog</a></p>
+  </section>
+
+  <section class="hp-cards hp-wrap hp-split">
+    <div>
+      <h2>Seven Hindi cards. No daily instructions.</h2>
+      <div class="hp-point"><p><b>A card for each day</b></p><p>Your house help knows what to do without asking.</p></div>
+      <div class="hp-point"><p><b>What “done” looks like</b></p><p>A clear finish line for every task.</p></div>
+      <div class="hp-point"><p><b>The full task list</b></p><p>About 70 tasks, ready to change for your home.</p></div>
+      <a class="hp-btn" href="/the-home-operating-system-part-1-cleaning/15062/">Download the free system</a>
+    </div>
+    <div class="hp-week hp-frame" role="img" aria-label="Seven weekday cards with Hindi day names and tick boxes" lang="hi">
+      <div><span>सोमवार</span><svg aria-hidden="true" viewBox="0 0 100 84" fill="none" stroke="#8a7a90" stroke-width="2"><rect x="12" y="12" width="11" height="11" rx="2"/><path d="M32 18h54"/><rect x="12" y="36" width="11" height="11" rx="2"/><path d="M32 42h42"/><rect x="12" y="60" width="11" height="11" rx="2"/><path d="M32 66h50"/><path d="m14 17 3 4 7-10" stroke="#5b197b" stroke-width="3"/></svg></div>
+      <div><span>मंगलवार</span><svg aria-hidden="true" viewBox="0 0 100 84" fill="none" stroke="#8a7a90" stroke-width="2"><rect x="12" y="12" width="11" height="11" rx="2"/><path d="M32 18h54"/><rect x="12" y="36" width="11" height="11" rx="2"/><path d="M32 42h42"/><rect x="12" y="60" width="11" height="11" rx="2"/><path d="M32 66h50"/><path d="m14 17 3 4 7-10" stroke="#5b197b" stroke-width="3"/></svg></div>
+      <div><span>बुधवार</span><svg aria-hidden="true" viewBox="0 0 100 84" fill="none" stroke="#8a7a90" stroke-width="2"><rect x="12" y="12" width="11" height="11" rx="2"/><path d="M32 18h54"/><rect x="12" y="36" width="11" height="11" rx="2"/><path d="M32 42h42"/><rect x="12" y="60" width="11" height="11" rx="2"/><path d="M32 66h50"/><path d="m14 17 3 4 7-10" stroke="#5b197b" stroke-width="3"/></svg></div>
+      <div><span>गुरुवार</span><svg aria-hidden="true" viewBox="0 0 100 84" fill="none" stroke="#8a7a90" stroke-width="2"><rect x="12" y="12" width="11" height="11" rx="2"/><path d="M32 18h54"/><rect x="12" y="36" width="11" height="11" rx="2"/><path d="M32 42h42"/><rect x="12" y="60" width="11" height="11" rx="2"/><path d="M32 66h50"/><path d="m14 17 3 4 7-10" stroke="#5b197b" stroke-width="3"/></svg></div>
+      <div><span>शुक्रवार</span><svg aria-hidden="true" viewBox="0 0 100 84" fill="none" stroke="#8a7a90" stroke-width="2"><rect x="12" y="12" width="11" height="11" rx="2"/><path d="M32 18h54"/><rect x="12" y="36" width="11" height="11" rx="2"/><path d="M32 42h42"/><rect x="12" y="60" width="11" height="11" rx="2"/><path d="M32 66h50"/><path d="m14 17 3 4 7-10" stroke="#5b197b" stroke-width="3"/></svg></div>
+      <div><span>शनिवार</span><svg aria-hidden="true" viewBox="0 0 100 84" fill="none" stroke="#8a7a90" stroke-width="2"><rect x="12" y="12" width="11" height="11" rx="2"/><path d="M32 18h54"/><rect x="12" y="36" width="11" height="11" rx="2"/><path d="M32 42h42"/><rect x="12" y="60" width="11" height="11" rx="2"/><path d="M32 66h50"/><path d="m14 17 3 4 7-10" stroke="#5b197b" stroke-width="3"/></svg></div>
+      <div><span>रविवार</span><svg aria-hidden="true" viewBox="0 0 100 84" fill="none" stroke="#8a7a90" stroke-width="2"><rect x="12" y="12" width="11" height="11" rx="2"/><path d="M32 18h54"/><rect x="12" y="36" width="11" height="11" rx="2"/><path d="M32 42h42"/><rect x="12" y="60" width="11" height="11" rx="2"/><path d="M32 66h50"/><path d="m14 17 3 4 7-10" stroke="#5b197b" stroke-width="3"/></svg></div>
+    </div>
+  </section>
+
+  <section class="hp-books hp-wrap hp-split">
+    <div class="hp-covers hp-frame">
+      <img src="/media/think-first/computational-thinking.webp" width="309" height="500" loading="lazy" alt="Book cover: Computational Thinking for Pre-Teens, by Sabi Parikh, age 9">
+      <img src="/media/think-first/scientific-thinking.webp" width="402" height="500" loading="lazy" alt="Book cover: Scientific Thinking for Pre-Teens, by Sabi Parikh">
+    </div>
+    <div>
+      <h2>Thinking Books, written by a kid for kids</h2>
+      <p>Our daughter Sabi wrote these for pre-teens. No screen needed.</p>
+      <div class="hp-point"><p><b><a href="/books/computational-thinking-for-pre-teens/">Computational Thinking for Pre-Teens</a></b></p><p>Eleven short stories, written at age 9.</p></div>
+      <div class="hp-point"><p><b><a href="/books/scientific-thinking-for-pre-teens/">Scientific Thinking for Pre-Teens</a></b></p><p>Six habits of a young scientist, written at age 10.</p></div>
+      <a class="hp-btn" href="/books/">See the Thinking Books</a>
+    </div>
+  </section>
+
+  <section class="hp-app" id="thinkfirst">
+    <div class="hp-wrap">
+      <div>
+        <img class="hp-face" src="/media/think-first/thinking-face.svg" width="48" height="48" loading="lazy" alt="The ThinkFirst thinking face">
+        <h2>ThinkFirst: AI that helps your child think, not think for them</h2>
+        <p>Books build the habit first. Then a calm app holds your family’s rules when your child uses AI.</p>
+        <a class="hp-btn hp-yellow" href="/thinkfirst/">See how ThinkFirst works</a>
+        <p class="hp-facts">Ages 9–18 · Mac and Windows · Works with your own ChatGPT account</p>
+      </div>
+      <img class="hp-drawing" src="/media/home/mother-daughter.webp" width="560" height="835" loading="lazy" alt="Illustration of a mother and daughter working together at a laptop">
+    </div>
+  </section>
+
+  <section class="hp-story hp-wrap" id="story">
+    <h2>Good structure gives a family more freedom, not less.</h2>
+    <div>
+      <p>I’ve spent my career building things: first Pykih, a data visualisation agency, and now Humane Club, where we build calm websites. NariShakti is where I bring that thinking to family life.</p>
+      <p>Everything here is something we tried, questioned, got wrong in places, and refined until it held up in real life.</p>
+      <a class="hp-link" href="/about-us/">Read our story</a>
+    </div>
+  </section>
+  {{- with $d.email_action }}
+
+  <section class="hp-mail hp-wrap">
+    <div>
+      <div>
+        <h2>One tested idea for your home, each week</h2>
+        <p>Short, practical, and tried in our own house first.</p>
+      </div>
+      <form action="{{ . }}" method="post">
+        <label for="hp-email">Your email</label>
+        <div><input id="hp-email" name="EMAIL" type="email" required autocomplete="email"><button type="submit">Send it to me</button></div>
+      </form>
+    </div>
+  </section>
+  {{- end }}
+</div>
+<script>
+/* Topic buttons show one set of guides. All twelve stay in the page, and without JavaScript all four groups show. */
+(function(){
+  var page=document.querySelector('.hp-page'), section=document.getElementById('topics'),
+      buttons=[].slice.call(page.querySelectorAll('button[data-topic]')),
+      panels=[].slice.call(page.querySelectorAll('[data-panel]')),
+      ids=buttons.map(function(b){return b.dataset.topic;});
+  page.classList.add('hp-js');
+  function show(id){
+    panels.forEach(function(p){p.classList.toggle('is-open',p.dataset.panel===id);});
+    buttons.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.topic===id);});
+  }
+  function fromAddress(){
+    var id=location.hash.slice(1);
+    if(ids.indexOf(id)<0)return false;
+    show(id); section.scrollIntoView(); return true;
+  }
+  buttons.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.topic);});});
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[data-topic]'); if(!a)return;
+    e.preventDefault(); history.pushState(null,'','#'+a.dataset.topic); fromAddress();
+  });
+  window.addEventListener('hashchange',fromAddress);
+  window.addEventListener('popstate',fromAddress);
+  if(!fromAddress())show(ids[0]); else window.addEventListener('load',function(){section.scrollIntoView();});
+})();
+</script>

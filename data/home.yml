@@ -1,0 +1,73 @@
+# The homepage topic buttons and the three guides under each.
+# To change a guide: edit its url, title and alt. Remove its "image" line to use the post's own cover.
+# email_action: the address the weekly-email form sends to. While it is empty the section is hidden.
+email_action: ""
+topics:
+  - id: thinkers
+    name: "Raise Thinkers"
+    about: "Reading, math, puzzles, and using AI without handing over the thinking."
+    stack: ["/media/home/stack-thinkers-puzzle.webp", "/media/home/stack-thinkers-bookshelf.webp", "/media/home/stack-thinkers-reading.webp"]
+    guides:
+      - url: "/how-to-teach-reading-to-preschoolers-age-3-5/9588/"
+        title: "Teaching a preschooler to read, ages 3–5"
+        image: "/media/home/guide-reading.webp"
+        alt: "A child building short words with letter tiles"
+      - url: "/how-to-teach-children-to-solve-puzzles/9436/"
+        title: "Teaching a child to solve puzzles, ages 4–5"
+        image: "/media/home/guide-puzzles.webp"
+        alt: "A child’s hands fitting pieces into an animal jigsaw"
+      - url: "/how-to-teach-k-5-math-to-children-age-4-7/14540/"
+        title: "Teaching early math at home, ages 4–7"
+        image: "/media/home/guide-math.webp"
+        alt: "A young child moving beads on a wooden abacus"
+  - id: home
+    name: "Run the Home"
+    about: "A system for cleaning and hiring help, so the to-do list isn’t all in your head."
+    stack: ["/media/home/stack-home-1.webp", "/media/home/stack-home-2.webp", "/media/home/stack-home-3.webp"]
+    guides:
+      - url: "/the-home-operating-system-part-1-cleaning/15062/"
+        title: "Home Operating System, Part 1: Cleaning"
+        image: "/media/home/guide-cleaning.webp"
+        alt: "Illustration of a mother at her laptop beside a fan of weekday cleaning cards"
+      - url: "/how-i-built-a-system-to-run-my-home-part-2-childcare-hiring-help/15087/"
+        title: "Home Operating System, Part 2: Hiring house help"
+        image: "/media/home/guide-hiring.webp"
+        alt: "Illustration of a home before and after a system for hiring help"
+      - url: "/buying-a-resale-house-in-india/14870/"
+        title: "Buying a resale house in India"
+        image: "/media/home/guide-house.webp"
+        alt: "A house with a tiled roof among palm trees in the mist"
+  - id: well
+    name: "Eat, Move, Feel Well"
+    about: "Home-cooked food, active children, and staying motivated for years."
+    stack: ["/media/home/stack-food-1.webp", "/media/home/stack-food-2.webp", "/media/home/stack-food-3.webp"]
+    guides:
+      - url: "/how-to-pack-healthy-lunch-boxes-in-15-min/10129/"
+        title: "Healthy lunch boxes in 15 minutes"
+        image: "/media/home/guide-lunch.webp"
+        alt: "Two lunch boxes with vegetable rolls, celery and eggs"
+      - url: "/how-to-help-children-build-appreciation-for-home-cooked-food/10383/"
+        title: "Helping children enjoy home-cooked food"
+        image: "/media/home/guide-food.webp"
+        alt: "A bowl of vegetable noodle soup beside a small salad"
+      - url: "/how-martial-arts-influence-children-age-5-7/10988/"
+        title: "What children learn from martial arts, ages 5–7"
+        image: "/media/home/guide-martial.webp"
+        alt: "Two children sparring in white martial arts uniforms"
+  - id: early
+    name: "Pregnancy to Toddler"
+    about: "Garbh Sanskar, the first 90 days, and the toddler years."
+    stack: ["/media/home/stack-early-1.webp", "/media/home/stack-early-2.webp", "/media/home/stack-early-3.webp"]
+    guides:
+      - url: "/garbha-sanskar/14247/"
+        title: "Garbh Sanskar: pregnancy the Indic way"
+        image: "/media/home/guide-garbha.webp"
+        alt: "Dhara during her pregnancy, at home and in a park hugged by her elder daughter"
+      - url: "/signals-in-the-noise-how-data-helped-me-understand-my-newborn-in-the-first-90-days/15046/"
+        title: "What data taught me about my newborn’s first 90 days"
+        image: "/media/home/guide-newborn.webp"
+        alt: "Illustration of a mother turning her baby’s cries into a chart"
+      - url: "/how-i-finally-weaned-my-20-month-old-what-actually-worked-after-3-attempts/15023/"
+        title: "Weaning a toddler: what worked after three tries"
+        image: "/media/home/guide-weaning.webp"
+        alt: "Three photos of a sleeping toddler wrapped in a soft cloth"
