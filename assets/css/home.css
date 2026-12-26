@@ -6,7 +6,7 @@ body.hp header.site { border-bottom: 1px solid #dddbe0; }
 body.hp header.site .logo img, body.hp footer .foot-logo img { mix-blend-mode: multiply; }
 body.hp header.site nav { font-size: 14px; font-weight: 600; }
 body.hp header.site nav a { color: #5b197b; text-decoration: none; }
-header.site nav a.hp-cta { background: #5b197b; color: #fff; padding: 8px 18px; border-radius: 999px; text-decoration: none; white-space: nowrap; }
+header.site nav a.hp-cta, body.hp header.site nav a.hp-cta { background: #5b197b; color: #fff; padding: 8px 18px; border-radius: 999px; text-decoration: none; white-space: nowrap; }
 body.hp footer.site { margin-top: 0; border-top: 1px solid #dddbe0; }
 .hp-foot { display: flex; flex-wrap: wrap; gap: 0 20px; font-size: 14px; font-weight: 600; }
 .hp-foot a { color: #5b197b; padding: 11px 0; }
