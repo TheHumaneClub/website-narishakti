@@ -1,0 +1,121 @@
+# The jobs on the house cleaning cards: narishakti.in/guides/house-cleaning-checklist-for-maid/
+# Edit the words here to change what the card maker on that page starts with. "hi" is Hindi, "en" is English.
+daily:
+  - hi: "सुबह का हल्का काम"
+    en: "Light jobs first"
+    items:
+      - {hi: "घर में बिखरा सामान जगह पर रखें", en: "Put things back in place"}
+      - {hi: "जूते का रैक झाड़ें, जूते सजाएं", en: "Tidy the shoe rack"}
+      - {hi: "मंदिर पोंछें, पुराने फूल हटाएं", en: "Wipe the mandir, remove old flowers"}
+      - {hi: "पौधों को पानी दें", en: "Water the plants"}
+      - {hi: "सभी कूड़ेदान खाली करें, नई थैली लगाएं", en: "Empty all the bins, put in fresh bags"}
+  - hi: "मुख्य सफ़ाई, इसी क्रम में"
+    en: "Main cleaning, in this order"
+    items:
+      - {hi: "सोफ़ा झाड़ें, कुशन फुलाएं", en: "Dust the sofa, fluff the cushions"}
+      - {hi: "कालीन ब्रश करें", en: "Brush the carpet"}
+      - {hi: "टेबल, साइड टेबल और शेल्फ़ झाड़ें", en: "Dust tables and shelves"}
+      - {hi: "डाइनिंग टेबल और कुर्सियाँ पोंछें", en: "Wipe the dining table and chairs"}
+      - {hi: "बेडरूम: अलमारी, साइड टेबल, स्टडी टेबल झाड़ें", en: "Bedrooms: dust cupboards, side tables, desks"}
+      - {hi: "किचन: प्लेटफ़ॉर्म और सिंक घिसें, सुखाएं", en: "Kitchen: scrub and dry the counter and sink"}
+      - {hi: "पूरे घर में पहले झाड़ू, फिर पोछा", en: "Sweep, then mop the whole house"}
+      - {hi: "वॉशरूम: टॉयलेट और बेसिन घिसें", en: "Bathroom: scrub the toilet and basin"}
+      - {hi: "नल और शॉवर चमकाएं, सुखाएं", en: "Polish and dry the taps and shower"}
+      - {hi: "वॉशरूम का फ़र्श झाड़ें, धोएं, पोंछें", en: "Sweep, wash and wipe the bathroom floor"}
+days:
+  - id: mon
+    hi: "सोमवार"
+    en: "Monday"
+    color: "#1f6f3b"
+    items:
+      - {hi: "किचन के कैबिनेट बाहर से पोंछें", en: "Wipe the kitchen cabinets and handles"}
+      - {hi: "फ्रिज बाहर से पोंछें", en: "Wipe the outside of the fridge"}
+      - {hi: "लकड़ी के दरवाज़े ऊपर से नीचे पोंछें", en: "Wipe wooden doors, top to bottom"}
+  - id: tue
+    hi: "मंगलवार"
+    en: "Tuesday"
+    color: "#a8480a"
+    items:
+      - {hi: "स्कर्टिंग और फ़र्श के कोने घिसें", en: "Scrub the skirting and floor corners"}
+      - {hi: "डाइनिंग कुर्सी: गद्दा निकालें, फ्रेम झाड़ें", en: "Dining chairs: lift the seats, dust the frames"}
+      - {hi: "फ़र्नीचर हटाकर पीछे साफ़ करें", en: "Move the furniture, clean behind it"}
+  - id: wed
+    hi: "बुधवार"
+    en: "Wednesday"
+    color: "#5b197b"
+    items:
+      - {hi: "सभी बालकनी पानी से धोएं, नाली साफ़ करें", en: "Wash the balconies, clear the drain"}
+      - {hi: "वॉशरूम की दीवारों के दाग घिसें", en: "Scrub marks off the bathroom walls"}
+      - {hi: "वैनिटी अंदर और बाहर से घिसें, सुखाएं", en: "Scrub and dry the vanity, inside and out"}
+  - id: thu
+    hi: "गुरुवार"
+    en: "Thursday"
+    color: "#0f6b73"
+    items:
+      - {hi: "सभी खिड़कियाँ और शीशे के दरवाज़े साफ़ करें", en: "Clean the windows, glass doors and tracks"}
+      - {hi: "दीवारों के दाग और जाले हटाएं", en: "Remove wall marks and cobwebs"}
+      - {hi: "वॉशिंग मशीन पोंछें, डिटर्जेंट ट्रे धोएं", en: "Wipe the washing machine, wash its tray"}
+  - id: fri
+    hi: "शुक्रवार"
+    en: "Friday"
+    color: "#a32638"
+    items:
+      - {hi: "किचन का कूड़ेदान अंदर से धोएं", en: "Wash the inside of the kitchen bin"}
+      - {hi: "वॉशरूम की टाइल्स और शीशा घिसें, सुखाएं", en: "Scrub and dry the bathroom tiles and glass"}
+      - {hi: "टॉयलेट बाहर से और नीचे से घिसें", en: "Scrub the outside and base of the toilet"}
+  - id: sat
+    hi: "शनिवार"
+    en: "Saturday"
+    color: "#1657a8"
+    items:
+      - {hi: "सीढ़ी: झाड़ू, पोछा, रेलिंग पोंछें", en: "Stairs: sweep, mop, wipe the railing"}
+      - {hi: "टैरेस: झाड़ू और पोछा", en: "Terrace: sweep and mop"}
+  - id: sun
+    hi: "रविवार"
+    en: "Sunday"
+    color: "#6b4a3e"
+    day_off: true
+    items: []
+monthly:
+  hi: "महीने का काम"
+  en: "Monthly jobs"
+  color: "#3f3a56"
+  groups:
+    - hi: "1 और 15 तारीख"
+      en: "1st and 15th"
+      items:
+        - {hi: "पंखे बंद करके दोनों तरफ़ से पोंछें", en: "Switch off the fans, wipe both sides"}
+        - {hi: "सभी स्विच बोर्ड सूखे कपड़े से पोंछें", en: "Wipe switchboards with a dry cloth"}
+    - hi: "1 तारीख"
+      en: "1st"
+      items:
+        - {hi: "पानी के फ़िल्टर के आसपास की अलमारी साफ़ करें", en: "Clean the cupboard around the water filter"}
+    - hi: "5 तारीख"
+      en: "5th"
+      items:
+        - {hi: "फ्रिज बंद करके अंदर से साफ़ करें", en: "Switch off the fridge, clean the inside"}
+    - hi: "12 तारीख"
+      en: "12th"
+      items:
+        - {hi: "किचन स्टोर: सामान निकालकर शेल्फ़ पोंछें", en: "Kitchen store: empty it, wipe the shelves"}
+    - hi: "15 तारीख"
+      en: "15th"
+      items:
+        - {hi: "सभी कूड़ेदान साबुन से धोएं, सुखाएं", en: "Wash all the bins with soap, then dry"}
+    - hi: "20 तारीख"
+      en: "20th"
+      items:
+        - {hi: "जूते का रैक अंदर से साफ़ करें", en: "Clean the inside of the shoe rack"}
+    - hi: "जनवरी, अप्रैल, जुलाई, अक्टूबर"
+      en: "January, April, July, October"
+      items:
+        - {hi: "AC और लाइटें बंद करके बाहर से पोंछें", en: "Switch off ACs and lights, wipe the outside"}
+        - {hi: "बालकनी की जाली साफ़ करें", en: "Clean the balcony grill"}
+        - {hi: "अलमारियाँ अंदर से साफ़ करें", en: "Clean inside the wardrobes"}
+labels:
+  special: {hi: "आज का खास काम", en: "Today’s special job"}
+  date: {hi: "तारीख", en: "Date"}
+  remember: {hi: "याद रखें", en: "Remember"}
+  rules:
+    hi: ["झाड़ू पहले, पोछा बाद में। शीशा पोंछकर सुखाएं। हाथ धोएं।", "सफ़ाई के दो सामान कभी न मिलाएं। काम न हो सके तो बता दें।"]
+    en: ["Sweep first, mop later. Dry the glass. Wash your hands.", "Never mix two cleaning products. If a job can’t be done, just say so."]

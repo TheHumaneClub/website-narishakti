@@ -1,0 +1,146 @@
+/* Practical guides (layouts/pages/how-to.html), the email form shared by all guides, and /your-downloads/.
+The pieces follow the homepage (home.css) and the computational thinking guide (site.css): tilted frames, yellow side lines,
+white cards with 20px corners, pill buttons and pill email boxes. This file must load after site.css. */
+.how-to { --card: 0 2px 12px rgb(91 26 125 / 8%); --line: #ece4f2; }
+.how-to .g-btn { padding: 10px 20px; font-size: 15px; border: 0; }
+.how-to a:focus-visible, .how-to button:focus-visible, .how-to input:focus-visible, .how-to summary:focus-visible { outline: 3px solid var(--primary-main); outline-offset: 3px; }
+
+/* Top of the page: words on the left, a tilted frame on the right, like the homepage. */
+.warm.how-to .h-hero { display: flex; flex-wrap: wrap; align-items: center; gap: 36px 48px; padding: 40px 0 56px; }
+.h-hero > div { flex: 1 1 420px; min-width: 0; }
+.h-hero > .h-frame { flex: 1 1 340px; }
+.warm.how-to .h-hero h1 { font-size: clamp(36px, 7vw, 50px); max-width: none; }
+.warm.how-to .w-hero p.h-topic { font-size: 14px; font-weight: 600; margin: 0 0 12px; }
+.how-to .h-topic a { text-decoration: none; }
+.how-to .h-hero p:not(.h-topic) { font-size: 19px; max-width: 27em; margin: 20px 0 0; }
+.how-to .h-hero p.h-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
+.h-actions a:not(.g-btn) { padding: 9px 0; font-weight: 600; font-size: 15px; }
+.h-frame { box-sizing: border-box; background: #fdc05c; border: 10px solid #fff; border-radius: 18px; box-shadow: 0 6px 24px rgb(91 26 125 / 14%); transform: rotate(2deg); }
+.h-frame > img { display: block; width: 100%; margin: 0; border-radius: 8px; box-shadow: none; }
+.h-week { padding: 24px 20px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; font-family: "Mukta Card", sans-serif; }
+.h-week > div { flex: 0 0 calc(25% - 9px); min-width: 0; background: #fff; border-radius: 10px; overflow: hidden; }
+.h-week span { display: block; background: var(--primary-main); color: #fff; padding: 4px 2px; text-align: center; font-weight: 600; font-size: 15px; line-height: 1.5; }
+.h-week svg { display: block; width: 100%; }
+
+/* The page's text. */
+.h-body > p { max-width: 44em; }
+.how-to .h-body h2 { font-size: clamp(28px, 4.6vw, 36px); margin: 72px 0 10px; scroll-margin-top: 12px; }
+.how-to .h-body > h2:first-child, .how-to .h-body section > h2:first-child { margin-top: 0; }
+.how-to .h-points h3, .how-to .h-mail h3 { font: 800 25px/1.2 var(--brand-header-font); letter-spacing: -.02em; color: var(--primary-main); margin: 0 0 14px; }
+.h-points { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 18px 40px; margin-top: 22px; }
+.h-points.is-two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 40px 52px; margin-top: 72px; }
+.h-point { border-left: 3px solid #fdc05c; padding-left: 14px; }
+.h-point + .h-point { margin-top: 14px; }
+.h-points > .h-point { margin-top: 0; }
+.h-point b, .h-point p { display: block; margin: 0; }
+.h-body table { display: table; width: 100%; background: #fff; border-radius: 20px; overflow: hidden; margin: 22px 0 14px; box-shadow: var(--card); font-size: 15.5px; line-height: 1.5; }
+.h-body th, .h-body td { border: 0; border-bottom: 1px solid var(--line); padding: 13px 20px; }
+.h-body tr:last-child td { border-bottom: 0; }
+.h-body th { background: var(--primary-main); color: #fff; font-size: 14px; font-weight: 600; }
+.h-body td:first-child { font-weight: 700; color: var(--head); }
+.h-body td:last-child { white-space: nowrap; }
+.h-card { background: #fff; border-radius: 20px; box-shadow: var(--card); padding: 28px; margin-top: 28px; }
+.h-card > b, .h-ten > b { font: 800 20px/1.25 var(--brand-header-font); letter-spacing: -.015em; }
+.h-card ul { margin: 10px 0 0; padding-left: 20px; }
+.h-card li + li { margin-top: 6px; }
+.h-split { display: flex; flex-wrap: wrap; align-items: center; gap: 32px 52px; margin-top: 24px; }
+.h-split > .g-steps { flex: 1 1 460px; min-width: 0; margin: 0; }
+.how-to .g-steps li { align-items: start; font-size: 16px; line-height: 1.6; }
+.how-to .g-steps li > span { padding-top: 8px; }
+.h-ten { box-sizing: border-box; flex: 0 1 300px; background: #ffd977; color: #121212; border: 10px solid #fff; border-radius: 18px; box-shadow: 0 6px 24px rgb(91 26 125 / 14%); padding: 24px 22px; transform: rotate(-2deg); }
+.h-ten p { margin: 8px 0 0; }
+.h-body .faq { max-width: none; margin: 18px 0 0; }
+.h-story { margin: 28px 0 0; }
+.how-to .h-app { margin-top: 72px; }
+
+.h-body:last-child { padding-bottom: 72px; }
+
+/* Email form: the same box as the homepage's sign-up. */
+.h-mail { background: #fff; border-radius: 20px; box-shadow: var(--card); padding: 32px 28px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px 40px; margin-top: 72px; scroll-margin-top: 16px; }
+.h-mail > div, .h-mail > form { flex: 1 1 340px; min-width: 0; }
+.h-mail > div > p { margin: 0 0 16px; }
+.g-mail { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.g-mail > label { font-size: 14px; font-weight: 600; }
+.g-mail-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.g-mail-row input, .cm-add input { width: 100%; flex: 1 1 200px; min-width: 0; box-sizing: border-box; height: 46px; padding: 0 18px; border: 1px solid #8a7a90; border-radius: 999px; background: #fff; font: inherit; color: #121212; }
+.g-mail button { height: 46px; padding: 0 22px; border: 0; border-radius: 999px; background: var(--primary-main); color: #fff; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.g-mail button:disabled { opacity: .6; cursor: default; }
+.g-mail .g-mail-more { display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 400; cursor: pointer; }
+.g-mail-more input { width: 20px; height: 20px; margin: 0; accent-color: var(--primary-main); }
+.g-mail-note { margin: 0; font-size: 14px; min-height: 1.65em; }
+.g-trap { position: absolute; left: -9999px; }
+
+/* Files on /your-downloads/. */
+.h-files { background: #fff; border-radius: 20px; box-shadow: var(--card); padding: 28px; margin-top: 22px; }
+.h-files ul { list-style: none; margin: 18px 0 0; padding: 0; }
+.h-files li { border-top: 1px solid var(--line); }
+.h-files li a { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; padding: 13px 0; text-decoration: none; }
+.h-files li b { text-decoration: underline; }
+.h-files li span { color: var(--text); font-size: 15px; }
+
+/* The card maker (layouts/_partials/cleaning-cards.html). */
+@font-face { font-family: "Mukta Card"; font-weight: 600; font-display: swap; src: url(/fonts/mukta/mukta-devanagari-600-normal.woff2) format("woff2"); unicode-range: U+0900-097F, U+200C-200D, U+20B9, U+25CC; }
+@font-face { font-family: "Mukta Card"; font-weight: 700; font-display: swap; src: url(/fonts/mukta/mukta-devanagari-700-normal.woff2) format("woff2"); unicode-range: U+0900-097F, U+200C-200D, U+20B9, U+25CC; }
+@font-face { font-family: "Mukta Card"; font-weight: 600; font-display: swap; src: url(/fonts/mukta/mukta-latin-600-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2013-2014, U+2018-201D; }
+@font-face { font-family: "Mukta Card"; font-weight: 700; font-display: swap; src: url(/fonts/mukta/mukta-latin-700-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2013-2014, U+2018-201D; }
+.cm[hidden], .cm [hidden], .how-to section[hidden] { display: none !important; }
+.cm-mid { display: grid; gap: 22px 44px; } /* the preview stays beside the editor, never over the email box */
+.cm { display: grid; gap: 22px 44px; background: #fff; border-radius: 20px; padding: 28px; box-shadow: var(--card); margin-top: 22px; scroll-margin-top: 16px; }
+.cm button { font: inherit; cursor: pointer; }
+.cm .g-pills { margin: 0 0 14px; }
+.cm-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.cm-tabs button { min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; background: #f6f1fa; color: var(--head); border: 2px solid transparent; border-radius: 999px; }
+.cm-tabs button[aria-pressed="true"] { border-color: var(--primary-main); color: var(--primary-main); background: #fff; }
+.cm-tabs .is-off { opacity: .6; text-decoration: line-through; }
+.cm-help { margin: 0 0 14px; }
+.cm ul { list-style: none; margin: 0 0 18px; padding: 0; }
+.cm li { display: flex; align-items: center; border-bottom: 1px solid var(--line); }
+.cm li label, .cm-off { display: flex; flex: 1; align-items: center; gap: 12px; min-height: 44px; padding: 4px 0; cursor: pointer; line-height: 1.35; }
+.cm li label:has(input:not(:checked)) span { color: #77717f; text-decoration: line-through; }
+.cm ul[lang="hi"] { font-family: "Mukta Card", sans-serif; font-size: 18px; font-weight: 600; }
+.cm input[type="checkbox"] { flex: none; width: 21px; height: 21px; margin: 0; accent-color: var(--primary-main); }
+.cm-g { display: block; color: var(--primary-main); font: 800 18px/1.4 var(--brand-header-font), "Mukta Card"; margin-bottom: 2px; }
+.cm .cm-x { min-height: 44px; background: none; border: 0; color: var(--primary-main); text-decoration: underline; font-family: var(--brand-reading-font); font-size: 14px; font-weight: 400; }
+.cm-add label { font-weight: 600; font-size: 14px; }
+.cm-add { display: grid; gap: 6px; justify-items: start; }
+.cm-add > b { font: 800 18px/1.4 var(--brand-header-font); color: var(--primary-main); }
+.cm-hi { display: grid; grid-template-columns: auto auto; justify-content: space-between; align-items: baseline; gap: 6px 14px; width: 100%; margin: 6px 0; }
+.cm-hi input, .cm-hi small { grid-column: 1 / -1; }
+.cm-hi input { font-family: "Mukta Card", sans-serif; }
+.cm-tr { font-size: 14px; font-weight: 600; }
+.cm li label small { display: block; font: 400 14px/1.4 var(--brand-reading-font); color: #4a4450; }
+.cm-add button { height: 46px; padding: 0 22px; border: 0; border-radius: 999px; background: #ffd977; color: #121212; font-size: 15px; font-weight: 600; }
+.cm-add small, .cm-end small { font-size: 14px; }
+.cm-msg { margin: 8px 0 0; font-size: 14px; font-weight: 600; min-height: 1.5em; }
+.cm-msg:empty { display: none; }
+.cm-view .h-frame { padding: 22px; max-width: 380px; margin: 0 auto; }
+.cm-view canvas { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 3px 10px rgb(91 26 125 / 22%); }
+.cm-end { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; border-top: 1px solid var(--line); padding-top: 22px; }
+.cm-send { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 14px 40px; }
+.cm-send > div, .cm-send > form { flex: 1 1 340px; min-width: 0; }
+.cm-send > div > p { margin: 0; }
+.how-to .cm-send h3 { font: 800 25px/1.2 var(--brand-header-font); letter-spacing: -.02em; color: var(--primary-main); margin: 0 0 6px; }
+.cm .cm-reset { min-height: 44px; padding: 0; background: none; border: 0; color: var(--primary-main); font-weight: 600; font-size: 15px; text-decoration: underline; }
+.cm-end small { flex-basis: 100%; }
+@media (min-width: 800px) { .cm-mid { grid-template-columns: minmax(0, 1fr) 350px; } .cm-view { position: sticky; top: 24px; align-self: start; padding: 10px; } }
+
+@media (max-width: 640px) {
+  .warm.how-to .h-hero { padding: 24px 0 36px; }
+  .how-to .h-hero .h-actions .g-btn { width: 100%; box-sizing: border-box; text-align: center; padding: 12px 20px; }
+  .h-week { padding: 18px 12px; gap: 8px; } .h-week > div { flex-basis: calc(25% - 6px); } .h-week span { font-size: 13px; }
+  .how-to .h-body h2 { margin-top: 56px; } .h-points.is-two, .h-mail, .how-to .h-app { margin-top: 56px; }
+  .cm, .h-card, .h-files, .h-mail { padding: 22px 18px; }
+  .cm-tabs button { padding: 0 13px; }
+  .g-mail button { flex: 1 1 100%; }
+  .h-body table, .h-body tbody, .h-body tr, .h-body td { display: block; width: auto; }
+  .h-body thead { display: none; }
+  .h-body tr { padding: 14px 18px; border-bottom: 1px solid var(--line); }
+  .h-body tr:last-child { border-bottom: 0; }
+  .h-body td { border: 0; padding: 0; }
+  .h-body td + td { margin-top: 3px; }
+  .h-body td:first-child { font-size: 17px; }
+  .h-body td:last-child { white-space: normal; font-size: 14px; color: var(--primary-main); font-weight: 600; }
+  .h-body td:empty { display: none; }
+}
+@media (prefers-reduced-motion: no-preference) { .h-frame, .h-ten { transition: transform .2s ease; } }
+.g-mail-privacy { font-size: 13px; margin: 6px 0 0; }

@@ -38,6 +38,32 @@ hide_title: true
 
 {{% /columns %}}
 
+{{% columns %}}
+
+{{% column width="20" %}}
+
+![House cleaning checklist: a mother beside a fan of weekday cleaning cards](/media/home/guide-cleaning.webp)
+
+{{% /column %}}
+
+{{% column width="66.66" %}}
+
+{{< button text="Run the Home" >}}
+
+{{< button text="2026" >}}
+
+### House Cleaning Checklist for Your Maid
+
+*Daily, weekly and monthly jobs, what "done" looks like, and free Hindi cards to print.*
+
+---
+
+{{< button url="/guides/house-cleaning-checklist-for-maid/" text="See the guide →" >}}
+
+{{% /column %}}
+
+{{% /columns %}}
+
 <div class="guide-soon">
 
 {{% columns %}}

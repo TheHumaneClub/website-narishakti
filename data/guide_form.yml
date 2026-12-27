@@ -1,0 +1,10 @@
+# The one email form used by every guide that has free files.
+# action: the address of the Brevo form. While it is empty the form shows but cannot send, so fill it in before publishing.
+# In Brevo the form needs these fields, spelled like this:
+#   EMAIL         the person's email address
+#   GUIDE         text: which guide they asked for (a guide's "download_key")
+#   CARDS         text: the changes they made in the card maker, as a short code
+#   NEW_GUIDES    yes/no: they ticked "also send me new guides"
+# Brevo's email must link to:
+#   https://narishakti.in/your-downloads/?g={{ contact.GUIDE }}&c={{ contact.CARDS }}
+action: "https://b8d736fe.sibforms.com/serve/MUIFAKLAvw0jwJS8eTDAbeihYWSl4MihiFPVxVihLsiS15xAC_Xk-UY2tAIKv9nHb4LuSaHq0RS6SxznszP1pBsWR_KOkdWREgNEY5ZPFkvuy1pjjsZOha7CqciteFHXwHev4PHrHkz6mEuQ0mJQklbfhnXXM5ejDPJWkSLDlf5jis1-4nnEmHIb-ecnZCj7hxZIcQhIq0Vn50HN"

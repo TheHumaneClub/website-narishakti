@@ -1,0 +1,158 @@
+{{- /* Lets a parent tick, untick and add jobs, see the card change, and ask for the cards by email.
+On a guide it ends with the email form. With (dict "deliver" true), on /your-downloads/, it opens the cards from the link and makes the PDF.
+The starting jobs come from data/cleaning_cards.yml. Everything happens on the parent's own device.
+Keep a space between two square brackets in the script: layouts/_partials/content.html reads doubled ones as Obsidian links. */ -}}
+{{- $deliver := .deliver }}
+<div class="cm" id="card-maker"{{ if $deliver }} data-deliver{{ end }} hidden>
+  <div class="cm-top">
+    <div class="g-pills cm-lang" role="group" aria-label="Language of the cards"><button type="button" data-lang="both">Hindi + English</button><button type="button" data-lang="hi">Hindi</button><button type="button" data-lang="en">English</button></div>
+    <div class="cm-tabs" role="group" aria-label="Which card"></div>
+  </div>
+  <div class="cm-mid">
+  <div class="cm-edit">
+    <p class="cm-help"></p>
+    <label class="cm-off"><input type="checkbox"> <span>Day off. Don’t make a card.</span></label>
+    <div class="cm-lists"></div>
+    <form class="cm-add"><b>Add your own job</b>
+      <label for="cm-en">In English</label><input id="cm-en" type="text" maxlength="60" autocomplete="off">
+      <div class="cm-hi"><label for="cm-new">In Hindi</label><a class="cm-tr" target="_blank" rel="noopener" href="https://translate.google.com/?sl=en&tl=hi&op=translate">Get the Hindi from Google Translate</a><input id="cm-new" type="text" maxlength="60" autocomplete="off" lang="hi"><small>Copy it back here. Ask your help to read it aloud, to check it.</small></div>
+      <button type="submit">Add</button></form>
+    <p class="cm-msg" role="status"></p>
+  </div>
+  <div class="cm-view"><div class="h-frame"><canvas width="1240" height="1754" role="img" aria-label="Preview of the card"></canvas></div></div>
+  </div>
+  {{ if $deliver }}<div class="cm-end"><button type="button" class="g-btn cm-get plausible-event-name=Card+Maker+Download">Download my cards (PDF)</button><button type="button" class="cm-reset">Start again</button><small>You can still make changes before you download.</small></div>
+  {{ else }}<div class="cm-end"><div class="cm-send"><div><h3>Get these cards by email</h3><p>We’ll send a link that opens your own cards, on any phone or computer.</p></div>{{ partial "guide-email-form.html" (dict "page" .page "id" "cards" "button" "Email me my cards") }}</div><button type="button" class="cm-reset">Start again</button></div>{{ end }}
+</div>
+<noscript><p>The card maker needs JavaScript. You can still ask for the ready-made cards.</p></noscript>
+<script type="application/json" id="cm-data">{{ hugo.Data.cleaning_cards | jsonify | safeJS }}</script>
+<script>
+(function(){
+var D=JSON.parse(document.getElementById('cm-data').textContent), el=document.getElementById('card-maker'), KEY='ns-cleaning-cards-2';
+var $=function(s){return el.querySelector(s);}, cv=$('canvas'), W=1240, H=1754;
+function fresh(){var o={};D.days.forEach(function(d){if(d.day_off)o[d.id]=1;});return {lang:'both',no:{},add:{},off:o};}
+var S=fresh(), tab='daily';
+var deliver=el.hasAttribute('data-deliver');
+/* A parent's changes as a short code that is safe in a link, and back again. Anything unexpected in a link is dropped. */
+function code(){
+  if(JSON.stringify([S.no,S.add,S.off])===JSON.stringify([ {},{},fresh().off]) &&S.lang==='both')return '';
+  var add={}; Object.keys(S.add).forEach(function(k){if(S.add[k].length)add[k]=S.add[k];});
+  var b='',u=new TextEncoder().encode(JSON.stringify({l:S.lang,n:Object.keys(S.no),a:add,o:Object.keys(S.off)})); u.forEach(function(c){b+=String.fromCharCode(c);});
+  return btoa(b).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+}
+function open(t){
+  var o=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(t.replace(/-/g,'+').replace(/_/g,'/')),function(c){return c.charCodeAt(0);}))), s={lang:o.l==='en'||o.l==='hi'?o.l:'both',no:{},add:{},off:{}};
+  (o.n||[]).slice(0,99).forEach(function(k){s.no[String(k)]=1;}); (o.o||[]).slice(0,7).forEach(function(k){s.off[String(k)]=1;});
+  Object.keys(o.a||{}).slice(0,20).forEach(function(k){s.add[k]=[].concat(o.a[k]).slice(0,26).map(function(x){return {hi:String(x.hi||'').slice(0,60),en:String(x.en||'').slice(0,60)};}).filter(function(x){return x.hi||x.en;});});
+  return s;
+}
+if(deliver){try{var c=new URLSearchParams(location.search).get('c'); if(c)S=open(c);}catch(e){}}
+else try{var old=JSON.parse(localStorage.getItem(KEY)); if(old&&old.no&&old.add&&old.off)S=old;}catch(e){}
+function save(){if(!deliver)try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+/* The lists on a tab: each has a key, a heading and its starting jobs. */
+function lists(t){
+  if(t==='daily')return D.daily.map(function(g,i){return {k:'d'+i,g:g,items:g.items};});
+  if(t==='monthly')return D.monthly.groups.map(function(g,i){return {k:'m'+i,g:g,items:g.items};});
+  var d=D.days.filter(function(x){return x.id===t;})[0]; return [{k:t,g:D.labels.special,items:d.items||[]}];
+}
+/* The words to show for a job: the main line, and the English beside it when both languages are on. */
+function words(x){var m=S.lang==='en'?x.en||x.hi:x.hi||x.en; return {m:m,e:S.lang==='both'&&x.hi&&x.en?x.en:''};}
+function jobs(l){return l.items.filter(function(x,i){return !S.no[l.k+'-'+i];}).concat(S.add[l.k]||[]);}
+function mk(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+var tabs=[ ['daily','Every day'] ].concat(D.days.map(function(d){return [d.id,d.en.slice(0,3)];}),[ ['monthly','Monthly'] ]);
+tabs.forEach(function(t){var b=mk('button',null,t[1]);b.type='button';b.dataset.tab=t[0];$('.cm-tabs').append(b);});
+function row(on,job,change,remove){
+  var w=words(job), text=w.m;
+  var li=mk('li'), la=mk('label'), c=mk('input'); c.type='checkbox'; c.checked=on;
+  var sp=mk('span',null,text); if(S.lang!=='en'&&job.hi&&job.en)sp.append(mk('small',null,job.en)); la.append(c,sp); li.append(la);
+  if(remove){c.checked=true;c.disabled=true;var x=mk('button','cm-x','Remove');x.type='button';x.setAttribute('aria-label','Remove '+text);x.addEventListener('click',remove);li.append(x);}
+  else c.addEventListener('change',function(){change(c.checked);});
+  return li;
+}
+function draw(){
+  var isDay=tab!=='daily'&&tab!=='monthly', L=lists(tab), box=$('.cm-lists'); box.textContent='';
+  el.querySelectorAll('[data-lang]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===S.lang);});
+  el.querySelectorAll('[data-tab]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.tab===tab);b.classList.toggle('is-off',!!S.off[b.dataset.tab]);});
+  $('.cm-help').textContent=tab==='daily'?'These jobs go on every day’s card. Untick what you don’t need.':tab==='monthly'?'One card for the jobs that come once in a while.':'The extra job for this day, added below the daily jobs.';
+  $('.cm-off').hidden=!isDay; $('.cm-off input').checked=!!S.off[tab];
+  $('.cm-add').hidden=isDay&&!!S.off[tab]; box.hidden=isDay&&!!S.off[tab];
+  L.forEach(function(l){
+    if(!isDay)box.append(mk('b','cm-g',words(l.g).m+(words(l.g).e?' · '+words(l.g).e:'')));
+    var ul=mk('ul'); ul.lang=S.lang==='en'?'en':'hi';
+    l.items.forEach(function(x,i){ul.append(row(!S.no[l.k+'-'+i],x,function(on){if(on)delete S.no[l.k+'-'+i];else S.no[l.k+'-'+i]=1;save();view();}));});
+    (S.add[l.k]||[]).forEach(function(t,i){ul.append(row(true,t,null,function(){S.add[l.k].splice(i,1);save();draw();}));});
+    box.append(ul);
+  });
+  $('.cm-hi').hidden=S.lang==='en';
+  view();
+}
+function cards(){
+  var out=[];
+  D.days.forEach(function(d){if(!S.off[d.id])out.push(d.id);});
+  if(lists('monthly').some(function(l){return jobs(l).length;}))out.push('monthly');
+  return out;
+}
+/* One card, drawn on a canvas so the browser joins Hindi letters correctly. */
+function paint(id){
+  var x=cv.getContext('2d'), g=S.lang==='en'?'en':'hi', two=S.lang==='both', mon=id==='monthly', d=mon?D.monthly:D.days.filter(function(q){return q.id===id;})[0], F='"Mukta Card",sans-serif';
+  x.fillStyle='#fff';x.fillRect(0,0,W,H);
+  var secs=lists(mon?'monthly':'daily').map(function(l){return {t:l.g,j:jobs(l)};}).filter(function(s){return s.j.length;});
+  var sp=mon?[]:jobs(lists(id)[0]), n=0; secs.forEach(function(s){n+=s.j.length+1.25;}); if(sp.length)n+=sp.length+1.9;
+  var top=258, bottom=H-190, r=Math.min(80,(bottom-top)/Math.max(n,1)), fs=Math.min(40,r*.6), M=70;
+  function box(a,b,w,h,q,c){x.fillStyle=c;x.beginPath();x.roundRect?x.roundRect(a,b,w,h,q):x.rect(a,b,w,h);x.fill();}
+  function text(t,a,b,size,wt,c,max,al){x.fillStyle=c;x.textAlign=al||'left';x.textBaseline='middle';x.font=wt+' '+size+'px '+F;while(max&&size>14&&x.measureText(t).width>max){size-=1;x.font=wt+' '+size+'px '+F;}x.fillText(t,a,b);}
+  var C=700;
+  function pair(o,a,b,size,wt,c){var q=words(o); text(q.m,a,b,size,wt,c,(q.e?C-24:W-M-26)-a); if(q.e)text(q.e,C,b,size*.8,600,wt===700?c:'#4a4450',W-M-26-C);}
+  function job(t,y,w,c){x.strokeStyle=c;x.lineWidth=3.5;var q=Math.min(36,r*.55);x.strokeRect(M+16,y+(r-q)/2,q,q);pair(t,M+74,y+r/2+2,fs,w,'#121212');x.fillStyle='rgba(0,0,0,.12)';x.fillRect(M+8,y+r-1.5,W-2*M-16,1.5);}
+  box(M,60,W-2*M,168,26,d.color); text(d[g],M+40,g==='hi'?156:150,g==='hi'?88:76,700,'#fff',620);
+  text(g==='hi'?d.en:'',W-M-40,mon?146:112,32,600,'#fff',300,'right'); if(!mon)text(D.labels.date[g]+': ____________',W-M-40,176,32,600,'#fff',420,'right');
+  var y=top;
+  secs.forEach(function(s){pair(s.t,M+8,y+r*.7,fs*1.02,700,d.color);y+=r*1.25;s.j.forEach(function(t){job(t,y,600,d.color);y+=r;});});
+  if(sp.length){y+=r*.3;box(M,y,W-2*M,r*(sp.length+1.5),24,'#ffe7ae');pair(D.labels.special,M+20,y+r*.7,fs*1.05,700,'#121212');y+=r*1.2;sp.forEach(function(t){job(t,y,700,d.color);y+=r;});}
+  x.fillStyle=d.color;x.fillRect(M,H-168,W-2*M,4); text(D.labels.remember[g]+':'+(two?'  Remember':''),M,H-136,29,700,'#121212');
+  D.labels.rules[g].forEach(function(t,i){text(t,M,H-98+i*38,27,600,'#333',two?W/2-M-16:W-2*M); if(two)text(D.labels.rules.en[i],W/2+16,H-98+i*38,25,600,'#4a4450',W/2-M-16);});
+  text('narishakti.in',W-M,H-136,22,600,'#777',0,'right');
+}
+function view(){paint(tab==='daily'?(cards()[0]||'mon'):tab); cv.style.opacity=S.off[tab]?.25:1;}
+/* A small PDF: one A4 page for each card picture. */
+function pdf(ids){
+  var enc=new TextEncoder(), parts=[], len=0, at=[], k=0;
+  function put(p){var b=typeof p==='string'?enc.encode(p):p;parts.push(b);len+=b.length;}
+  function obj(i,s){at[i]=len;put(i+' 0 obj\n'+s+'\nendobj\n');}
+  put('%PDF-1.4\n%\u00e2\u00e3\n');
+  obj(1,'<</Type/Catalog/Pages 2 0 R>>');
+  obj(2,'<</Type/Pages/Count '+ids.length+'/Kids['+ids.map(function(_,i){return (3+i*3)+' 0 R';}).join(' ')+']>>');
+  ids.forEach(function(id,i){
+    paint(id); var raw=atob(cv.toDataURL('image/jpeg',.92).split(',')[1]), b=new Uint8Array(raw.length); for(k=0;k<raw.length;k++)b[k]=raw.charCodeAt(k);
+    var n=3+i*3, c='q 595.28 0 0 841.89 0 0 cm /I Do Q';
+    obj(n,'<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources<</XObject<</I '+(n+2)+' 0 R>>>>/Contents '+(n+1)+' 0 R>>');
+    obj(n+1,'<</Length '+c.length+'>>\nstream\n'+c+'\nendstream');
+    at[n+2]=len; put((n+2)+' 0 obj\n<</Type/XObject/Subtype/Image/Width '+W+'/Height '+H+'/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length '+b.length+'>>\nstream\n'); put(b); put('\nendstream\nendobj\n');
+  });
+  var total=3+ids.length*3, x=len; put('xref\n0 '+total+'\n0000000000 65535 f \n');
+  for(k=1;k<total;k++)put(('0000000000'+at[k]).slice(-10)+' 00000 n \n');
+  put('trailer\n<</Size '+total+'/Root 1 0 R>>\nstartxref\n'+x+'\n%%EOF'); return new Blob(parts,{type:'application/pdf'});
+}
+function say(t){$('.cm-msg').textContent=t;}
+el.addEventListener('click',function(e){var b=e.target.closest('button'); if(!b)return;
+  if(b.dataset.tab){tab=b.dataset.tab;say('');draw();}
+  if(b.dataset.lang){S.lang=b.dataset.lang;save();draw();}
+});
+$('.cm-off input').addEventListener('change',function(){if(this.checked)S.off[tab]=1;else delete S.off[tab];save();draw();});
+$('.cm-add').addEventListener('submit',function(e){e.preventDefault();
+  var i=$('#cm-new'), en=$('#cm-en'), t={hi:S.lang==='en'?'':i.value.trim(),en:en.value.trim()}, L=lists(tab), k=L[L.length-1].k, n=0; if(!t.hi&&!t.en){en.focus();return;}
+  var every=lists('daily'); (tab==='daily'?every:tab==='monthly'?L:every.concat(L)).forEach(function(l){n+=jobs(l).length;});
+  if(n>=26){say('This card is full. Untick a job first.');return;}
+  if(tab==='monthly')k=L[0].k;
+  (S.add[k]=S.add[k]||[]).push(t); i.value=en.value=''; say(S.lang!=='en'&&!t.hi?'Added in English only. Your help will see it in English.':'Added.'); save(); draw(); en.focus();
+});
+$('#cm-en').addEventListener('input',function(){$('.cm-tr').href='https://translate.google.com/?sl=en&tl=hi&op=translate&text='+encodeURIComponent(this.value.trim());});
+$('.cm-reset').addEventListener('click',function(){var g=S.lang;S=fresh();S.lang=g;tab='daily';say('Back to the ready-made list.');save();draw();});
+window.nsCardsCode=code;
+if(deliver)$('.cm-get').addEventListener('click',function(){var ids=cards(); if(!ids.length){say('Every day is marked as a day off. Turn one back on first.');return;}
+  var u=URL.createObjectURL(pdf(ids)), a=mk('a'); a.href=u; a.download='my-house-cleaning-cards.pdf'; document.body.append(a); a.click(); a.remove(); setTimeout(function(){URL.revokeObjectURL(u);},60000);
+  view(); say('Your PDF has '+ids.length+(ids.length===1?' card.':' cards.')); });
+el.hidden=false; draw();
+if(document.fonts)Promise.all(['600 40px "Mukta Card"','700 40px "Mukta Card"'].map(function(f){return document.fonts.load(f,'कA');})).then(view,view);
+})();
+</script>

@@ -1,0 +1,27 @@
+{{- /* The page Brevo's email links to: ?g= names the guide, ?c= carries the parent's own cards.
+It lists every guide that has a "download_key" in its front matter, and shows the one in the link. */ -}}
+{{ define "main" }}
+<article class="guide warm how-to">
+  <header class="w-hero"><h1>{{ .Title }}</h1><p id="yd-lead">Open this page from the link in your email. You can ask for that email on any of <a href="/guides/">our guides</a>.</p></header>
+  <div class="h-body">
+    {{- range where site.RegularPages "Params.download_key" "!=" nil }}
+    <section data-guide="{{ .Params.download_key }}" data-title="{{ .Title }}" hidden>
+      {{ with .Params.download_maker }}<h2>Your own cards</h2>{{ partial (printf "%s.html" .) (dict "deliver" true) }}{{ end }}
+      <h2>Ready-made files</h2>
+      <div class="h-files">
+        {{ with .Params.downloads_all }}<a class="g-btn plausible-event-name=Guide+Download" href="{{ . }}" download>Download everything (ZIP)</a>{{ end }}
+        <ul>{{ range .Params.downloads }}<li><a class="plausible-event-name=Guide+Download" href="{{ .url }}" download><b>{{ .text }}</b><span>{{ .what }}</span></a></li>{{ end }}</ul>
+      </div>
+      <p><a href="{{ .RelPermalink }}">Read the guide again</a></p>
+    </section>
+    {{- end }}
+    <noscript><p>This page needs JavaScript to show your files.</p></noscript>
+  </div>
+</article>
+<script>
+(function(){
+var g=new URLSearchParams(location.search).get('g');
+document.querySelectorAll('[data-guide]').forEach(function(s){if(s.dataset.guide===g){s.hidden=false;document.getElementById('yd-lead').textContent=s.dataset.title;}});
+})();
+</script>
+{{ end }}

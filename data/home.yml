@@ -25,7 +25,7 @@ topics:
     about: "A system for cleaning and hiring help, so the to-do list isn’t all in your head."
     stack: ["/media/home/stack-home-1.webp", "/media/home/stack-home-2.webp", "/media/home/stack-home-3.webp"]
     guides:
-      - url: "/the-home-operating-system-part-1-cleaning/15062/"
+      - url: "/guides/house-cleaning-checklist-for-maid/"
         title: "Home Operating System, Part 1: Cleaning"
         image: "/media/home/guide-cleaning.webp"
         alt: "Illustration of a mother at her laptop beside a fan of weekday cleaning cards"

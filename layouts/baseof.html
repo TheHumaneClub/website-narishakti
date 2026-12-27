@@ -9,6 +9,7 @@ a footer with only the Instagram link and the logo, and a stylesheet name that c
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{ partial "head.html" . }}
+{{ with .Params.noindex }}<meta name="robots" content="noindex">{{ end }}
 <link rel="preload" href="/fonts/inter/Inter-roman.var.woff2" as="font" type="font/woff2" crossorigin>
 {{ partial "brand.html" . }}
 {{ with resources.Match "css/*.css" }}{{ with (sort . "Name" | resources.Concat "css/supernormal.css" | minify | fingerprint) }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}

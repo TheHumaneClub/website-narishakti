@@ -1,0 +1,6 @@
+{{- /* The week of cards from the homepage, for the top of the cleaning guide. */ -}}
+<div class="h-frame h-week" role="img" aria-label="Seven weekday cards with Hindi day names and tick boxes" lang="hi">
+  {{- range hugo.Data.cleaning_cards.days }}
+  <div><span>{{ .hi }}</span><svg aria-hidden="true" viewBox="0 0 100 84" fill="none" stroke="#8a7a90" stroke-width="2"><rect x="12" y="12" width="11" height="11" rx="2"/><path d="M32 18h54"/><rect x="12" y="36" width="11" height="11" rx="2"/><path d="M32 42h42"/><rect x="12" y="60" width="11" height="11" rx="2"/><path d="M32 66h50"/><path d="m14 17 3 4 7-10" stroke="#5b197b" stroke-width="3"/></svg></div>
+  {{- end }}
+</div>

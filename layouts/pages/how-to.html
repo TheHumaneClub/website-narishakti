@@ -1,0 +1,32 @@
+{{- /* A practical guide: a heading, one line, buttons and a picture, the page's own text, then the files, sent by email.
+To make another one, copy pages/guides/house-cleaning-checklist-for-maid.md and change its front matter and words.
+hero: a file in layouts/_partials/guide-hero/. Without it, the guide's own image goes in the frame.
+make_yours and downloads are optional. A guide with downloads also needs a download_key. */ -}}
+{{ define "main" }}
+<article class="guide warm how-to">
+  <header class="w-hero h-hero">
+    <div>
+      {{ with .Params.topic }}<p class="h-topic"><a href="/guides/">Guides</a> · <a href="{{ $.Params.topic_url }}">{{ . }}</a></p>{{ end }}
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.lead }}<p>{{ . }}</p>{{ end }}
+      <p class="h-actions">{{ with .Params.make_yours }}<a class="g-btn" href="{{ .url }}">{{ .text }}</a>{{ end }}{{ if .Params.downloads }}<a {{ if not .Params.make_yours }}class="g-btn" {{ end }}href="#downloads">Get the ready-made files</a>{{ end }}</p>
+    </div>
+    {{ if .Params.hero }}{{ partial (printf "guide-hero/%s.html" .Params.hero) . }}{{ else }}{{ with .Params.image }}<div class="h-frame"><img src="{{ . }}" alt=""></div>{{ end }}{{ end }}
+  </header>
+  <div class="h-body">{{ partial "content.html" . }}
+    {{ if .Params.downloads }}{{ partial "guide-downloads.html" . }}{{ end }}
+  </div>
+  <section class="w-app h-app">
+    <div>
+      <div>
+        <img class="face face-app" src="/media/think-first/thinking-face.svg" alt="" width="48" height="48">
+        <h2>When your child is ready for AI, try ThinkFirst</h2>
+        <p>A free desktop app that helps children think for themselves before using AI.</p>
+        <p><a class="g-btn" href="/thinkfirst/">See how ThinkFirst works</a></p>
+      </div>
+      <img src="/media/2026/04/ct-parents-dhara.webp" alt="A mother and daughter working together at a laptop" loading="lazy">
+    </div>
+    <div class="w-app-foot"><p class="w-app-facts">Ages 9–18 · Mac and Windows · Works with your own ChatGPT account</p></div>
+  </section>
+</article>
+{{ end }}
