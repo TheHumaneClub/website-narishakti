@@ -116,10 +116,6 @@ white cards with 20px corners, pill buttons and pill email boxes. This file must
 .cm-view .h-frame { padding: 22px; max-width: 380px; margin: 0 auto; }
 .cm-view canvas { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 3px 10px rgb(91 26 125 / 22%); }
 .cm-end { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; border-top: 1px solid var(--line); padding-top: 22px; }
-.cm-send { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 14px 40px; }
-.cm-send > div, .cm-send > form { flex: 1 1 340px; min-width: 0; }
-.cm-send > div > p { margin: 0; }
-.how-to .cm-send h3 { font: 800 25px/1.2 var(--brand-header-font); letter-spacing: -.02em; color: var(--primary-main); margin: 0 0 6px; }
 .cm .cm-reset { min-height: 44px; padding: 0; background: none; border: 0; color: var(--primary-main); font-weight: 600; font-size: 15px; text-decoration: underline; }
 .cm-end small { flex-basis: 100%; }
 @media (min-width: 800px) { .cm-mid { grid-template-columns: minmax(0, 1fr) 350px; } .cm-view { position: sticky; top: 24px; align-self: start; padding: 10px; } }

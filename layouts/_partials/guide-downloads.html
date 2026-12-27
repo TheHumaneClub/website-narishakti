@@ -1,7 +1,8 @@
 {{- /* What a guide offers, with the email form. The links themselves are only on /your-downloads/. */ -}}
 <section class="h-mail" id="downloads">
   <div>
-    <h3>Get the ready-made files by email</h3>
+    <h3>Get the files by email</h3>
+    {{ if .HasShortcode "cleaning-cards" }}<p>Any changes you made to the cards are included.</p>{{ end }}
     {{ range .Params.downloads }}<div class="h-point"><b>{{ .text }}</b><p>{{ .what }}</p></div>{{ end }}
   </div>
   {{ partial "guide-email-form.html" (dict "page" . "id" "files" "button" "Email me the files") }}

@@ -1,5 +1,5 @@
 {{- /* Lets a parent tick, untick and add jobs, see the card change, and ask for the cards by email.
-On a guide it ends with the email form. With (dict "deliver" true), on /your-downloads/, it opens the cards from the link and makes the PDF.
+On a guide it ends with a button down to the email box. With (dict "deliver" true), on /your-downloads/, it opens the cards from the link and makes the PDF.
 The starting jobs come from data/cleaning_cards.yml. Everything happens on the parent's own device.
 Keep a space between two square brackets in the script: layouts/_partials/content.html reads doubled ones as Obsidian links. */ -}}
 {{- $deliver := .deliver }}
@@ -22,7 +22,7 @@ Keep a space between two square brackets in the script: layouts/_partials/conten
   <div class="cm-view"><div class="h-frame"><canvas width="1240" height="1754" role="img" aria-label="Preview of the card"></canvas></div></div>
   </div>
   {{ if $deliver }}<div class="cm-end"><button type="button" class="g-btn cm-get plausible-event-name=Card+Maker+Download">Download my cards (PDF)</button><button type="button" class="cm-reset">Start again</button><small>You can still make changes before you download.</small></div>
-  {{ else }}<div class="cm-end"><div class="cm-send"><div><h3>Get these cards by email</h3><p>We’ll send a link that opens your own cards, on any phone or computer.</p></div>{{ partial "guide-email-form.html" (dict "page" .page "id" "cards" "button" "Email me my cards") }}</div><button type="button" class="cm-reset">Start again</button></div>{{ end }}
+  {{ else }}<div class="cm-end"><a class="g-btn" href="#downloads">Email me these cards</a><button type="button" class="cm-reset">Start again</button></div>{{ end }}
 </div>
 <noscript><p>The card maker needs JavaScript. You can still ask for the ready-made cards.</p></noscript>
 <script type="application/json" id="cm-data">{{ hugo.Data.cleaning_cards | jsonify | safeJS }}</script>
