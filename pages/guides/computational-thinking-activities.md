@@ -1,4 +1,5 @@
 ---
+bare_header: true
 title: "Parent Guide: Computational Thinking for Pre-Teens"
 date: "2026-04-29T21:35:58+05:30"
 lastmod: "2026-06-01T16:08:39+05:30"

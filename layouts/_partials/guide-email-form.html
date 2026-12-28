@@ -11,7 +11,7 @@ The address it sends to is in data/guide_form.yml. Call with (dict "page" . "id"
   <input type="hidden" name="locale" value="en">
   <input class="g-trap" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
   <p class="g-mail-note" role="status"></p>
-  <p class="g-mail-privacy">{{ if .notify }}We only email about NariShakti. Reply “stop” any time. <a href="/email-privacy/">Privacy</a>{{ else }}<a href="/email-privacy/">How we use your email</a>{{ end }}</p>
+  <p class="g-mail-privacy">{{ if .notify }}We only email about NariShakti. Unsubscribe any time. <a href="/email-privacy/">Privacy</a>{{ else }}<a href="/email-privacy/">How we use your email</a>{{ end }}</p>
 </form>
 <script>
 // Printed with every form, set up once. A build-time "print once" flag gets used up by renders that never reach the page.

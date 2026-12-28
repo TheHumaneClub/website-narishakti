@@ -1,4 +1,5 @@
 ---
+bare_header: true
 title: "House Cleaning Checklist for Your Maid: Daily, Weekly and Monthly"
 seo_title: "House Cleaning Checklist for Your Maid: Daily, Weekly, Monthly"
 date: "2026-12-27T12:00:00+05:30"

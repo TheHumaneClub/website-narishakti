@@ -20,4 +20,4 @@ If you ask to be told when a new guide is ready, we keep your email address and 
 
 **Where it is kept.** In Brevo, the service that sends our emails. Brevo can also tell us whether an email was opened or a link in it was clicked. We don’t sell your details.
 
-**How to be removed.** Every email has an unsubscribe link, or you can reply “stop”. To have your details deleted, write to [dharashah410@humane.club](mailto:dharashah410@humane.club).
+**How to be removed.** Every email has an unsubscribe link. To have your details deleted, write to [dharashah410@humane.club](mailto:dharashah410@humane.club).
