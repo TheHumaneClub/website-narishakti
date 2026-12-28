@@ -56,6 +56,10 @@ hide_title: true
 
 *6 no-screen activities, one for each habit of scientific thinking. For ages 8 to 12.*
 
+---
+
+{{< button url="/guides/computational-thinking-activities/#notify" text="Tell me when it's ready" >}}
+
 {{% /column %}}
 
 {{% /columns %}}

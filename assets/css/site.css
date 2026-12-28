@@ -242,3 +242,13 @@ body:has(article.warm) footer.site { margin-top: 0; }
 .w-fan { transition: transform .2s ease; }
 @media (hover: hover) { .w-picks button:hover .w-fan { transform: translateY(-7px); } }
 @media (prefers-reduced-motion: reduce) { .w-fan { transition: none; } }
+.warm .w-hero p.w-get { margin-top: 18px; }
+/* "Tell me when the next guide is ready", the last section of the guide page. */
+.warm .w-mail { margin: 24px 0; scroll-margin-top: 12px; }
+.warm .w-mail h2 { font-size: clamp(24px, 4vw, 30px); margin: 0 0 8px; }
+/* The line sits close under the button. The empty message line takes no room until it has something to say. */
+.warm .w-mail .g-mail-note:empty { min-height: 0; margin-top: -6px; }
+.warm .w-mail .g-mail-privacy { margin-top: 2px; }
+/* The coming-soon guide stays greyed out, but its "tell me" button must look ready to press. */
+.guide-soon { opacity: 1; filter: none; }
+.guide-soon .soon-cover, .guide-soon h3, .guide-soon p:has(em) { opacity: .55; filter: grayscale(1); }

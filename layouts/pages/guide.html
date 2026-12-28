@@ -6,6 +6,9 @@
   <header class="w-hero">
     <h1>{{ $guide.Params.heading }}</h1>
     <p>Ages 8 to 12. No computer science degree or expensive equipment needed.</p>
+    {{- with $guide.Params.pdf }}
+    <p class="w-get"><a class="g-btn plausible-event-name=Activities+PDF" href="{{ . }}" download>Download all 12 (free PDF)</a></p>
+    {{- end }}
     <p class="face-hello"><img class="face" src="/media/think-first/thinking-face.svg" alt="The ThinkFirst thinking face" width="52" height="52"><span><b>Look for this face.</b> When you see it, stop and think.</span></p>
   </header>
 
@@ -53,6 +56,16 @@
   </section>
   {{- end }}
 
+  {{- /* Shown on the live site only once its Brevo form is connected. */ -}}
+  {{- if or hugo.IsServer hugo.Data.guide_form.notify_action }}
+  <section class="h-mail w-mail" id="notify">
+    <div>
+      <h2>Next: Scientific Thinking for Pre-Teens</h2>
+      <p>6 no-screen activities, one for each habit of scientific thinking. Leave your email and I’ll tell you when it’s ready.</p>
+    </div>
+    {{ partial "guide-email-form.html" (dict "page" $guide "id" "notify" "button" "Tell me when it’s ready" "notify" true "ok" "Almost done: check your inbox and click the link to confirm.") }}
+  </section>
+  {{- end }}
   <section class="w-app">
     <div>
       <div>

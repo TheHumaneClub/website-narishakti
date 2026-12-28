@@ -8,3 +8,5 @@
 # Brevo's email must link to:
 #   https://narishakti.in/your-downloads/?g={{ contact.GUIDE }}&c={{ contact.CARDS }}
 action: "https://b8d736fe.sibforms.com/serve/MUIFAKLAvw0jwJS8eTDAbeihYWSl4MihiFPVxVihLsiS15xAC_Xk-UY2tAIKv9nHb4LuSaHq0RS6SxznszP1pBsWR_KOkdWREgNEY5ZPFkvuy1pjjsZOha7CqciteFHXwHev4PHrHkz6mEuQ0mJQklbfhnXXM5ejDPJWkSLDlf5jis1-4nnEmHIb-ecnZCj7hxZIcQhIq0Vn50HN"
+# The "tell me when it's ready" box for the next guide. Brevo form "NariShakti - Scientific Thinking interest", double confirmation.
+notify_action: "https://b8d736fe.sibforms.com/serve/MUIFAJ5GjlFsMU1RuO-rMbHhpNerKOVX9n0dn1Kxi5Ngg2Hv7378Uj0TIUGMedglXYEXxKdR4mENJnIQ5jn5lT1b-l5LuKP9ryQgvd1drtXnNZ3cUDtRNDbH4CKZrF2UAij7RwBSTz2aeuYUIHsRs0tbdP8yllimABKoh_OLssTGUL-B4aZWlf3AR9lhgBSSe4_Fw0LYSW6oO409"

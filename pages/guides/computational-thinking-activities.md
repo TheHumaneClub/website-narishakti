@@ -10,6 +10,7 @@ type: "pages"
 author: "dhara-shah"
 hide_title: true
 layout: "guide"
+pdf: "/downloads/computational-thinking-12-activities.pdf"
 heading: "12 no-screen activities to get your child thinking"
 lead: "For ages 8 to 12. Try an activity without a screen, then build it into a game. Your child thinks first and prompts second."
 lead_more: "No computer science degree or expensive equipment needed. Just a curious child and a parent willing to think alongside them."

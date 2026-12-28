@@ -1,16 +1,17 @@
 {{- /* The email form shared by all guides. The files are sent by email, so nothing here links to them.
 The address it sends to is in data/guide_form.yml. Call with (dict "page" . "id" "a-short-id" "button" "Words on the button"). */ -}}
 {{- $p := .page -}}{{- $id := .id -}}
-<form class="g-mail" action="{{ hugo.Data.guide_form.action }}" method="post" novalidate>
+<form class="g-mail" action="{{ if .notify }}{{ hugo.Data.guide_form.notify_action }}{{ else }}{{ hugo.Data.guide_form.action }}{{ end }}" method="post" novalidate{{ with .ok }} data-ok="{{ . }}"{{ end }}>
   <label for="gm-{{ $id }}">Your email</label>
   <div class="g-mail-row"><input id="gm-{{ $id }}" name="EMAIL" type="email" required autocomplete="email" maxlength="200"><button type="submit" class="plausible-event-name=Guide+Email">{{ .button }}</button></div>
-  <label class="g-mail-more"><input type="checkbox" name="NEW_GUIDES" value="1"> <span>Also send me new guides</span></label>
+  {{ if not .notify }}<label class="g-mail-more"><input type="checkbox" name="NEW_GUIDES" value="1"> <span>Also send me new guides</span></label>{{ end }}
   <input type="hidden" name="GUIDE" value="{{ $p.Params.download_key }}">
   <input type="hidden" name="CARDS" value="">
+  {{ if .notify }}<input type="hidden" name="SCIENCE_GUIDE" value="1">{{ end }}
   <input type="hidden" name="locale" value="en">
   <input class="g-trap" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
   <p class="g-mail-note" role="status"></p>
-  <p class="g-mail-privacy"><a href="/email-privacy/">How we use your email</a></p>
+  <p class="g-mail-privacy">{{ if .notify }}We only email about NariShakti. Reply “stop” any time. <a href="/email-privacy/">Privacy</a>{{ else }}<a href="/email-privacy/">How we use your email</a>{{ end }}</p>
 </form>
 <script>
 // Printed with every form, set up once. A build-time "print once" flag gets used up by renders that never reach the page.
@@ -25,7 +26,7 @@ document.addEventListener('submit',function(e){
   if(f.elements.CARDS.value.length>500){note.textContent='Your card changes are too long to email. Remove a job you added, then try again.';return;}
   b.disabled=true; note.textContent='Sending…';
   fetch(f.action+'?isAjax=1',{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(d){
-    if(d.success){note.textContent='Sent to '+m.value.trim()+'. If it isn’t there in a few minutes, check your spam folder.';m.value='';}
+    if(d.success){note.textContent=f.dataset.ok||('Sent to '+m.value.trim()+'. If it isn’t there in a few minutes, check your spam folder.');m.value='';}
     else note.textContent=(d.errors&&d.errors.EMAIL)||d.message||'That didn’t go through. Please try again.';
   }).catch(function(){note.textContent='That didn’t go through. Please try again.';}).then(function(){b.disabled=false;});
 });
