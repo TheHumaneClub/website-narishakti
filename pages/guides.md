@@ -58,7 +58,7 @@ hide_title: true
 
 ---
 
-{{< button url="/guides/computational-thinking-activities/#notify" text="Tell me when it's ready" >}}
+{{< notify-form >}}
 
 {{% /column %}}
 

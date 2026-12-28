@@ -13,22 +13,5 @@ The address it sends to is in data/guide_form.yml. Call with (dict "page" . "id"
   <p class="g-mail-note" role="status"></p>
   <p class="g-mail-privacy">{{ if .notify }}We only email about NariShakti. Unsubscribe any time. <a href="/email-privacy/">Privacy</a>{{ else }}<a href="/email-privacy/">How we use your email</a>{{ end }}</p>
 </form>
-<script>
-// Printed with every form, set up once. A build-time "print once" flag gets used up by renders that never reach the page.
-if(!window.nsMail){window.nsMail=1;
-document.addEventListener('submit',function(e){
-  var f=e.target; if(!f.matches('.g-mail'))return; e.preventDefault();
-  var note=f.querySelector('[role=status]'), b=f.querySelector('button'), m=f.elements.EMAIL;
-  if(!m.value.trim()||!m.checkValidity()){note.textContent='Please check your email address.';m.focus();return;}
-  if(!f.getAttribute('action')){note.textContent='This form isn’t connected yet.';return;}
-  f.elements.CARDS.value=window.nsCardsCode?window.nsCardsCode():'';
-  // Brevo's form takes at most 500 characters here; a longer code would not reach the email whole.
-  if(f.elements.CARDS.value.length>500){note.textContent='Your card changes are too long to email. Remove a job you added, then try again.';return;}
-  b.disabled=true; note.textContent='Sending…';
-  fetch(f.action+'?isAjax=1',{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(d){
-    if(d.success){note.textContent=f.dataset.ok||('Sent to '+m.value.trim()+'. If it isn’t there in a few minutes, check your spam folder.');m.value='';}
-    else note.textContent=(d.errors&&d.errors.EMAIL)||d.message||'That didn’t go through. Please try again.';
-  }).catch(function(){note.textContent='That didn’t go through. Please try again.';}).then(function(){b.disabled=false;});
-});
-}
-</script>
+{{- /* The script is a file of its own: a form placed inside a page's text is run through Markdown, which breaks an inline script. */ -}}
+{{ with resources.Get "js/guide-mail.js" | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}

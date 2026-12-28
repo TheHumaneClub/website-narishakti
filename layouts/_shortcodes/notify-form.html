@@ -1,0 +1,2 @@
+{{- /* The "tell me when it's ready" email box for the next guide, for use inside a page's text. */ -}}
+<div class="soon-notify">{{ partial "guide-email-form.html" (dict "page" .Page "id" "notify-soon" "button" "Tell me when it’s ready" "notify" true "ok" "Almost done: check your inbox and click the link to confirm.") }}</div>
