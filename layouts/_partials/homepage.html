@@ -158,7 +158,7 @@ if(/^#(books|app|letter|faq)$/.test(location.hash))location.replace('/thinkfirst
     fetch(form.action+'?isAjax=1',{method:'POST',body:new FormData(form)})
       .then(function(r){return r.json();})
       .then(function(d){
-        if(d.success){form.reset(); note.textContent='Almost done: check your inbox and click the link to confirm.';}
+        if(d.success){form.reset(); note.textContent='Almost done: click the link in our email to confirm. Can’t see it? Check your spam folder.';}
         else note.textContent=(d.errors&&d.errors.EMAIL)||d.message||'That didn’t go through. Please try again.';
       })
       .catch(function(){note.textContent='That didn’t go through. Please try again.';})
