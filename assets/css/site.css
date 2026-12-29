@@ -256,3 +256,5 @@ body:has(article.warm) footer.site { margin-top: 0; }
 .soon-notify { max-width: 440px; }
 .soon-notify .g-mail-note:empty { min-height: 0; margin-top: -6px; }
 .soon-notify .g-mail-privacy { margin-top: 2px; }
+/* Sits close under the download button. */
+.warm .w-hero p.w-get-note { margin: 8px 0 0; font-size: 14px; }
