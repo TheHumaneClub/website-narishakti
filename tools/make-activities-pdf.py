@@ -50,9 +50,15 @@ cover = f'''<section class="cover"><img class="logo" src="{uri("static/media-ema
 <ol>{"".join(f'<li><b>{e(a["title"])}</b><span>{e(a["card_label"])} · {e(a["card_time"])} · {e(a["card_need"])}</span></li>' for a in acts)}</ol>
 <p class="hello"><img src="{think}"><span><b>Look for this face.</b> When you see it, stop and think.</span></p></section>'''
 
+def sheet(a):
+    """The line and the link for an activity that has its own printed sheet."""
+    if not a.get("sheet"):
+        return ""
+    return f'<p>{e(a["intro"])} <a href="https://narishakti.in{a["sheet"]}">{e(a["sheet_label"])}</a></p>'
+
 pages = "".join(f'''<section><p class="meta">Activity {n} of 12 · {e(a["card_label"])} · {e(a["card_time"])} · {e(a["card_need"])}</p>
 <h2>{e(a["title"])}</h2><img class="pic" src="{small(a["image"])}">
-<ol class="steps">{"".join(f"<li>{e(s)}</li>" for s in a["steps"])}</ol>
+{sheet(a)}<ol class="steps">{"".join(f"<li>{e(s)}</li>" for s in a["steps"])}</ol>
 <div class="ask"><img src="{think}"><div><b>Then ask</b><p>{e(a["ask"])}</p></div></div>
 <p class="why">They’re learning: {e(a["learning"])}</p>
 <footer>NariShakti · {SITE}</footer></section>''' for n, a in enumerate(acts, 1))

@@ -258,3 +258,7 @@ body:has(article.warm) footer.site { margin-top: 0; }
 .soon-notify .g-mail-privacy { margin-top: 2px; }
 /* Sits close under the download button. */
 .warm .w-hero p.w-get-note { margin: 8px 0 0; font-size: 14px; }
+/* An activity with its own printed sheet: the download button and its small line. */
+.g-sheet { margin: 18px 0 0; }
+.g-sheet-note { margin: 8px 0 0; font-size: 14px; color: #4a4450; }
+.g-intro { font-weight: 600; }

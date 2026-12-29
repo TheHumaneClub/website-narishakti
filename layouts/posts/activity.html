@@ -7,11 +7,16 @@ screen-free activity, then "<!--game-->", then everything for "The game". Withou
   <img class="g-pic" src="{{ .Params.image }}" alt="">
   <h1>{{ .Title }}</h1>
   <p class="g-meta">{{ .Params.card_label }} · {{ .Params.card_time }} · {{ .Params.card_need }}</p>
+  {{- with .Params.sheet }}
+  <p class="g-sheet"><a class="g-btn plausible-event-name=Treasure+map+PDF" href="{{ . }}" download>{{ $.Params.sheet_label }}</a></p>
+  <p class="g-sheet-note">Free to download. No sign-up required.</p>
+  {{- end }}
   <div class="g-tabs" role="tablist" hidden>
     <button type="button" role="tab" id="tab-try" aria-controls="panel-try" aria-selected="true">Try it</button>
     <button type="button" role="tab" id="tab-game" aria-controls="panel-game" aria-selected="false">The game</button>
   </div>
   <div id="panel-try" role="tabpanel" aria-labelledby="tab-try">
+    {{ with .Params.intro }}<p class="g-intro">{{ . }}</p>{{ end }}
     <ol class="g-steps">{{ range .Params.steps }}<li><span>{{ . }}</span></li>{{ end }}</ol>
     <div class="g-ask"><img class="face" src="/media/think-first/thinking-face.svg" alt="" width="64" height="64"><div><b>Then ask</b><p>{{ .Params.ask }}</p></div></div>
     <p class="g-why">They’re learning: {{ .Params.learning }}</p>

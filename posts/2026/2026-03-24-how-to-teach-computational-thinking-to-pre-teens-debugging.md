@@ -15,28 +15,35 @@ layout: "activity"
 play_url: "https://the-bug-test.vercel.app/"
 card_order: 7
 card_label: "Debugging"
-card_time: "15 to 20 min"
-card_need: "Paper and a pen"
+card_time: "15 min"
+card_need: "Printed sheet and a pencil"
+sheet: "/downloads/the-broken-treasure-map.pdf"
+sheet_label: "Download the treasure map (free PDF)"
+intro: "The arrows should lead to the chocolate, but 3 on each map are wrong."
 card_group: "pen"
 steps:
-  - "Write the steps for making a snack. Hide three mistakes."
-  - "Your child follows them exactly, even the silly ones."
-  - "They fix one mistake at a time."
+  - "Follow the arrows, one box at a time, until you get stuck."
+  - "Fix only the arrow that went wrong first."
+  - "Go back to START and try again."
 ask: "Where did it first go wrong?"
 learning: "to find the problem before fixing it."
 story: "/guides/computational-thinking-activities/our-stories/debugging/"
 try_next: "/how-to-teach-computational-thinking-to-pre-teens-sequencing/15135/"
 ---
 
-**Before the design challenge: a screen-free activity (15–20 minutes)**
+**Before the design challenge: a screen-free activity (15 minutes)**
 
 {{% callout style="notification" %}}
 
-Prepare a set of instructions for a simple task like getting dressed, making a snack, building something with blocks but introduce three deliberate errors: one wrong step, one step in the wrong order, one missing step.
+The arrows should lead to the chocolate, but 3 on each map are wrong.
 
-Ask your child to follow the instructions exactly, even when something seems wrong. After they hit the errors: don't fix anything yet. Ask them to describe each problem precisely: what is wrong, and where did it first appear? Then fix one at a time, testing after each fix.
+1. Follow the arrows, one box at a time, until you get stuck.
+2. Fix only the arrow that went wrong first.
+3. Go back to START and try again.
 
-This is the full debugging process in a physical context: symptom, hypothesis, test, fix. All three bug types: wrong step, wrong order, missing step are also the three question types in The Bug Test. The physical version primes the concept before the game introduces the vocabulary.
+Then ask: Where did it first go wrong?
+
+They’re learning: to find the problem before fixing it.
 
 {{% /callout %}}
 
