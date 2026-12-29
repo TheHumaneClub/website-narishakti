@@ -120,6 +120,7 @@ if(/^#(books|app|letter|faq)$/.test(location.hash))location.replace('/thinkfirst
       </form>
     </div>
   </section>
+  {{ with resources.Get "js/turnstile-forms.js" | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
   {{- end }}
 </div>
 <script>

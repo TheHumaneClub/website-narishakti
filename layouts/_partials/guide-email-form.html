@@ -15,3 +15,4 @@ The address it sends to is in data/guide_form.yml. Call with (dict "page" . "id"
 </form>
 {{- /* The script is a file of its own: a form placed inside a page's text is run through Markdown, which breaks an inline script. */ -}}
 {{ with resources.Get "js/guide-mail.js" | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
+{{ with resources.Get "js/turnstile-forms.js" | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
