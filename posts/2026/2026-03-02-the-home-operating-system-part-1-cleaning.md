@@ -222,4 +222,3 @@ Your job is to adjust it to your home. Add what's missing. Remove what doesn't a
 
 It's a starting point, not a prescription. Your house is not my house. But the framework should save you a few days and hopefully a little of that mental filing cabinet space.
 
-{{< brevo form="form-1" >}}

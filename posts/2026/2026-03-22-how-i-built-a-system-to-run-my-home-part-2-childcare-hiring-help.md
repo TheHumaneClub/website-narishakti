@@ -177,4 +177,3 @@ No one replaces trust built over decades. That took me the longest to accept. Ev
 
 I built that system out of nine months of trial, error, and repeated failure. The questions I now ask before hiring. The checks I run. The rules I set before day one. The red flags I've learned not to ignore. It's all in the guide below, free to download, yours to use.
 
-{{< brevo form="form-2" >}}
