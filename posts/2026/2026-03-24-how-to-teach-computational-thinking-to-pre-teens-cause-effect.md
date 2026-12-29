@@ -22,6 +22,7 @@ steps:
   - "Pick something you decided this week."
   - "Take turns saying what happened because of it."
   - "Change one step in the middle. Tell the rest again."
+extra: "Or topple a line of books, then move one and try again."
 ask: "Which one step would you change?"
 learning: "how one small thing leads to another."
 story: "/guides/computational-thinking-activities/our-stories/cause-and-effect/"

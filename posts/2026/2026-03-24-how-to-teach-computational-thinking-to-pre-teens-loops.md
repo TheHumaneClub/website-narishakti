@@ -22,6 +22,7 @@ steps:
   - "Give your child something to do again and again."
   - "They say out loud when they’ll stop."
   - "Halfway through, change it: “Stop after five.”"
+extra: "Ask them to count each round out loud."
 ask: "What if nobody ever told you to stop?"
 learning: "to decide when something is done."
 story: "/guides/computational-thinking-activities/our-stories/loops/"

@@ -58,7 +58,7 @@ def sheet(a):
 
 pages = "".join(f'''<section><p class="meta">Activity {n} of 12 · {e(a["card_label"])} · {e(a["card_time"])} · {e(a["card_need"])}</p>
 <h2>{e(a["title"])}</h2><img class="pic" src="{small(a["image"])}">
-{sheet(a)}<ol class="steps">{"".join(f"<li>{e(s)}</li>" for s in a["steps"])}</ol>
+{sheet(a)}<ol class="steps">{"".join(f"<li>{e(s)}</li>" for s in a["steps"])}</ol>{"<p>" + e(a["extra"]) + "</p>" if a.get("extra") else ""}
 <div class="ask"><img src="{think}"><div><b>Then ask</b><p>{e(a["ask"])}</p></div></div>
 <p class="why">They’re learning: {e(a["learning"])}</p>
 <footer>NariShakti · {SITE}</footer></section>''' for n, a in enumerate(acts, 1))

@@ -22,6 +22,7 @@ steps:
   - "Write the steps of three daily routines. Don’t say what they are."
   - "Your child gives each one a name."
   - "Swap. They write one, and you name it."
+extra: "Different names? Ask what each of you thought the steps were for."
 ask: "Did we both pick the same name?"
 learning: "how one good name can stand for many steps."
 story: "/guides/computational-thinking-activities/our-stories/functions/"

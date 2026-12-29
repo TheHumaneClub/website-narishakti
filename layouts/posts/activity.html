@@ -1,5 +1,5 @@
 {{- /* A guide activity, in two tabs. "Try it" comes from the front matter. The body holds the full
-screen-free activity, then "<!--game-->", then everything for "The game". Without JavaScript both tabs show. */ -}}
+screen-free activity (kept in the file, not shown), then "<!--game-->", then everything for "The game". Without JavaScript both tabs show. */ -}}
 {{ define "main" }}
 {{- $parts := split (partial "content.html" .) "<!--game-->" }}
 <article class="g-page">
@@ -18,9 +18,9 @@ screen-free activity, then "<!--game-->", then everything for "The game". Withou
   <div id="panel-try" role="tabpanel" aria-labelledby="tab-try">
     {{ with .Params.intro }}<p class="g-intro">{{ . }}</p>{{ end }}
     <ol class="g-steps">{{ range .Params.steps }}<li><span>{{ . }}</span></li>{{ end }}</ol>
+    {{ with .Params.extra }}<p class="g-extra">{{ . }}</p>{{ end }}
     <div class="g-ask"><img class="face" src="/media/think-first/thinking-face.svg" alt="" width="64" height="64"><div><b>Then ask</b><p>{{ .Params.ask }}</p></div></div>
     <p class="g-why">They’re learning: {{ .Params.learning }}</p>
-    <details class="g-full"><summary>See the full activity</summary>{{ index $parts 0 | safeHTML }}</details>
   </div>
   <div id="panel-game" role="tabpanel" aria-labelledby="tab-game">
     <p class="g-lead">Your child writes the rules. AI only builds what they planned.</p>

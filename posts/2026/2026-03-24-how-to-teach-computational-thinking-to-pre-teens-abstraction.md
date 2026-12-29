@@ -22,6 +22,7 @@ steps:
   - "Pick something your child loves. They explain it in 30 seconds."
   - "Now in three sentences."
   - "Now in just one."
+extra: "Which would you write on a badge?"
 ask: "Which one would you tell a stranger?"
 learning: "to choose what matters and leave the rest out."
 story: "/guides/computational-thinking-activities/our-stories/abstraction/"
