@@ -22,7 +22,7 @@ steps:
   - "On separate slips, write 2, 4, 6, 8 and A, C, E, G and 1, 4, 9, 16."
   - "Add two messy ones, like this week’s temperatures."
   - "Your child sorts them: real pattern, or just luck?"
-extra: "Then ask: what would break the pattern?"
+extra: "Also try: what would break the pattern?"
 ask: "What would you need to see to be sure?"
 learning: "to check a pattern before believing it."
 story: "/guides/computational-thinking-activities/our-stories/patterns/"
