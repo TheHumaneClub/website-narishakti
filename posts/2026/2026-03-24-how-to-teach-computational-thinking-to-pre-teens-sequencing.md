@@ -114,9 +114,7 @@ Before a school project, ask them to list the steps first. Then they can ask AI 
 
 {{% /details %}}
 
-{{% details summary="Going further" %}}
-
-**If your child races through this:**
+{{% details summary="If your child races through this" %}}
 
 - Ask them to find a real set of instructions: a recipe, an IKEA manual, anything and identify one step that is in the wrong place or missing entirely.
 - Add a second unexpected variable to the construction game, one they design themselves, drawn from something they've actually observed.

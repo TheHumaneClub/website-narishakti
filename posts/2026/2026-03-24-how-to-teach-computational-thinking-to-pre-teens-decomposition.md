@@ -122,9 +122,7 @@ With a school project, ask them to write the parts on slips of paper and put the
 
 {{% /details %}}
 
-{{% details summary="Going further" %}}
-
-**If your child races through this:**
+{{% details summary="If your child races through this" %}}
 
 Give them something complex from real life: a sports team's season schedule, a school project brief, a recipe for a multi-course meal and ask them to decompose it fully. What are the major components? What are the sub-components? What has to happen before what? Then ask: which component, if it went wrong, would cause the most downstream damage? That last question is the advanced version of decomposition thinking, i.e. identifying the critical path.
 

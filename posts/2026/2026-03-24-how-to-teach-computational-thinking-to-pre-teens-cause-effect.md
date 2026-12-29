@@ -125,9 +125,7 @@ In science or history homework, ask them to draw the chain: what happened, what 
 
 {{% /details %}}
 
-{{% details summary="Going further" %}}
-
-**If your child races through this:**
+{{% details summary="If your child races through this" %}}
 
 Ask them to design a Level 4 where every question involves a chain of at least four links. The design challenge is making each link feel logical rather than arbitrary. Each consequence should follow from the previous one in a way a player could reason through independently.
 

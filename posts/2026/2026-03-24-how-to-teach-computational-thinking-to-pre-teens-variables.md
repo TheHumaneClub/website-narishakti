@@ -120,9 +120,7 @@ In a science experiment or a pocket money plan, ask them to name what's changing
 
 {{% /details %}}
 
-{{% details summary="Going further" %}}
-
-**If your child races through this:**
+{{% details summary="If your child races through this" %}}
 
 Ask them to find a game they know well and audit every variable in it. Not just the visible ones on screen but the invisible ones the game is tracking. Lives, level progress, spawn rates, difficulty curves. Then ask: which variable has the most influence on whether the player wins or loses? Why? This is the systems thinking version of variables, i.e. understanding which containers matter most.
 

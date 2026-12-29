@@ -118,9 +118,7 @@ Ask them to plan something real, like a birthday or a school project, the same w
 
 {{% /details %}}
 
-{{% details summary="Going further" %}}
-
-**If your child races through this:**
+{{% details summary="If your child races through this" %}}
 
 Ask them to teach one concept to a younger child using a story they make up themselves. That's how Sabi's book began.
 

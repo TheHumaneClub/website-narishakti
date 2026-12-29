@@ -125,9 +125,7 @@ When learning spellings or tables, ask them to decide when they're done first: "
 
 {{% /details %}}
 
-{{% details summary="Going further" %}}
-
-**If your child races through this:**
+{{% details summary="If your child races through this" %}}
 
 Ask them to design a second loop for the duck game with a different type of stopping condition: if the first loop stops on a state (hit something), the second should stop on a count (complete exactly five laps). Then ask: which type of stopping condition is harder to design? Why? The answer reveals something about the difference between counted loops and conditional loops that no explanation can produce as well as the comparison itself.
 

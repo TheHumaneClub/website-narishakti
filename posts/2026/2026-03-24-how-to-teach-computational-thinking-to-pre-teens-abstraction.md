@@ -125,9 +125,7 @@ Before writing a school report, ask them to say the main point in one sentence a
 
 {{% /details %}}
 
-{{% details summary="Going further" %}}
-
-**If your child races through this:**
+{{% details summary="If your child races through this" %}}
 
 Give them a dense piece of text: a paragraph from a textbook, a news article, a set of instructions and ask them to abstract it down to one sentence that a ten-year-old could act on. Then ask: what did you leave out? Why? Then ask: what would you put back if the audience was a scientist? The act of adding things back is as revealing as the act of leaving them out. It shows what was essential versus what was contextual.
 

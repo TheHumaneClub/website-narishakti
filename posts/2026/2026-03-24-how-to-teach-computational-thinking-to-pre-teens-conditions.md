@@ -124,9 +124,7 @@ Before asking AI for homework help, ask them to say exactly what they want: "If 
 
 {{% /details %}}
 
-{{% details summary="Going further" %}}
-
-**If your child races through this:**
+{{% details summary="If your child races through this" %}}
 
 Ask them to take the Midnight Quest design doc and fix it: not by simplifying the story but by rewriting each condition so a player who has never seen the design doc could reason toward the correct choice. The constraint: every consequence must follow from information the player already has at the point of making the decision. This is genuinely hard. It is also the exact skill the concept is trying to build.
 

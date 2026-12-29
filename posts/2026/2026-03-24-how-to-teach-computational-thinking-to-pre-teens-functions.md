@@ -123,9 +123,7 @@ Ask them to name their own routine for checking homework, say "Check it", and wr
 
 {{% /details %}}
 
-{{% details summary="Going further" %}}
-
-**If your child races through this:**
+{{% details summary="If your child races through this" %}}
 
 Ask them to design a personal function library: a list of ten named functions from their own life, each with the steps bundled underneath. Then ask: which functions do you call most often? Which could you combine into a higher-level function? That last question (functions calling other functions) is how complex software is actually built, and it's within reach once the basic concept is solid.
 

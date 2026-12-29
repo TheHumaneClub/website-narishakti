@@ -124,9 +124,7 @@ When revising for a test, ask them to sort their notes into groups they name the
 
 {{% /details %}}
 
-{{% details summary="Going further" %}}
-
-**If your child races through this:**
+{{% details summary="If your child races through this" %}}
 
 Ask them to design a Level 4 with edge cases only. Every item in the level must plausibly belong in at least two buckets. The design challenge is writing the pop-up explanation for each edge case in a way that helps the player think rather than just telling them the answer.
 

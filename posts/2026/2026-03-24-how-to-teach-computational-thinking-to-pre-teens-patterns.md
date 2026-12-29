@@ -125,9 +125,7 @@ In maths homework, ask them to write down what they think the rule is first. The
 
 {{% /details %}}
 
-{{% details summary="Going further" %}}
-
-**If your child races through this:**
+{{% details summary="If your child races through this" %}}
 
 Ask them to design two additional Level 3 questions: harder than the ones already there, using a rule that governs the gaps between gaps rather than the numbers themselves. They should be able to explain why their question is harder than the existing ones.
 
