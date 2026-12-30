@@ -262,3 +262,14 @@ body:has(article.warm) footer.site { margin-top: 0; }
 .g-sheet { margin: 18px 0 0; }
 .g-sheet-note { margin: 8px 0 0; font-size: 14px; color: #4a4450; }
 .g-intro { font-weight: 600; }
+/* The second activity on an activity page. */
+.g-another { margin-top: 28px; padding-top: 8px; border-top: 1px solid var(--brightness-86); }
+.g-another h2 { font-size: 24px; line-height: 1.25; margin: 16px 0 18px; }
+.g-steps-said li { align-items: start; }
+.g-steps-said li > span > b { display: block; }
+.g-steps-said li > span > span { display: block; margin-top: 4px; font-size: 17px; font-weight: 400; }
+.g-steps-said ul { margin: 8px 0 0; padding-left: 22px; }
+.g-steps-said ul li { counter-increment: none; display: list-item; margin: 0 0 4px; font-size: 17px; }
+.g-steps-said ul li::before { content: none; }
+.g-page .g-answers { border-top: 1px solid var(--brightness-86); margin: 0 0 18px; }
+.g-meta + .g-why { margin: 14px 0 0; font-size: 21px; line-height: 1.4; font-weight: 600; color: var(--head); }

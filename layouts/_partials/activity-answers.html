@@ -1,0 +1,2 @@
+{{- /* Answers, closed until a parent taps. Nothing is shown when an activity has none. */ -}}
+{{- if .answers_heading }}<details class="g-answers"><summary>{{ .answers_heading }}</summary>{{ with .answers }}<ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}{{ with .answers_text }}<p>{{ . }}</p>{{ end }}</details>{{ end }}

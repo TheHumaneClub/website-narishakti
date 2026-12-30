@@ -1,0 +1,2 @@
+{{- /* Numbered steps: a bold line that says what to do, then an example or words to say. */ -}}
+<ol class="g-steps g-steps-said">{{ range .steps }}<li><span><b>{{ .do }}</b>{{ with .say }}<span>{{ . }}</span>{{ end }}{{ with .items }}<ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}</span></li>{{ end }}</ol>

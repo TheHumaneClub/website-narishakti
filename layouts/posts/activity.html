@@ -7,6 +7,7 @@ screen-free activity (kept in the file, not shown), then "<!--game-->", then eve
   <img class="g-pic" src="{{ .Params.image }}" alt="">
   <h1>{{ .Title }}</h1>
   <p class="g-meta">{{ .Params.card_label }} · {{ .Params.card_time }} · {{ .Params.card_need }}</p>
+  <p class="g-why">They’re learning: {{ .Params.learning }}</p>
   {{- with .Params.sheet }}
   <p class="g-sheet"><a class="g-btn plausible-event-name=Treasure+map+PDF" href="{{ . }}" download>{{ $.Params.sheet_label }}</a></p>
   <p class="g-sheet-note">Free to download. No sign-up required.</p>
@@ -17,10 +18,35 @@ screen-free activity (kept in the file, not shown), then "<!--game-->", then eve
   </div>
   <div id="panel-try" role="tabpanel" aria-labelledby="tab-try">
     {{ with .Params.intro }}<p class="g-intro">{{ . }}</p>{{ end }}
+    {{- with .Params.main }}
+    {{ partial "activity-steps.html" . }}
+    <div class="g-ask"><img class="face" src="/media/think-first/thinking-face.svg" alt="" width="64" height="64"><div><b>Then ask</b><p>{{ $.Params.ask }}</p></div></div>
+    <p><b>If they get stuck, ask:</b> {{ .stuck }}</p>
+    <p><b>You’ll know it’s working when</b> {{ .working }}</p>
+    {{ partial "activity-answers.html" . }}
+    <p><b>Too easy?</b> {{ .too_easy }}</p>
+    <p><b>Too hard?</b> {{ .too_hard }}</p>
+    {{- else }}
     <ol class="g-steps">{{ range .Params.steps }}<li><span>{{ . }}</span></li>{{ end }}</ol>
     {{ with .Params.extra }}<p class="g-extra">{{ . }}</p>{{ end }}
     <div class="g-ask"><img class="face" src="/media/think-first/thinking-face.svg" alt="" width="64" height="64"><div><b>Then ask</b><p>{{ .Params.ask }}</p></div></div>
-    <p class="g-why">They’re learning: {{ .Params.learning }}</p>
+    {{- end }}
+    {{- with .Params.another }}
+    <section class="g-another">
+      <h2>Another one to try: {{ .name }}</h2>
+      {{- range .note }}<p>{{ . }}</p>{{ end }}
+      {{ partial "activity-steps.html" . }}
+      {{- if .sheet }}
+      <p class="g-sheet"><a class="g-btn plausible-event-name={{ if in .sheet "pattern" }}Number+sheet+PDF{{ else }}Code+sheet+PDF{{ end }}" href="{{ .sheet }}" download>{{ .sheet_label }}</a></p>
+      <p class="g-sheet-note">Free to download. No sign-up required.</p>
+      {{- end }}
+      <p><b>If they get stuck, ask:</b> {{ .stuck }}</p>
+      {{ partial "activity-answers.html" . }}
+      <p><b>Too easy?</b> {{ .too_easy }}</p>
+      <p><b>Too hard?</b> {{ .too_hard }}</p>
+      <p class="g-story"><a href="{{ $.Params.play_url }}">Play the game Sabi made →</a></p>
+    </section>
+    {{- end }}
   </div>
   <div id="panel-game" role="tabpanel" aria-labelledby="tab-game">
     <p class="g-lead">Your child writes the rules. AI only builds what they planned.</p>
