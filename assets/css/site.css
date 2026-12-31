@@ -273,3 +273,6 @@ body:has(article.warm) footer.site { margin-top: 0; }
 .g-steps-said ul li::before { content: none; }
 .g-page .g-answers { border-top: 1px solid var(--brightness-86); margin: 0 0 18px; }
 .g-meta + .g-why { margin: 14px 0 0; font-size: 21px; line-height: 1.4; font-weight: 600; color: var(--head); }
+/* The strip above the header, edge to edge whatever the page width. */
+.top-banner { display: block; width: 100vw; margin-left: calc(50% - 50vw); box-sizing: border-box; background: var(--primary-main); color: #fff; text-align: center; padding: 11px 16px; font-size: 15px; line-height: 1.35; text-decoration: none; }
+.top-banner:hover, .top-banner:focus-visible { color: #fff; text-decoration: underline; }

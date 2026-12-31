@@ -15,6 +15,10 @@ a footer with only the Instagram link and the logo, and a stylesheet name that c
 {{ with resources.Match "css/*.css" }}{{ with (sort . "Name" | resources.Concat "css/supernormal.css" | minify | fingerprint) }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
 </head>
 <body{{ if $hp }} class="hp"{{ end }}>
+{{- /* Visitors from social posts get one tap to the activities, from any page but that one. */ -}}
+{{- if ne .RelPermalink "/guides/computational-thinking-activities/" }}
+<a class="top-banner plausible-event-name=Top+banner" href="/guides/computational-thinking-activities/"><b>12 free no-screen activities</b> to get your child thinking →</a>
+{{- end }}
 <header class="site">
   <a class="logo" href="/"><img src="{{ (hugo.Data.brand | default dict).logo | default "/logo.webp" }}" alt="{{ site.Title }}"></a>
   {{- /* Guides that parents land on (bare_header, and their activity pages) keep only the logo, so nothing pulls them away. */ -}}
